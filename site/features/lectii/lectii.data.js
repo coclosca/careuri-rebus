@@ -176,6 +176,243 @@ const LESSONS = {
         { q: "Aria unui pătrat cu latura de 7 m este:", o: ["49 m²", "28 m²", "14 m²"], c: 0, e: "A = 7 · 7 = 49 m²." },
         { q: "Câți litri încap într‑un acvariu de 50 cm × 20 cm × 30 cm?", o: ["30 L", "100 L", "3 L"], c: 0, e: "V = 50 · 20 · 30 = 30 000 cm³ = 30 dm³ = 30 L." }
       ]
+    },
+    {
+      id: "u2-l1", unit: 2, n: 1, pages: "44–47", title: "Corp, mobil, reper, sistem de referință",
+      intro: "Stai liniștit în bancă. Te miști sau nu? Răspunsul depinde de <b>față de ce</b> te uiți: față de clasă stai, dar împreună cu Pământul zbori în jurul Soarelui!",
+      blocks: [
+        { t: "text", h: "Corp și mobil", html: "<p>Un <b>corp</b> este orice obiect sau ființă: o minge, o mașină, un om. Când ne interesează doar <b>unde se află</b>, îl desenăm ca un punct și îl numim <b>mobil</b>. Nu ne pasă ce culoare sau masă are, ci doar poziția lui.</p>" },
+        { t: "text", h: "Reper și sistem de referință", html: "<p>Un <b>reper</b> este un corp ales ca punct de comparație: gara, un copac, banca ta. <b>Sistemul de referință</b> = reperul + o riglă (axe) pentru a măsura poziția + un ceas pentru a măsura timpul.</p>", key: "Mișcarea și repausul sunt <b>relative</b>: depind de reperul ales." },
+        { t: "sim", sim: "reper", h: "Privește din gară, apoi din tren", html: "<p>Apasă pe cele două butoane și vezi cine „se mișcă”.</p>" },
+        { t: "facts", items: [["30 km/s", "viteza Pământului în jurul Soarelui: și tu, stând în bancă, te miști cu ea"], ["Copilul din mașină", "stă pe loc față de scaun, dar se mișcă față de drum"]] }
+      ],
+      quiz: [
+        { q: "Un călător stă pe scaun într‑un tren care merge. Față de tren, călătorul este:", o: ["în repaus", "în mișcare", "nu se poate spune"], c: 0, e: "Poziția lui față de tren nu se schimbă." },
+        { q: "Același călător, față de gară, este:", o: ["în mișcare", "în repaus", "nu se poate spune"], c: 0, e: "Se îndepărtează de gară odată cu trenul." },
+        { q: "Ce înseamnă mobil în fizică?", o: ["un corp la care ne interesează doar poziția", "un telefon", "un corp foarte mic"], c: 0, e: "Mobilul este un model: păstrăm doar poziția corpului." },
+        { q: "Un sistem de referință are:", o: ["reper, axe de coordonate și ceas", "doar un reper", "doar un ceas"], c: 0, e: "Ai nevoie de un reper, de axe pentru poziție și de un ceas." },
+        { q: "Mișcarea este relativă pentru că:", o: ["depinde de reperul ales", "toate corpurile stau pe loc", "nu se poate măsura"], c: 0, e: "Același corp poate sta pe loc față de un reper și se poate mișca față de altul." }
+      ]
+    },
+    {
+      id: "u2-l2", unit: 2, n: 2, pages: "48–49", title: "Mișcare și repaus. Traiectoria",
+      intro: "Avionul lasă pe cer o dâră albă. Dâra arată tot drumul avionului: aceasta este <b>traiectoria</b>.",
+      blocks: [
+        { t: "text", h: "În mișcare sau în repaus?", html: "<p>Un corp este în <b>repaus</b> dacă poziția lui față de reper nu se schimbă. Este în <b>mișcare</b> dacă, la momente diferite, ocupă poziții diferite.</p>" },
+        { t: "text", h: "Traiectoria", html: "<p><b>Traiectoria</b> este linia formată de toate punctele prin care trece mobilul. Poate fi <b>rectilinie</b> (dreaptă), <b>circulară</b> (cerc) sau <b>curbilinie</b> (curbă).</p>", key: "Traiectoria = drumul lăsat de mobil, ca urma unui creion." },
+        { t: "sim", sim: "traiectorii", h: "Desenează traiectoria", html: "<p>Alege un tip de mișcare și urmărește urma lăsată de bilă.</p>" },
+        { t: "facts", items: [["Dâra avionului", "este o traiectorie aproape rectilinie, vizibilă pe cer"], ["Roata", "un punct de pe marginea ei descrie un cerc față de axul roții"]] }
+      ],
+      quiz: [
+        { q: "Traiectoria vârfului unui ac de ceasornic este:", o: ["circulară", "rectilinie", "nu are traiectorie"], c: 0, e: "Vârful acului se rotește pe un cerc." },
+        { q: "O minge aruncată la coș are traiectoria:", o: ["curbilinie", "rectilinie", "circulară"], c: 0, e: "Mingea urcă și coboară pe o curbă." },
+        { q: "Un lift care urcă are traiectoria:", o: ["rectilinie", "circulară", "curbilinie"], c: 0, e: "Liftul urcă pe o linie dreaptă, verticală." },
+        { q: "Traiectoria este:", o: ["linia formată de pozițiile succesive ale mobilului", "viteza mobilului", "timpul mișcării"], c: 0, e: "Toate punctele prin care trece mobilul formează traiectoria." },
+        { q: "Un corp este în repaus față de un reper dacă:", o: ["poziția lui față de reper nu se schimbă", "este foarte greu", "are viteză mare"], c: 0, e: "Repaus înseamnă aceeași poziție în tot timpul." }
+      ]
+    },
+    {
+      id: "u2-l3", unit: 2, n: 3, pages: "50–51", title: "Distanța parcursă. Durata mișcării",
+      intro: "Pe marginea drumului sunt <b>borne kilometrice</b>. Ele te ajută să afli cât ai mers. Ceasul îți spune cât timp ai mers.",
+      blocks: [
+        { t: "text", h: "Distanța", html: "<p><b>Distanța parcursă</b> (d) este lungimea traiectoriei. Pe un drum drept o afli scăzând: <b>d = x₂ − x₁</b> (borna de la sosire minus borna de la plecare). Se măsoară în <b>metri</b>.</p>" },
+        { t: "text", h: "Durata", html: "<p><b>Durata</b> (Δt) este timpul cât a ținut mișcarea: <b>Δt = t₂ − t₁</b> (ora sosirii minus ora plecării). Se măsoară în <b>secunde</b>.</p>", key: "Δ (delta) înseamnă „diferența dintre două valori”." },
+        { t: "sim", sim: "borne", h: "Calculează singur", html: "<p>Mașina pleacă de la o bornă și ajunge la alta. Calculează distanța și durata, apoi verifică.</p>" }
+      ],
+      quiz: [
+        { q: "Pleci de la borna km 25 și ajungi la km 85. Ce distanță ai parcurs?", o: ["60 km", "110 km", "85 km"], c: 0, e: "d = 85 − 25 = 60 km." },
+        { q: "Pleci la 8:15 și ajungi la 9:45. Cât a durat drumul?", o: ["1 h 30 min", "1 h 15 min", "2 h"], c: 0, e: "De la 8:15 la 9:45 sunt 90 de minute." },
+        { q: "Unitatea de măsură în SI pentru durată este:", o: ["secunda", "ora", "minutul"], c: 0, e: "În Sistemul Internațional timpul se măsoară în secunde." },
+        { q: "Câte secunde are o oră?", o: ["3600", "60", "1000"], c: 0, e: "60 min · 60 s = 3600 s." },
+        { q: "Distanța parcursă este:", o: ["lungimea traiectoriei", "ora la care pleci", "viteza"], c: 0, e: "Distanța = cât de lung e drumul făcut." }
+      ]
+    },
+    {
+      id: "u2-l4", unit: 2, n: 4, pages: "52–53", title: "Viteza medie",
+      intro: "Doi colegi aleargă 100 m. Cine e mai rapid? Cel care termină <b>în mai puțin timp</b>. Viteza ne spune cât de repede se mișcă un corp.",
+      blocks: [
+        { t: "sim", sim: "cursa", h: "Cursa de 100 m", html: "<p>Pornește cursa și vezi cine ajunge primul.</p>" },
+        { t: "text", h: "Formula vitezei", html: "<p><b>Viteza medie</b> = distanța : timpul. <b>v = d / Δt</b>. Unitatea în SI este <b>metru pe secundă (m/s)</b>: un corp cu viteza de 1 m/s parcurge 1 metru în fiecare secundă.</p>", key: "<b>v = d / Δt</b>. Mai multă distanță în același timp = viteză mai mare." },
+        { t: "sim", sim: "masina", h: "Conduce tu mașina", html: "<p>Schimbă distanța și timpul și vezi cum se schimbă viteza.</p>" },
+        { t: "text", h: "Din km/h în m/s", html: "<p>Vitezometrul mașinii arată <b>km/h</b>. 1 km/h = 1000 m : 3600 s. Ca să transformi km/h în m/s, <b>împarți la 3,6</b>. Invers, înmulțești cu 3,6.</p>" },
+        { t: "sim", sim: "kmh", h: "Convertorul de viteze", html: "" },
+        { t: "facts", items: [["300 000 km/s", "viteza luminii, cea mai mare viteză posibilă"], ["peste 100 km/h", "ghepardul, cel mai rapid animal pe uscat"], ["465 m/s", "viteza unui punct de pe Ecuator, din cauza rotației Pământului"]] }
+      ],
+      quiz: [
+        { q: "Un biciclist parcurge 100 m în 20 s. Ce viteză medie are?", o: ["5 m/s", "2000 m/s", "80 m/s"], c: 0, e: "v = 100 : 20 = 5 m/s." },
+        { q: "Cât înseamnă 72 km/h în m/s?", o: ["20 m/s", "72 m/s", "259 m/s"], c: 0, e: "72 : 3,6 = 20 m/s." },
+        { q: "Cât înseamnă 10 m/s în km/h?", o: ["36 km/h", "10 km/h", "100 km/h"], c: 0, e: "10 · 3,6 = 36 km/h." },
+        { q: "Doi alergători fac 100 m. Ana în 14 s, Dan în 16 s. Cine are viteza mai mare?", o: ["Ana", "Dan", "au aceeași viteză"], c: 0, e: "Aceeași distanță în timp mai scurt înseamnă viteză mai mare." },
+        { q: "O mașină merge 2 ore cu viteza medie de 60 km/h. Ce distanță parcurge?", o: ["120 km", "30 km", "62 km"], c: 0, e: "d = v · t = 60 · 2 = 120 km." }
+      ]
+    },
+    {
+      id: "u2-l5", unit: 2, n: 5, pages: "54–56", title: "Mișcarea rectilinie uniformă. Graficul mișcării",
+      intro: "Un tren pe o linie dreaptă, cu viteză constantă, parcurge în fiecare minut aceeași distanță. Mișcarea lui este <b>rectilinie și uniformă</b>.",
+      blocks: [
+        { t: "text", h: "Uniformă înseamnă „la fel”", html: "<p>Mișcarea este <b>rectilinie uniformă</b> când traiectoria e o dreaptă și mobilul parcurge <b>distanțe egale în intervale de timp egale</b>. Viteza rămâne mereu aceeași.</p>" },
+        { t: "sim", sim: "treimasini", h: "Trei feluri de a merge", html: "<p>Punctele arată unde e fiecare mașină după fiecare secundă. La mișcarea uniformă punctele sunt la distanțe egale.</p>" },
+        { t: "text", h: "Graficul distanță‑timp", html: "<p>Pe axa orizontală punem <b>timpul</b>, pe cea verticală <b>distanța</b> (sau coordonata x). La mișcarea uniformă graficul este o <b>linie dreaptă</b>. Cu cât linia urcă mai abrupt, cu atât viteza e mai mare.</p>", key: "Mișcare uniformă: <b>d = v · t</b>, iar graficul d(t) este o dreaptă." },
+        { t: "sim", sim: "grafic", h: "Ana și Mihai pe biciclete", html: "<p>Ana merge cu 4 m/s, Mihai cu 2 m/s. Urmărește cum se desenează graficul.</p>" }
+      ],
+      quiz: [
+        { q: "În mișcarea rectilinie uniformă, viteza:", o: ["rămâne constantă", "crește mereu", "scade mereu"], c: 0, e: "Uniform înseamnă distanțe egale în timpi egali, deci viteză constantă." },
+        { q: "Pe un grafic distanță‑timp, mișcarea uniformă apare ca:", o: ["o linie dreaptă", "un cerc", "o linie în zig‑zag"], c: 0, e: "Distanța crește la fel în fiecare secundă, deci punctele stau pe o dreaptă." },
+        { q: "Două drepte pe același grafic d(t). Cea mai abruptă arată mobilul:", o: ["mai rapid", "mai lent", "oprit"], c: 0, e: "În același timp parcurge o distanță mai mare." },
+        { q: "O bilă parcurge 2 cm în fiecare secundă. După 5 s a parcurs:", o: ["10 cm", "7 cm", "2,5 cm"], c: 0, e: "d = 2 · 5 = 10 cm." },
+        { q: "Un mobil oprit are graficul d(t):", o: ["o linie orizontală", "o linie verticală", "o linie care urcă"], c: 0, e: "Timpul trece, dar distanța nu se schimbă." }
+      ]
+    },
+    {
+      id: "u2-l6", unit: 2, n: 6, pages: "57–59", title: "Pornirea și oprirea unui corp. Accelerația medie",
+      intro: "O mașină pornește de la semafor. La început stă, apoi merge tot mai repede. Cât de repede crește viteza ne spune <b>accelerația</b>.",
+      blocks: [
+        { t: "text", h: "Accelerația", html: "<p><b>Accelerația medie</b> arată cât se schimbă viteza într‑o secundă: <b>a = Δv / Δt</b>. Unitatea în SI este <b>m/s²</b>. O accelerație de 2 m/s² înseamnă că viteza crește cu 2 m/s în fiecare secundă.</p>", key: "<b>a = Δv / Δt</b>. Viteza crește: a pozitivă. Viteza scade (frânare): a negativă." },
+        { t: "sim", sim: "acceleratie", h: "Apasă pedala", html: "<p>Alege accelerația, pornește mașina, apoi încearcă și frâna.</p>" },
+        { t: "text", h: "Când e accelerația zero?", html: "<p>Dacă viteza nu se schimbă (mișcare rectilinie uniformă), accelerația este <b>zero</b>. Atenție: și când mergi cu aceeași viteză în cerc ai accelerație, pentru că se schimbă <b>direcția</b>.</p>" },
+        { t: "facts", items: [["0–70 km/h", "ghepardul ajunge la această viteză mai repede decât multe mașini"], ["Ceasul atomic", "greșește cam o secundă la 300 000 de ani"]] }
+      ],
+      quiz: [
+        { q: "O mașină ajunge de la 0 la 20 m/s în 10 s. Accelerația medie este:", o: ["2 m/s²", "200 m/s²", "10 m/s²"], c: 0, e: "a = 20 : 10 = 2 m/s²." },
+        { q: "Unitatea de măsură a accelerației în SI este:", o: ["m/s²", "m/s", "km/h"], c: 0, e: "Metru pe secundă la pătrat." },
+        { q: "Un tren merge pe linie dreaptă cu viteza constantă de 30 m/s. Accelerația lui este:", o: ["0", "30 m/s²", "1 m/s²"], c: 0, e: "Viteza nu se schimbă, deci accelerația e zero." },
+        { q: "Când o mașină frânează, accelerația este:", o: ["negativă", "pozitivă", "zero"], c: 0, e: "Viteza scade, deci Δv este negativ." },
+        { q: "„a = 3 m/s²” înseamnă că:", o: ["viteza crește cu 3 m/s în fiecare secundă", "mobilul merge 3 m", "viteza este 3 m/s"], c: 0, e: "Accelerația spune cât crește viteza într‑o secundă." }
+      ]
+    },
+    {
+      id: "u2-l7", unit: 2, n: 7, pages: "60–61", title: "Inerția",
+      intro: "În autobuz, când șoferul frânează brusc, te „arunci” înainte. Nimeni nu te împinge! E <b>inerția</b> corpului tău.",
+      blocks: [
+        { t: "text", h: "Ce este inerția", html: "<p><b>Inerția</b> este proprietatea corpurilor de a‑și păstra starea: dacă stau, vor să stea; dacă se mișcă, vor să meargă mai departe la fel. Se opun oricărei schimbări.</p>", key: "Un corp nu își schimbă singur starea de mișcare. Are nevoie de o acțiune din exterior." },
+        { t: "sim", sim: "inertie", h: "Pasagerul din autobuz", html: "<p>Pornește și frânează autobuzul. Privește cum se înclină pasagerul.</p>" },
+        { t: "text", h: "De ce depinde inerția", html: "<p>Un cub de <b>fier</b> are inerția mai mare decât un cub de lemn la fel de mare. Un cub de fier mare are inerția mai mare decât unul mic. Corpurile cu inerție mare sunt greu de pornit și greu de oprit.</p>" },
+        { t: "facts", items: [["Centura de siguranță", "te ține pe scaun când mașina frânează brusc"], ["Bara de remorcare", "o mașină trasă cu bară nu lovește mașina din față la frânare, cum s‑ar întâmpla cu un cablu"]] }
+      ],
+      quiz: [
+        { q: "Autobuzul pornește brusc. Pasagerii se înclină:", o: ["înapoi", "înainte", "nu se înclină"], c: 0, e: "Corpul lor tinde să rămână pe loc, în timp ce autobuzul pleacă." },
+        { q: "La sfârșitul unei curse de 50 m nu te poți opri pe loc din cauza:", o: ["inerției", "greutății", "temperaturii"], c: 0, e: "Corpul tinde să își păstreze mișcarea." },
+        { q: "Care are inerția mai mare?", o: ["un cub de fier", "un cub de lemn la fel de mare", "au aceeași inerție"], c: 0, e: "Fierul face cubul mai greu de pornit și de oprit." },
+        { q: "Centura de siguranță ne protejează de efectele:", o: ["inerției", "luminii", "sunetului"], c: 0, e: "La frânare corpul continuă să meargă înainte; centura îl oprește." },
+        { q: "Inerția este:", o: ["tendința corpurilor de a‑și păstra starea de mișcare sau de repaus", "o forță", "viteza corpului"], c: 0, e: "Este o proprietate a tuturor corpurilor." }
+      ]
+    },
+    {
+      id: "u2-l8", unit: 2, n: 8, pages: "62–63", title: "Masa, măsura inerției",
+      intro: "Un cărucior gol pornește ușor. Unul plin cu cutii pornește greu. Ce le deosebește? <b>Masa</b>.",
+      blocks: [
+        { t: "sim", sim: "carucioare", h: "Împinge cărucioarele", html: "<p>Ambele primesc aceeași împingere. Care pleacă mai repede?</p>" },
+        { t: "text", h: "Ce este masa", html: "<p><b>Masa</b> (m) este mărimea fizică ce măsoară inerția. Cu cât masa e mai mare, cu atât corpul e mai greu de pornit și de oprit. Unitatea în SI este <b>kilogramul (kg)</b>.</p>", key: "1 kg = 1000 g · 1 g = 1000 mg · 1 t (tonă) = 1000 kg · 1 q (chintal) = 100 kg." },
+        { t: "facts", items: [["5 mg", "masa unei furnici"], ["2 g", "cea mai mică pasăre, o specie de colibri din Cuba"], ["0,5 kg", "o minge de fotbal"], ["1 g", "masa unui centimetru cub de apă"]] }
+      ],
+      quiz: [
+        { q: "Masa este măsura:", o: ["inerției", "vitezei", "temperaturii"], c: 0, e: "Masa arată cât de mare este inerția unui corp." },
+        { q: "Câte grame are un kilogram?", o: ["1000", "100", "10"], c: 0, e: "1 kg = 1000 g." },
+        { q: "2,5 t înseamnă:", o: ["2500 kg", "250 kg", "25 kg"], c: 0, e: "1 t = 1000 kg, deci 2,5 t = 2500 kg." },
+        { q: "Împingi la fel de tare un cărucior de 10 kg și unul de 40 kg. Care pornește mai ușor?", o: ["cel de 10 kg", "cel de 40 kg", "la fel"], c: 0, e: "Masa mai mică înseamnă inerție mai mică." },
+        { q: "350 g înseamnă:", o: ["0,35 kg", "3,5 kg", "35 kg"], c: 0, e: "350 : 1000 = 0,35 kg." }
+      ]
+    },
+    {
+      id: "u2-l9", unit: 2, n: 9, pages: "64–65", title: "Măsurarea masei. Cântărirea",
+      intro: "La piață, vânzătorul pune marfa pe un taler și greutăți pe celălalt. Când talerele stau la același nivel, află masa. Asta este <b>cântărirea</b>.",
+      blocks: [
+        { t: "text", h: "Balanța", html: "<p><b>Balanța</b> compară masa unui corp cu <b>mase marcate</b> (etaloane). Pui corpul pe un taler și mase marcate pe celălalt până când balanța stă în echilibru. Masa corpului = suma maselor marcate.</p>", key: "Eroarea la cântărire este egală cu cea mai mică masă marcată folosită." },
+        { t: "sim", sim: "balanta", h: "Cântărește mărul", html: "<p>Pune mase marcate pe talerul din dreapta până ajungi la echilibru.</p>" },
+        { t: "facts", items: [["Cântarul de bucătărie", "arată direct masa pe un ecran"], ["Balanța de farmacie", "folosește mase marcate foarte mici, de miligrame, pentru precizie"]] }
+      ],
+      quiz: [
+        { q: "Balanța este în echilibru cu 200 g + 100 g + 20 g pe taler. Masa corpului este:", o: ["320 g", "300 g", "220 g"], c: 0, e: "200 + 100 + 20 = 320 g." },
+        { q: "Ce instrument folosim pentru a măsura masa?", o: ["balanța", "rigla", "cronometrul"], c: 0, e: "Masa se măsoară cu balanța sau cântarul." },
+        { q: "Dacă cea mai mică masă marcată folosită e de 10 g, eroarea cântăririi este:", o: ["10 g", "1 g", "100 g"], c: 0, e: "Eroarea este egală cu cel mai mic etalon folosit." },
+        { q: "Talerul cu marfa stă mai jos. Ce faci?", o: ["adaugi mase marcate", "scoți mase marcate", "nimic"], c: 0, e: "Marfa e mai grea, deci mai pui mase pe celălalt taler." },
+        { q: "Masele marcate se mai numesc:", o: ["etaloane", "repere", "mobile"], c: 0, e: "Sunt mase cunoscute cu care comparăm." }
+      ]
+    },
+    {
+      id: "u2-l10", unit: 2, n: 10, pages: "66–67", title: "Densitatea",
+      intro: "Un kilogram de fier și un kilogram de pene au aceeași masă. Dar penele ocupă un sac întreg, iar fierul încape în palmă. Diferența este <b>densitatea</b>.",
+      blocks: [
+        { t: "text", h: "Ce este densitatea", html: "<p><b>Densitatea</b> (ρ, citit „ro”) arată câtă masă este într‑o unitate de volum: <b>ρ = m / V</b>. Unitatea în SI este <b>kg/m³</b>; se folosește des și <b>g/cm³</b>.</p>", key: "<b>ρ = m / V</b>. 1 g/cm³ = 1000 kg/m³. Apa are densitatea 1 g/cm³." },
+        { t: "sim", sim: "densitate", h: "Plutește sau se scufundă?", html: "<p>Toate cuburile au același volum. Pune‑le pe rând în apă.</p>" },
+        { t: "text", h: "Lichidele se așază în straturi", html: "<p>Dacă torni miere, apă și ulei în același pahar, mierea (cea mai densă) ajunge jos, apoi apa, iar uleiul (cel mai puțin dens) stă deasupra.</p>" },
+        { t: "facts", items: [["Gheața plutește", "are densitatea mai mică decât apa, cam 0,92 g/cm³"], ["Aurul", "19,3 g/cm³: un cub de 1 dm³ ar avea aproape 20 kg"]] }
+      ],
+      quiz: [
+        { q: "Un corp are masa 270 g și volumul 100 cm³. Densitatea lui este:", o: ["2,7 g/cm³", "27 g/cm³", "370 g/cm³"], c: 0, e: "ρ = 270 : 100 = 2,7 g/cm³ (aluminiu)." },
+        { q: "Un corp plutește pe apă dacă densitatea lui este:", o: ["mai mică decât a apei", "mai mare decât a apei", "orice"], c: 0, e: "Corpurile mai puțin dense decât apa plutesc." },
+        { q: "Cât înseamnă 2,7 g/cm³ în kg/m³?", o: ["2700 kg/m³", "27 kg/m³", "0,0027 kg/m³"], c: 0, e: "1 g/cm³ = 1000 kg/m³." },
+        { q: "Ce masă are 1 litru de apă?", o: ["1 kg", "1 g", "10 kg"], c: 0, e: "1 L = 1000 cm³, iar fiecare cm³ de apă are 1 g." },
+        { q: "Uleiul stă deasupra apei pentru că:", o: ["are densitatea mai mică", "are masa mai mare", "este mai cald"], c: 0, e: "Lichidul mai puțin dens urcă deasupra." }
+      ]
+    },
+    {
+      id: "u2-l11", unit: 2, n: 11, pages: "70–71", title: "Interacțiunea și efectele ei",
+      intro: "Lovești mingea cu piciorul: mingea zboară, dar și piciorul tău simte lovitura. Corpurile acționează <b>unul asupra celuilalt</b>.",
+      blocks: [
+        { t: "text", h: "Interacțiunea", html: "<p><b>Interacțiunea</b> este acțiunea reciprocă dintre două corpuri. Se poate face <b>prin contact</b> (împingi o ușă) sau <b>la distanță</b> (magnetul atrage un cui, Pământul atrage mărul).</p>" },
+        { t: "text", h: "Efectele interacțiunii", html: "<p><b>Efect dinamic</b>: se schimbă mișcarea corpului (pornește, se oprește, își schimbă direcția). <b>Efect static</b>: corpul se deformează (resortul se comprimă, plastilina se turtește).</p>", key: "Dinamic = se schimbă mișcarea. Static = se schimbă forma." },
+        { t: "sim", sim: "interactiune", h: "Vezi cele două efecte", html: "" }
+      ],
+      quiz: [
+        { q: "Mingea lovită de perete își schimbă sensul. Acesta este un efect:", o: ["dinamic", "static", "termic"], c: 0, e: "S‑a schimbat starea de mișcare." },
+        { q: "Un resort comprimat arată un efect:", o: ["static", "dinamic", "luminos"], c: 0, e: "Resortul s‑a deformat." },
+        { q: "Pământul atrage un măr. Interacțiunea este:", o: ["la distanță", "prin contact", "nu există"], c: 0, e: "Atracția Pământului se face prin câmpul gravitațional, fără atingere." },
+        { q: "Când lovești mingea, piciorul simte lovitura pentru că:", o: ["interacțiunea este reciprocă", "mingea e caldă", "piciorul e mai mare"], c: 0, e: "Ambele corpuri acționează unul asupra celuilalt." },
+        { q: "Care este o interacțiune prin contact?", o: ["împingi o ladă", "magnetul atrage un cui", "Pământul atrage Luna"], c: 0, e: "Mâna atinge lada." }
+      ]
+    },
+    {
+      id: "u2-l12", unit: 2, n: 12, pages: "72–73", title: "Forța",
+      intro: "Cât de tare împingi? În ce parte? Ambele întrebări au răspuns într‑o singură mărime: <b>forța</b>.",
+      blocks: [
+        { t: "text", h: "Ce este forța", html: "<p><b>Forța</b> (F) arată cât de puternică este o interacțiune și <b>în ce direcție</b> acționează. O desenăm ca o <b>săgeată</b>: lungimea arată mărimea, vârful arată sensul. Unitatea în SI este <b>newtonul (N)</b>, după Isaac Newton.</p>", key: "1 kN = 1000 N · 1 mN = 0,001 N. Forța se măsoară cu <b>dinamometrul</b>." },
+        { t: "sim", sim: "dinamometru", h: "Dinamometrul", html: "<p>Agață corpuri diferite și citește forța pe scală.</p>" },
+        { t: "facts", items: [["Cam 1 N", "forța cu care Pământul atrage o ciocolată de 100 g"], ["Isaac Newton", "a explicat în 1687 legile mișcării și atracția universală"]] }
+      ],
+      quiz: [
+        { q: "Unitatea de măsură a forței în SI este:", o: ["newtonul", "kilogramul", "metrul"], c: 0, e: "Forța se măsoară în newtoni (N)." },
+        { q: "Instrumentul pentru măsurarea forței este:", o: ["dinamometrul", "balanța", "termometrul"], c: 0, e: "Dinamometrul are un resort care se alungește sub acțiunea forței." },
+        { q: "2 kN înseamnă:", o: ["2000 N", "200 N", "20 N"], c: 0, e: "1 kN = 1000 N." },
+        { q: "Forța se reprezintă prin:", o: ["o săgeată", "un punct", "un cerc"], c: 0, e: "Săgeata arată și mărimea, și direcția, și sensul." },
+        { q: "Cu cât agăți un corp mai greu de dinamometru, resortul:", o: ["se alungește mai mult", "se scurtează", "rămâne la fel"], c: 0, e: "Forța mai mare produce o deformare mai mare." }
+      ]
+    },
+    {
+      id: "u2-l13", unit: 2, n: 13, pages: "74–75", title: "Exemple de forțe: greutatea, forța elastică, frecarea",
+      intro: "Trei forțe pe care le întâlnești zilnic: cea care te ține pe pământ, cea din arcul trambulinei și cea care oprește o minge pe iarbă.",
+      blocks: [
+        { t: "text", h: "Greutatea", html: "<p><b>Greutatea</b> (G) este forța cu care Pământul atrage un corp. Este orientată <b>vertical, în jos</b>.</p>" },
+        { t: "text", h: "Forța elastică", html: "<p>Apare într‑un corp elastic deformat (resort, elastic, trambulină) și încearcă să‑l aducă la forma inițială. Cu cât îl întinzi mai mult, cu atât trage mai tare: <b>Fe = k · Δl</b>, unde k este constanta de elasticitate (N/m).</p>" },
+        { t: "text", h: "Forța de frecare", html: "<p>Apare când un corp alunecă pe altul și <b>se opune alunecării</b>. Pe suprafețe netede (gheață) este mică, pe suprafețe aspre (covor) este mare.</p>", key: "Greutatea trage în jos. Forța elastică readuce forma. Frecarea frânează alunecarea." },
+        { t: "sim", sim: "frecare", h: "Împinge lada", html: "<p>Lada pornește de fiecare dată la fel. Unde alunecă cel mai departe?</p>" },
+        { t: "facts", items: [["Iarna", "se presară nisip pe gheață ca să crească frecarea"], ["Rulmenții", "înlocuiesc alunecarea cu rostogolirea și micșorează frecarea"]] }
+      ],
+      quiz: [
+        { q: "Greutatea este orientată:", o: ["vertical, în jos", "orizontal", "vertical, în sus"], c: 0, e: "Pământul atrage corpurile spre centrul său." },
+        { q: "Un resort cu k = 100 N/m e alungit cu 0,1 m. Forța elastică este:", o: ["10 N", "100 N", "1000 N"], c: 0, e: "Fe = 100 · 0,1 = 10 N." },
+        { q: "Unde este frecarea cea mai mică?", o: ["pe gheață", "pe covor", "pe asfalt"], c: 0, e: "Gheața este foarte netedă." },
+        { q: "De ce se presară nisip pe trotuarul înghețat?", o: ["ca să crească frecarea", "ca să topească gheața", "ca să scadă frecarea"], c: 0, e: "Cu frecare mai mare nu alunecăm." },
+        { q: "Forța elastică tinde să:", o: ["aducă corpul la forma inițială", "îl deformeze mai mult", "îl încălzească"], c: 0, e: "Resortul întins trage înapoi, cel comprimat împinge înapoi." }
+      ]
+    },
+    {
+      id: "u2-l14", unit: 2, n: 14, pages: "76–79", title: "Relația dintre masă și greutate",
+      intro: "Un astronaut de 80 kg pe Lună are tot 80 kg. Dar acolo sare de șase ori mai sus. De ce? Pentru că acolo <b>greutatea</b> lui e mai mică.",
+      blocks: [
+        { t: "text", h: "Masă sau greutate?", html: "<p><b>Masa</b> măsoară inerția, se măsoară în <b>kg</b> și este aceeași peste tot. <b>Greutatea</b> este o forță, se măsoară în <b>N</b>, are direcție și depinde de locul în care te afli.</p>" },
+        { t: "text", h: "Formula", html: "<p><b>G = m · g</b>, unde g este accelerația gravitațională. Pe Pământ g ≈ 9,8 N/kg (în probleme se rotunjește adesea la 10 N/kg).</p>", key: "<b>G = m · g</b>. Masa nu se schimbă, greutatea depinde de g." },
+        { t: "sim", sim: "planete", h: "Cântărește‑te pe alte planete", html: "<p>Alege masa copilului și planeta.</p>" },
+        { t: "facts", items: [["Pe Lună", "g ≈ 1,6 N/kg, de 6 ori mai mic decât pe Pământ"], ["Pe Jupiter", "g ≈ 24,8 N/kg: te‑ai simți de 2,5 ori mai greu"]] }
+      ],
+      quiz: [
+        { q: "Ce greutate are pe Pământ un corp de 5 kg (g = 10 N/kg)?", o: ["50 N", "5 N", "0,5 N"], c: 0, e: "G = 5 · 10 = 50 N." },
+        { q: "Un astronaut de 60 kg merge pe Lună. Masa lui acolo este:", o: ["60 kg", "10 kg", "360 kg"], c: 0, e: "Masa nu depinde de loc." },
+        { q: "Greutatea se măsoară în:", o: ["newtoni", "kilograme", "metri"], c: 0, e: "Greutatea este o forță." },
+        { q: "Un corp are greutatea 200 N (g = 10 N/kg). Masa lui este:", o: ["20 kg", "2000 kg", "200 kg"], c: 0, e: "m = G : g = 200 : 10 = 20 kg." },
+        { q: "Care se schimbă de la o planetă la alta?", o: ["greutatea", "masa", "amândouă"], c: 0, e: "g diferă de la planetă la planetă, deci și greutatea." }
+      ]
     }
+
   ]
 };
