@@ -471,5 +471,317 @@ const SIMS = (function () {
     P.forEach((p) => button(row, p[0], true).addEventListener("click", () => { cur = p; upd(); })); M.addEventListener("input", upd); upd();
   };
 
+  /* ================= U3: Fenomene termice ================= */
+  const lerp = (a, b, f) => a + (b - a) * f;
+  /* thermometer drawn at x, between y0 (top) and y1 (bottom), range lo..hi; returns setter */
+  const thermo = (s, x, y0, y1, lo, hi, cls) => {
+    svgEl("rect", { x: x - 9, y: y0 - 6, width: 18, height: y1 - y0 + 12, rx: 9 }, s, "s-glass"); svgEl("circle", { cx: x, cy: y1 + 14, r: 16 }, s, cls || "s-hot");
+    const col = svgEl("rect", { x: x - 4, width: 8 }, s, cls || "s-hot");
+    return (t) => { const y = lerp(y1, y0, (Math.max(lo, Math.min(hi, t)) - lo) / (hi - lo)); col.setAttribute("y", y); col.setAttribute("height", y1 + 10 - y); };
+  };
+
+  /* L1: thermal contact and equilibrium */
+  S.echilibru = (box) => {
+    const s = stage(box, 600, 280, "Un pahar cu apă fierbinte pus într-un vas cu apă rece");
+    svgEl("rect", { x: 120, y: 80, width: 300, height: 170, rx: 8 }, s, "s-cold"); svgEl("rect", { x: 210, y: 110, width: 120, height: 140, rx: 6 }, s, "s-hot");
+    const inner = s.lastChild;
+    const setA = thermo(s, 500, 40, 220, 0, 100, "s-hot"), setB = thermo(s, 560, 40, 220, 0, 100, "s-cold");
+    const la = txt(s, 500, 270, "", 18), lb = txt(s, 560, 270, "", 18); txt(s, 270, 70, "apă rece în jur, apă fierbinte în pahar", 17);
+    const row = div(box, "lx-row"); const go = button(row, "Pune paharul în vas", true); const out = div(box, "lx-out"); const L = loop();
+    const show = (a, b) => { setA(a); setB(b); la.textContent = Math.round(a) + " °C"; lb.textContent = Math.round(b) + " °C"; inner.setAttribute("class", a - b > 8 ? "s-hot" : "s-d"); };
+    show(80, 20); out.textContent = "Paharul are 80 °C, apa din vas 20 °C.";
+    go.addEventListener("click", () => { L.run((t) => { const f = 1 - Math.exp(-t / (reduce ? 0.02 : 1.6)); show(lerp(80, 40, f), lerp(20, 40, f)); out.textContent = f > 0.98 ? "Echilibru termic: amândouă au 40 °C. Cel cald a cedat căldură, cel rece a primit." : "Căldura trece de la corpul cald la cel rece..."; if (f > 0.99) return false; }); });
+    return () => L.stop();
+  };
+
+  /* L2: thermometer and scales */
+  S.termometru = (box) => {
+    const s = stage(box, 600, 320, "Termometru cu scara Celsius și scara Kelvin");
+    const set = thermo(s, 300, 30, 260, -20, 110, "s-hot");
+    for (let c = -20; c <= 110; c += 10) { const y = lerp(260, 30, (c + 20) / 130); svgEl("line", { x1: 280, y1: y, x2: 290, y2: y, "stroke-width": 2 }, s, "s-stroke"); svgEl("line", { x1: 310, y1: y, x2: 320, y2: y, "stroke-width": 2 }, s, "s-stroke"); if (c % 20 === 0) { txt(s, 272, y + 6, c + " °C", 15, "s-ink", "end"); txt(s, 328, y + 6, (c + 273) + " K", 15, "s-ink", "start"); } }
+    const marks = [[0, "gheața se topește"], [37, "corpul omenesc"], [100, "apa fierbe"]];
+    marks.forEach(([c, l]) => { const y = lerp(260, 30, (c + 20) / 130); txt(s, 590, y + 6, l + " ←", 15, "s-ink", "end"); });
+    const T = slider(box, "Temperatura", -20, 110, 1, 20, (v) => v + " °C"); const out = div(box, "lx-out"), note = div(box, "lx-note");
+    const upd = () => { const c = +T.value; set(c); out.textContent = c + " °C = " + (c + 273) + " K"; note.textContent = c < 0 ? "Sub zero: apa îngheață." : c < 15 ? "Rece." : c < 30 ? "Temperatura camerei, plăcută." : c < 45 ? "Cald, ca o zi de vară sau corpul tău." : c < 100 ? "Fierbinte: nu atinge!" : "Apa fierbe."; };
+    T.addEventListener("input", upd); upd();
+  };
+
+  /* L3: conduction (metal vs wood) */
+  S.conductie = (box) => {
+    const s = stage(box, 600, 240, "O lingură de metal și una de lemn într-o cană cu ceai fierbinte");
+    svgEl("rect", { x: 40, y: 80, width: 160, height: 140, rx: 10 }, s, "s-hot"); txt(s, 100, 160, "ceai 90 °C", 16, "s-white");
+    const segs = [[60, "metal"], [150, "lemn"]].map(([y, n]) => { const a = []; for (let k = 0; k < 12; k++) a.push(svgEl("rect", { x: 160 + k * 34, y: y + 34, width: 34, height: 22 }, s, n === "metal" ? "s-metal" : "s-wood")); txt(s, 160, y + 26, n, 17, "s-ink", "start"); return { a, n, k: n === "metal" ? 3.2 : 0.25 }; });
+    const row = div(box, "lx-row"); const go = button(row, "Pune lingurile în ceai", true); const out = div(box, "lx-out"); const L = loop();
+    go.addEventListener("click", () => { segs.forEach((g) => g.a.forEach((r) => r.setAttribute("class", g.n === "metal" ? "s-metal" : "s-wood"))); out.textContent = "";
+      L.run((t) => { const tt = t * (reduce ? 20 : 1); segs.forEach((g) => g.a.forEach((r, k) => { if (k < tt * g.k) r.setAttribute("class", "s-hot"); })); if (tt > 4.5) { out.textContent = "Metalul conduce bine căldura: coada lingurii se încălzește. Lemnul este izolator."; return false; } }); });
+    return () => L.stop();
+  };
+
+  /* L3: convection in a pot */
+  S.convectie = (box) => {
+    const s = stage(box, 600, 260, "Apă încălzită într-o oală: curenți de convecție");
+    svgEl("rect", { x: 170, y: 40, width: 260, height: 180, rx: 8 }, s, "s-water"); svgEl("path", { d: "M170 30 V220 H430 V30", "stroke-width": 5 }, s, "s-stroke");
+    svgEl("rect", { x: 230, y: 232, width: 140, height: 12, rx: 5 }, s, "s-hot"); txt(s, 300, 258, "flacăra", 14);
+    const P = []; for (let i = 0; i < 28; i++) P.push({ c: svgEl("circle", { r: 7 }, s, "s-cold"), side: i % 2 ? 1 : -1, ph: (i >> 1) / 14 });
+    div(box, "lx-out", "Apa caldă de jos urcă prin mijloc, apa răcită coboară pe margini. Așa se încălzește toată apa."); const L = loop();
+    L.run((t) => { P.forEach((p) => { const a = (p.ph + t * (reduce ? 0 : 0.12)) * 2 * Math.PI, u = Math.cos(a), v = Math.sin(a); const cx = 300 + p.side * 62; p.c.setAttribute("cx", cx - p.side * 50 * u); p.c.setAttribute("cy", 130 - 72 * v); p.c.setAttribute("class", u > 0.2 || v < -0.6 ? "s-hot" : "s-cold"); }); });
+    return () => L.stop();
+  };
+
+  /* L4: thermal expansion of rails */
+  S.dilatare = (box) => {
+    const s = stage(box, 600, 200, "Două șine de cale ferată cu un rost între ele");
+    svgEl("rect", { x: 0, y: 140, width: 600, height: 60 }, s, "s-grass"); for (let k = 0; k < 12; k++) svgEl("rect", { x: 10 + k * 50, y: 118, width: 22, height: 40 }, s, "s-wood");
+    const r1 = svgEl("rect", { x: 20, y: 120, height: 16, rx: 3 }, s, "s-metal"), r2 = svgEl("rect", { y: 120, height: 16, rx: 3 }, s, "s-metal");
+    const lab = txt(s, 300, 60, "", 22), lab2 = txt(s, 300, 95, "", 17);
+    const T = slider(box, "Temperatura", -20, 50, 5, 15, (v) => v + " °C"); const out = div(box, "lx-out");
+    const upd = () => { const c = +T.value; const grow = (c - 15) * 0.55; r1.setAttribute("width", 270 + grow); r2.setAttribute("x", 330 - grow); r2.setAttribute("width", 270 + grow); lab.textContent = c + " °C"; lab2.textContent = "rost: " + num(Math.max(0, 12 - (c - 15) * 0.25), 1) + " mm (desenul e exagerat)";
+      r1.setAttribute("class", c > 35 ? "s-hot" : c < 0 ? "s-cold" : "s-metal"); r2.setAttribute("class", r1.getAttribute("class"));
+      out.textContent = c > 15 ? "Vara șinele se dilată (se lungesc). Rostul le lasă loc să crească." : c < 15 ? "Iarna șinele se contractă (se scurtează) și rostul se mărește." : "La 15 °C rostul are lățimea obișnuită."; };
+    T.addEventListener("input", upd); upd();
+  };
+
+  /* L5: heating curve of ice -> water -> steam */
+  S.curba = (box) => {
+    const s = stage(box, 600, 300, "Graficul temperaturii la încălzirea gheții până la fierbere");
+    const X = (t) => 70 + t * 50, Y = (c) => 250 - (c + 20) * 1.6;
+    const axes = () => { s.innerHTML = ""; svgEl("line", { x1: 70, y1: 270, x2: 580, y2: 270, "stroke-width": 2 }, s, "s-stroke"); svgEl("line", { x1: 70, y1: 270, x2: 70, y2: 20, "stroke-width": 2 }, s, "s-stroke");
+      [-20, 0, 50, 100].forEach((c) => { txt(s, 62, Y(c) + 6, c + " °C", 15, "s-ink", "end"); svgEl("line", { x1: 70, y1: Y(c), x2: 580, y2: Y(c) }, s, "s-line"); }); txt(s, 580, 290, "timp (min)", 15, "s-ink", "end"); };
+    const pts = [[0, -20], [1, 0], [3.5, 0], [6, 100], [10, 100]];
+    const at = (t) => { for (let k = 1; k < pts.length; k++) if (t <= pts[k][0]) { const [a, ca] = pts[k - 1], [b, cb] = pts[k]; return ca + (cb - ca) * (t - a) / (b - a); } return 100; };
+    const state = (t) => t < 1 ? "gheață care se încălzește" : t < 3.5 ? "TOPIRE: gheață + apă, temperatura stă la 0 °C" : t < 6 ? "apă care se încălzește" : "FIERBERE: apa devine vapori, temperatura stă la 100 °C";
+    axes(); const row = div(box, "lx-row"); const go = button(row, "Pune vasul pe foc", true); const out = div(box, "lx-out"); const L = loop();
+    go.addEventListener("click", () => { axes(); const pl = svgEl("polyline", { "stroke-width": 5, "stroke-linecap": "round" }, s, "s-hot-st"); const dot = svgEl("circle", { r: 8 }, s, "s-hot"); const P = [];
+      L.run((tt) => { const t = Math.min(tt * (reduce ? 50 : 1.2), 10); P.push(X(t) + "," + Y(at(t))); pl.setAttribute("points", P.join(" ")); dot.setAttribute("cx", X(t)); dot.setAttribute("cy", Y(at(t))); out.textContent = Math.round(at(t)) + " °C · " + state(t); if (t >= 10) return false; }); });
+    out.textContent = "Pornim de la gheață la −20 °C."; return () => L.stop();
+  };
+
+  /* ================= U4: Fenomene electrice și magnetice ================= */
+  const magnet = (parent, w, flip) => { const g = svgEl("g", {}, parent); const a = flip ? ["S", "N"] : ["N", "S"];
+    svgEl("rect", { x: -w / 2, y: -22, width: w / 2, height: 44 }, g, a[0] === "N" ? "s-hot" : "s-cold"); svgEl("rect", { x: 0, y: -22, width: w / 2, height: 44 }, g, a[1] === "N" ? "s-hot" : "s-cold");
+    txt(g, -w / 4, 9, a[0], 24, "s-white"); txt(g, w / 4, 9, a[1], 24, "s-white"); return g; };
+
+  /* L1: magnets attract or repel */
+  S.magneti = (box) => {
+    const s = stage(box, 600, 200, "Doi magneți bară, apropiați unul de altul");
+    let left = magnet(s, 160, false); let flip = false; let right = magnet(s, 160, flip);
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); const L = loop();
+    const place = (d) => { left.setAttribute("transform", "translate(" + (300 - 85 - d) + ",100)"); right.setAttribute("transform", "translate(" + (300 + 85 + d) + ",100)"); };
+    const go = () => { const attract = !flip; const d0 = 60; L.run((t) => { const f = Math.min(t / (reduce ? 0.05 : 1), 1); const d = attract ? d0 * (1 - f * f) + 3 * f : d0 + 120 * (1 - Math.pow(1 - f, 2)); place(d); if (f >= 1) return false; });
+      out.textContent = attract ? "S lângă N: polii diferiți se ATRAG." : "S lângă S: polii de același fel se RESPING."; };
+    button(row, "Apropie magneții", true).addEventListener("click", go);
+    button(row, "Întoarce magnetul din dreapta", true).addEventListener("click", () => { flip = !flip; right.remove(); right = magnet(s, 160, flip); place(60); out.textContent = "Acum lângă polul S stă polul " + (flip ? "S" : "N") + ". Apropie‑i!"; });
+    button(row, "Taie un magnet în două").addEventListener("click", () => { L.stop(); right.remove(); left.remove(); const a = magnet(s, 120, false), b = magnet(s, 120, false); a.setAttribute("transform", "translate(200,100)"); b.setAttribute("transform", "translate(400,100)"); left = a; right = b; flip = false;
+      out.textContent = "Fiecare bucată are din nou doi poli, N și S. Polii nu se pot separa!"; });
+    place(60); out.textContent = "Magnetul din stânga are polul S spre dreapta.";
+    return () => L.stop();
+  };
+
+  /* L2: compass near a magnet */
+  S.busola = (box) => {
+    const s = stage(box, 600, 360, "O busolă și un magnet pe care îl muți în jurul ei");
+    svgEl("circle", { cx: 300, cy: 180, r: 70 }, s, "s-white"); svgEl("circle", { cx: 300, cy: 180, r: 70, "stroke-width": 4 }, s, "s-stroke");
+    txt(s, 300, 102, "N", 18); txt(s, 300, 272, "S", 18); txt(s, 214, 186, "V", 18); txt(s, 386, 186, "E", 18);
+    const needle = svgEl("g", {}, s); svgEl("polygon", { points: "0,-58 9,0 -9,0" }, needle, "s-hot"); svgEl("polygon", { points: "0,58 9,0 -9,0" }, needle, "s-cold"); svgEl("circle", { r: 5 }, needle, "s-ink");
+    const mg = svgEl("g", {}, s); const out = div(box, "lx-out"), note = div(box, "lx-note"); const row = div(box, "lx-row");
+    let ang = 0, target = 0; let has = false; const L = loop();
+    const draw = () => { mg.innerHTML = ""; if (has) { const a = target; const m = magnet(mg, 90, false); const x = 300 + 200 * Math.sin(a * Math.PI / 180), y = 180 - 125 * Math.cos(a * Math.PI / 180); m.setAttribute("transform", "translate(" + x + "," + y + ") rotate(" + (a + 90) + ")"); } };
+    const A = slider(box, "Poziția magnetului", 0, 350, 10, 90, (v) => v + "°");
+    const setTarget = () => { target = +A.value; draw(); out.textContent = has ? "Acul se întoarce spre magnet: polul N al acului este atras de polul S al magnetului." : "Fără magnet, acul arată spre Nord: îl orientează câmpul magnetic al Pământului."; };
+    A.addEventListener("input", setTarget);
+    button(row, "Pune magnetul", true).addEventListener("click", () => { has = true; setTarget(); });
+    button(row, "Ia magnetul", true).addEventListener("click", () => { has = false; setTarget(); });
+    note.textContent = "Polul N al acului (roșu) arată spre Nordul geografic. Acolo se află, de fapt, polul Sud magnetic al Pământului.";
+    L.run(() => { const want = has ? target : 0; let d = ((want - ang + 540) % 360) - 180; ang += reduce ? d : d * 0.08; needle.setAttribute("transform", "translate(300,180) rotate(" + ang + ")"); });
+    setTarget(); return () => L.stop();
+  };
+
+  /* L3: atom model */
+  S.atom = (box) => {
+    const A = [["hidrogen", 1, 0], ["heliu", 2, 2], ["litiu", 3, 4], ["carbon", 6, 6], ["oxigen", 8, 8]];
+    const s = stage(box, 600, 300, "Modelul unui atom: nucleu și electroni"); const g = svgEl("g", {}, s); const out = div(box, "lx-out"), note = div(box, "lx-note"); const row = div(box, "lx-row"); const L = loop(); let E = [];
+    const show = ([n, z, nn]) => { g.innerHTML = ""; E = [];
+      const shells = z <= 2 ? [z] : [2, z - 2]; shells.forEach((k, i) => svgEl("circle", { cx: 300, cy: 150, r: 70 + i * 50, "stroke-width": 2 }, g, "s-line"));
+      const parts = []; for (let k = 0; k < z; k++) parts.push("p"); for (let k = 0; k < nn; k++) parts.push("n");
+      parts.forEach((p, k) => { const a = k * 2.4, r = 5 * Math.sqrt(k); const x = 300 + r * Math.cos(a), y = 150 + r * Math.sin(a); svgEl("circle", { cx: x, cy: y, r: 9 }, g, p === "p" ? "s-hot" : "s-metal"); if (p === "p") txt(g, x, y + 5, "+", 13, "s-white"); });
+      shells.forEach((k, i) => { for (let j = 0; j < k; j++) { const c = svgEl("g", {}, g); svgEl("circle", { r: 9 }, c, "s-cold"); txt(c, 0, 5, "−", 14, "s-white"); E.push({ c, r: 70 + i * 50, a: j * 2 * Math.PI / k, w: 1.2 - i * 0.4 }); } });
+      out.textContent = n + ": " + z + " protoni (+) și " + z + " electroni (−)"; note.textContent = "Plus și minus sunt în număr egal, deci atomul este neutru. Neutronii (gri) nu au sarcină."; };
+    A.forEach((a) => button(row, a[0], true).addEventListener("click", () => show(a))); show(A[3]);
+    L.run((t) => E.forEach((e) => { const a = e.a + t * (reduce ? 0 : e.w); e.c.setAttribute("transform", "translate(" + (300 + e.r * Math.cos(a)) + "," + (150 + e.r * Math.sin(a)) + ")"); }));
+    return () => L.stop();
+  };
+
+  /* L4: rubbing a rod, electroscope */
+  S.electrizare = (box) => {
+    const s = stage(box, 600, 300, "Bagheta frecată cu lână și un electroscop");
+    const rod = svgEl("g", {}, s); svgEl("rect", { x: -110, y: -12, width: 220, height: 24, rx: 12 }, rod, "s-dark"); const rodQ = svgEl("g", {}, rod);
+    const cloth = svgEl("g", {}, s); svgEl("rect", { x: -40, y: -26, width: 80, height: 52, rx: 10 }, cloth, "s-d"); const clothQ = svgEl("g", {}, cloth);
+    /* electroscope */
+    svgEl("rect", { x: 440, y: 130, width: 120, height: 140, rx: 10 }, s, "s-glass"); svgEl("rect", { x: 497, y: 70, width: 6, height: 120 }, s, "s-metal"); svgEl("circle", { cx: 500, cy: 66, r: 16 }, s, "s-metal");
+    const leafL = svgEl("rect", { x: -3, y: 0, width: 6, height: 60, rx: 3 }, s, "s-light"), leafR = svgEl("rect", { x: -3, y: 0, width: 6, height: 60, rx: 3 }, s, "s-light");
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); const L = loop(); let q = 0, eq = 0;
+    const dots = (gr, n, sign) => { gr.innerHTML = ""; for (let k = 0; k < Math.min(n, 10); k++) txt(gr, -90 + k * 20, 6, sign, 20, "s-white"); };
+    const leaves = (a) => { leafL.setAttribute("transform", "translate(500,190) rotate(" + a + ")"); leafR.setAttribute("transform", "translate(500,190) rotate(" + -a + ")"); };
+    const place = (rx, ry, cx) => { rod.setAttribute("transform", "translate(" + rx + "," + ry + ")"); cloth.setAttribute("transform", "translate(" + cx + "," + ry + ")"); };
+    place(180, 150, 120); leaves(0);
+    button(row, "Freacă bagheta", true).addEventListener("click", () => { L.run((t) => { const f = Math.min(t / (reduce ? 0.05 : 2), 1); place(180, 150, 120 + Math.sin(f * 6 * Math.PI) * 60 + f * 0); q = Math.round(f * 8); dots(rodQ, q, "−"); clothQ.innerHTML = ""; for (let k = 0; k < Math.min(q, 4); k++) txt(clothQ, -24 + k * 16, 8, "+", 18, "s-white"); if (f >= 1) { place(180, 150, 60); return false; } });
+      out.textContent = "Prin frecare, electroni (−) trec de pe lână pe baghetă. Bagheta devine negativă, lâna pozitivă."; });
+    button(row, "Atinge electroscopul", true).addEventListener("click", () => { if (!q) { out.textContent = "Freacă întâi bagheta!"; return; } L.run((t) => { const f = Math.min(t / (reduce ? 0.05 : 1.2), 1); const x = lerp(180, 390, Math.sin(f * Math.PI)); place(x, lerp(150, 66, Math.sin(f * Math.PI)), 60); if (f > 0.5 && !eq) { eq = q; q = Math.round(q / 2); dots(rodQ, q, "−"); } leaves(eq ? Math.min(28, 4 * eq) * Math.min(1, (f - 0.5) * 3) : 0); if (f >= 1) { place(180, 150, 60); leaves(Math.min(28, 4 * eq)); return false; } });
+      out.textContent = "O parte din electroni trec pe electroscop. Foițele primesc sarcini de același fel și se RESPING: se depărtează."; });
+    button(row, "Atinge cu mâna").addEventListener("click", () => { eq = 0; leaves(0); out.textContent = "Mâna descarcă electroscopul: sarcinile pleacă prin corpul tău, foițele cad la loc."; });
+    out.textContent = "Bagheta și lâna sunt neutre la început."; return () => L.stop();
+  };
+
+  /* L5: lightning and lightning rod */
+  S.fulger = (box) => {
+    const s = stage(box, 600, 300, "Un nor încărcat electric deasupra unor case");
+    svgEl("rect", { x: 0, y: 0, width: 600, height: 300 }, s, "s-dark"); svgEl("rect", { x: 0, y: 260, width: 600, height: 40 }, s, "s-grass");
+    const cloud = svgEl("g", {}, s); [[200, 60, 50], [260, 45, 60], [330, 55, 55], [390, 65, 45]].forEach(([x, y, r]) => svgEl("circle", { cx: x, cy: y, r }, cloud, "s-metal"));
+    const qs = svgEl("g", {}, s); const house = (x, rod) => { svgEl("rect", { x, y: 200, width: 70, height: 60 }, s, "s-d"); svgEl("polygon", { points: x - 8 + ",200 " + (x + 35) + ",165 " + (x + 78) + ",200" }, s, "s-wood"); if (rod) { svgEl("rect", { x: x + 33, y: 120, width: 4, height: 48 }, s, "s-metal"); svgEl("rect", { x: x + 72, y: 200, width: 4, height: 60 }, s, "s-metal"); } };
+    house(130, false); house(400, true); txt(s, 165, 290, "fără paratrăsnet", 14, "s-white"); txt(s, 435, 290, "cu paratrăsnet", 14, "s-white");
+    const bolt = svgEl("polyline", { "stroke-width": 6, "stroke-linejoin": "round" }, s, "s-ray"); const out = div(box, "lx-out"); const row = div(box, "lx-row"); const L = loop();
+    const charge = (n) => { qs.innerHTML = ""; for (let k = 0; k < n; k++) txt(qs, 180 + (k % 10) * 24, 100 + Math.floor(k / 10) * 18, "−", 18, "s-white"); };
+    button(row, "Norul se încarcă", true).addEventListener("click", () => { bolt.setAttribute("points", ""); L.run((t) => { const f = Math.min(t / (reduce ? 0.05 : 2), 1); charge(Math.round(f * 20)); if (f >= 1) { const p = [[300, 110], [320, 150], [380, 150], [420, 125], [437, 120]]; bolt.setAttribute("points", p.map((q) => q.join(",")).join(" ")); setTimeout(() => { bolt.setAttribute("points", ""); charge(3); }, reduce ? 50 : 700); out.textContent = "Trăsnetul a lovit vârful paratrăsnetului. Curentul a coborât pe sârmă în pământ, iar casa e în siguranță."; return false; } }); out.textContent = "În nor se adună tot mai multe sarcini electrice..."; });
+    charge(3); out.textContent = "Fulgerul e o descărcare electrică între nori. Trăsnetul e o descărcare între nor și pământ."; return () => L.stop();
+  };
+
+  /* circuit drawing helper: battery left, bulb top, switch bottom; gap for a tested object */
+  const circuit = (s, opt) => {
+    const W = svgEl("g", {}, s); const path = "M120 220 V80 H480 V220 H120";
+    svgEl("path", { d: path, "stroke-width": 6 }, W, "s-stroke");
+    svgEl("rect", { x: 100, y: 120, width: 40, height: 70, rx: 6 }, s, "s-d"); txt(s, 120, 112, "+", 20); txt(s, 160, 160, "baterie", 15, "s-ink", "start");
+    const glow = svgEl("circle", { cx: 300, cy: 80, r: 40, opacity: 0 }, s, "s-sun"); svgEl("circle", { cx: 300, cy: 80, r: 22, "stroke-width": 4 }, s, "s-glass"); const fil = svgEl("path", { d: "M290 80 l5 -8 l5 8 l5 -8 l5 8", "stroke-width": 3 }, s, "s-stroke");
+    const E = []; for (let k = 0; k < 18; k++) E.push(svgEl("circle", { r: 5, opacity: 0 }, s, "s-cold"));
+    const along = (f) => { const L = 140 + 360 + 140 + 360; let d = ((f % 1) + 1) % 1 * L; if (d < 140) return [120, 220 - d]; d -= 140; if (d < 360) return [120 + d, 80]; d -= 360; if (d < 140) return [480, 80 + d]; d -= 140; return [480 - d, 220]; };
+    return { W, glow, E, set(on, bright, t) { glow.setAttribute("opacity", on ? 0.9 * (bright == null ? 1 : bright) : 0); E.forEach((e, k) => { const [x, y] = along(k / E.length + (on ? t * 0.08 * (bright == null ? 1 : bright) : 0)); e.setAttribute("cx", x); e.setAttribute("cy", y); e.setAttribute("opacity", on ? 1 : 0); }); } };
+  };
+
+  /* L6: simple circuit with a switch */
+  S.circuit = (box) => {
+    const s = stage(box, 600, 260, "Circuit simplu: baterie, bec, întrerupător");
+    const C = circuit(s); const cover = svgEl("rect", { x: 270, y: 210, width: 60, height: 20 }, s, "s-white"); const lever = svgEl("line", { x1: 272, y1: 220, x2: 328, y2: 220, "stroke-width": 6 }, s, "s-stroke"); txt(s, 300, 250, "întrerupător", 15);
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); let on = false; const L = loop();
+    const set = () => { lever.setAttribute("y2", on ? 220 : 196); out.textContent = on ? "Circuit ÎNCHIS: electronii circulă, becul luminează." : "Circuit DESCHIS: drumul e întrerupt, becul nu luminează."; };
+    button(row, "Apasă întrerupătorul", true).addEventListener("click", () => { on = !on; set(); });
+    set(); L.run((t) => C.set(on, 1, t)); return () => L.stop();
+  };
+
+  /* L7: conductors and insulators */
+  S.conductoare = (box) => {
+    const O = [["cui de fier", 1, "s-metal"], ["monedă", 1, "s-light"], ["folie de aluminiu", 1, "s-metal"], ["creion de lemn", 0, "s-wood"], ["riglă de plastic", 0, "s-b"], ["gumă de șters", 0, "s-a"], ["pahar de sticlă", 0, "s-glass"]];
+    const s = stage(box, 600, 260, "Circuit cu o întrerupere în care pui diferite obiecte");
+    const C = circuit(s); svgEl("rect", { x: 250, y: 205, width: 100, height: 30 }, s, "s-white"); const obj = svgEl("rect", { x: 240, y: 208, width: 120, height: 24, rx: 6 }, s, "s-metal"); const lab = txt(s, 300, 254, "", 15);
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); let on = false; const L = loop();
+    O.forEach(([n, c, cl]) => button(row, n, true).addEventListener("click", () => { on = !!c; obj.setAttribute("class", cl); lab.textContent = n; out.textContent = c ? n + ": CONDUCTOR. Becul se aprinde." : n + ": IZOLATOR. Becul rămâne stins."; }));
+    obj.setAttribute("opacity", 1); lab.textContent = "pune un obiect"; out.textContent = "Alege un obiect și pune‑l în golul din circuit.";
+    L.run((t) => C.set(on, 1, t)); return () => L.stop();
+  };
+
+  /* L8: circuit symbols game */
+  S.simboluri = (box) => {
+    const Y = [["bec", (g) => { svgEl("circle", { cx: 0, cy: 0, r: 30, "stroke-width": 4 }, g, "s-stroke"); svgEl("line", { x1: -21, y1: -21, x2: 21, y2: 21, "stroke-width": 4 }, g, "s-stroke"); svgEl("line", { x1: -21, y1: 21, x2: 21, y2: -21, "stroke-width": 4 }, g, "s-stroke"); }],
+      ["baterie (sursă)", (g) => { svgEl("line", { x1: -8, y1: -40, x2: -8, y2: 40, "stroke-width": 5 }, g, "s-stroke"); svgEl("line", { x1: 8, y1: -20, x2: 8, y2: 20, "stroke-width": 10 }, g, "s-stroke"); }],
+      ["întrerupător deschis", (g) => { svgEl("circle", { cx: -40, cy: 0, r: 5 }, g, "s-ink"); svgEl("circle", { cx: 40, cy: 0, r: 5 }, g, "s-ink"); svgEl("line", { x1: -40, y1: 0, x2: 30, y2: -30, "stroke-width": 4 }, g, "s-stroke"); }],
+      ["întrerupător închis", (g) => { svgEl("circle", { cx: -40, cy: 0, r: 5 }, g, "s-ink"); svgEl("circle", { cx: 40, cy: 0, r: 5 }, g, "s-ink"); svgEl("line", { x1: -40, y1: 0, x2: 40, y2: 0, "stroke-width": 4 }, g, "s-stroke"); }],
+      ["siguranță fuzibilă", (g) => { svgEl("rect", { x: -40, y: -14, width: 80, height: 28, "stroke-width": 4 }, g, "s-stroke"); svgEl("line", { x1: -60, y1: 0, x2: 60, y2: 0, "stroke-width": 4 }, g, "s-stroke"); }],
+      ["conductor (fir)", (g) => { svgEl("line", { x1: -70, y1: 0, x2: 70, y2: 0, "stroke-width": 4 }, g, "s-stroke"); }]];
+    const s = stage(box, 600, 200, "Un simbol de circuit electric"); const g = svgEl("g", { transform: "translate(300,100)" }, s);
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); let cur = 0, score = 0, n = 0;
+    const next = () => { cur = Math.floor(Math.random() * Y.length); g.innerHTML = ""; Y[cur][1](g); row.innerHTML = "";
+      const opts = [cur]; while (opts.length < 3) { const r = Math.floor(Math.random() * Y.length); if (!opts.includes(r)) opts.push(r); } opts.sort(() => Math.random() - 0.5);
+      opts.forEach((o) => button(row, Y[o][0], true).addEventListener("click", () => { n++; if (o === cur) score++; out.textContent = (o === cur ? "Corect! " : "Nu. Este „" + Y[cur][0] + "”. ") + "Scor: " + score + " din " + n; setTimeout(next, reduce ? 300 : 1100); })); };
+    out.textContent = "Ce simbol este acesta?"; next();
+  };
+
+  /* L9: series vs parallel */
+  S.serieparalel = (box) => {
+    const s = stage(box, 600, 300, "Becuri legate în serie sau în paralel"); const g = svgEl("g", {}, s);
+    const out = div(box, "lx-out"), note = div(box, "lx-note"); const row = div(box, "lx-row"); let mode = "serie", n = 2, burnt = false; const L = loop(); let bulbs = [];
+    const N = slider(box, "Număr de becuri", 1, 3, 1, 2, (v) => v + "");
+    const bulb = (x, y) => { const glow = svgEl("circle", { cx: x, cy: y, r: 30 }, g, "s-sun"); svgEl("circle", { cx: x, cy: y, r: 16, "stroke-width": 3 }, g, "s-glass"); const cross = svgEl("path", { d: "M" + (x - 10) + " " + (y - 10) + " l20 20 m0 -20 l-20 20", "stroke-width": 4, opacity: 0 }, g, "s-hot-st"); return { glow, cross }; };
+    const draw = () => { g.innerHTML = ""; bulbs = []; svgEl("rect", { x: 40, y: 120, width: 34, height: 60, rx: 5 }, g, "s-d"); txt(g, 57, 112, "+", 18);
+      if (mode === "serie") { svgEl("path", { d: "M57 120 V60 H540 V240 H57 V180", "stroke-width": 5 }, g, "s-stroke"); for (let k = 0; k < n; k++) bulbs.push(bulb(180 + k * (300 / Math.max(1, n - 1 || 1)) * (n > 1 ? 1 : 0) + (n === 1 ? 120 : 0), 60)); }
+      else { svgEl("path", { d: "M57 120 V40 H540 M57 180 V260 H540", "stroke-width": 5 }, g, "s-stroke"); for (let k = 0; k < n; k++) { const x = 200 + k * 140; svgEl("line", { x1: x, y1: 40, x2: x, y2: 260, "stroke-width": 5 }, g, "s-stroke"); bulbs.push(bulb(x, 150)); } }
+      const on = bulbs.map((b, k) => !(burnt && k === 0)); const lit = mode === "serie" ? (burnt ? 0 : 1 / n) : 1;
+      bulbs.forEach((b, k) => { b.glow.setAttribute("opacity", on[k] ? 0.95 * lit : 0); b.cross.setAttribute("opacity", burnt && k === 0 ? 1 : 0); });
+      out.textContent = mode === "serie" ? (burnt ? "Serie: un bec s‑a ars și circuitul s‑a întrerupt. Se sting TOATE." : n + " becuri în serie: luminează la fel, dar mai slab cu cât sunt mai multe.") : (burnt ? "Paralel: un bec s‑a ars, celelalte luminează în continuare." : n + " becuri în paralel: fiecare luminează la fel de tare ca unul singur.");
+      note.textContent = mode === "serie" ? "În serie curentul are un singur drum." : "În paralel fiecare bec are drumul lui. Așa sunt legate becurile din casă."; };
+    button(row, "În serie", true).addEventListener("click", () => { mode = "serie"; burnt = false; draw(); });
+    button(row, "În paralel", true).addEventListener("click", () => { mode = "paralel"; burnt = false; draw(); });
+    button(row, "Arde primul bec").addEventListener("click", () => { burnt = true; draw(); });
+    N.addEventListener("input", () => { n = +N.value; burnt = false; draw(); }); draw();
+  };
+
+  /* ================= U5: Fenomene optice ================= */
+  const ray = (parent, pts, cls, w) => svgEl("polyline", { points: pts.map((p) => p.join(",")).join(" "), "stroke-width": w || 4, "stroke-linecap": "round" }, parent, cls || "s-ray");
+
+  /* L1: light travels in straight lines (three cards with holes) */
+  S.gauri = (box) => {
+    const s = stage(box, 600, 240, "O lanternă, trei cartoane cu găuri și un ochi"); svgEl("rect", { x: 0, y: 0, width: 600, height: 240 }, s, "s-dark");
+    svgEl("rect", { x: 20, y: 100, width: 50, height: 40, rx: 6 }, s, "s-metal"); svgEl("circle", { cx: 74, cy: 120, r: 10 }, s, "s-sun");
+    const eye = svgEl("g", { transform: "translate(560,120)" }, s); svgEl("ellipse", { rx: 26, ry: 16 }, eye, "s-white"); svgEl("circle", { r: 9 }, eye, "s-b"); svgEl("circle", { r: 4 }, eye, "s-ink");
+    const cards = [160, 300, 440].map((x) => { const g = svgEl("g", {}, s); svgEl("rect", { x: x - 6, y: 20, width: 12, height: 200 }, g, "s-wood"); svgEl("rect", { x: x - 7, y: 112, width: 14, height: 16 }, g, "s-dark"); return g; });
+    const beam = svgEl("g", {}, s); const out = div(box, "lx-out"); const D = slider(box, "Mută cartonul din mijloc", -60, 60, 10, 30, (v) => (v > 0 ? "+" : "") + v);
+    const upd = () => { const d = +D.value; cards[1].setAttribute("transform", "translate(0," + d + ")"); beam.innerHTML = "";
+      if (d === 0) { ray(beam, [[84, 120], [540, 120]], "s-ray", 6); out.textContent = "Găurile sunt pe aceeași linie dreaptă: lumina ajunge la ochi!"; }
+      else { ray(beam, [[84, 120], [294, 120]], "s-ray", 6); out.textContent = "Cartonul din mijloc oprește lumina. Lumina nu ocolește: merge doar în linie dreaptă."; } };
+    D.addEventListener("input", upd); upd();
+  };
+
+  /* L1: speed of light */
+  S.vitezalumina = (box) => {
+    const R = [["Pământ → Lună", 384400], ["Soare → Pământ", 150000000], ["București → Constanța", 225]];
+    const s = stage(box, 600, 140, "Raza de lumină care pleacă spre o țintă"); svgEl("rect", { x: 0, y: 0, width: 600, height: 140 }, s, "s-dark");
+    const r = svgEl("line", { x1: 40, y1: 70, x2: 40, y2: 70, "stroke-width": 6, "stroke-linecap": "round" }, s, "s-ray"); const clock = txt(s, 300, 125, "", 18, "s-white");
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); const L = loop();
+    R.forEach(([n, km]) => button(row, n, true).addEventListener("click", () => { const sec = km / 300000; out.textContent = n + ": " + km.toLocaleString("ro-RO") + " km. Lumina face drumul în " + (sec < 1 ? num(sec * 1000, 2) + " milisecunde" : sec < 120 ? num(sec, 1) + " secunde" : Math.floor(sec / 60) + " minute și " + Math.round(sec % 60) + " secunde") + ".";
+      const show = Math.min(Math.max(sec, 0.3), 6); L.run((t) => { const f = Math.min(t / (reduce ? 0.01 : show), 1); r.setAttribute("x2", 40 + 520 * f); clock.textContent = "timp real: " + (f >= 1 ? (sec < 1 ? num(sec * 1000, 2) + " ms" : num(sec, 1) + " s") : "..."); if (f >= 1) return false; }); }));
+    out.textContent = "Lumina parcurge aproape 300 000 km în fiecare secundă."; return () => L.stop();
+  };
+
+  /* L2: shadow from a point source */
+  S.umbra = (box) => {
+    const s = stage(box, 600, 300, "Un bec mic, o minge și un perete pe care apare umbra"); svgEl("rect", { x: 0, y: 0, width: 600, height: 300 }, s, "s-dark");
+    svgEl("rect", { x: 540, y: 10, width: 30, height: 280 }, s, "s-white"); const lit = svgEl("g", {}, s); svgEl("circle", { cx: 60, cy: 150, r: 10 }, s, "s-sun");
+    const ball = svgEl("circle", { cy: 150, r: 30 }, s, "s-b"); const sh = svgEl("rect", { x: 540, width: 30 }, s, "s-ink");
+    const out = div(box, "lx-out"); const X = slider(box, "Distanța bec – minge", 180, 460, 20, 240, (v) => v + "");
+    const upd = () => { const x = +X.value, k = (540 - 60) / (x - 60), h = 30 * k; lit.innerHTML = "";
+      [[-1], [1]].forEach(([sg]) => ray(lit, [[60, 150], [540, 150 + sg * h]], "s-ray-dash", 2));
+      ball.setAttribute("cx", x); sh.setAttribute("y", 150 - h); sh.setAttribute("height", 2 * h);
+      out.textContent = "Umbra are " + num(2 * h / 60 * 10, 0) + " cm (mingea are 10 cm). " + (x < 250 ? "Mingea aproape de bec: umbră MARE." : x > 380 ? "Mingea aproape de perete: umbra e cât mingea." : "Umbra e mai mare decât mingea."); };
+    X.addEventListener("input", upd); upd();
+  };
+
+  /* L3: eclipses */
+  S.eclipsa = (box) => {
+    const s = stage(box, 600, 260, "Soarele, Pământul și Luna, pentru eclipse"); svgEl("rect", { x: 0, y: 0, width: 600, height: 260 }, s, "s-dark");
+    svgEl("circle", { cx: -40, cy: 130, r: 110 }, s, "s-sun"); const cone = svgEl("polygon", {}, s, "s-ink"); const earth = svgEl("circle", { cx: 400, cy: 130, r: 34 }, s, "s-b"); svgEl("circle", { cx: 400, cy: 130, r: 110, "stroke-width": 1, "stroke-dasharray": "4 6" }, s, "s-line");
+    const moon = svgEl("circle", { r: 12 }, s, "s-metal"); const mshadow = svgEl("polygon", {}, s, "s-ink");
+    const out = div(box, "lx-out"); const row = div(box, "lx-row"); let a = 90; const L = loop(); let target = null;
+    cone.setAttribute("points", "400,96 600,118 600,142 400,164");
+    const draw = () => { const r = a * Math.PI / 180, mx = 400 + 110 * Math.cos(r), my = 130 + 110 * Math.sin(r); moon.setAttribute("cx", mx); moon.setAttribute("cy", my);
+      const n = ((a % 360) + 360) % 360; mshadow.setAttribute("points", n > 170 && n < 190 ? mx + "," + (my - 12) + " 366,128 366,132 " + mx + "," + (my + 12) : "");
+      moon.setAttribute("class", n < 8 || n > 352 ? "s-ink" : "s-metal");
+      out.textContent = n > 172 && n < 188 ? "ECLIPSĂ DE SOARE: Luna trece între Soare și Pământ. Umbra ei cade pe Pământ." : n < 8 || n > 352 ? "ECLIPSĂ DE LUNĂ: Pământul e între Soare și Lună. Luna intră în umbra Pământului." : "Luna se rotește în jurul Pământului (o tură în aproximativ 27 de zile)."; };
+    button(row, "Eclipsă de Soare", true).addEventListener("click", () => (target = 180)); button(row, "Eclipsă de Lună", true).addEventListener("click", () => (target = 360));
+    button(row, "Rotește liber").addEventListener("click", () => (target = null));
+    let last = 0; L.run((t) => { const dt = Math.min(t - last, 0.05); last = t; if (target == null) a += dt * (reduce ? 0 : 30); else { const n = ((a % 360) + 360) % 360, tg = target % 360; let d = ((tg - n + 540) % 360) - 180; a += reduce ? d : d * 0.08; } draw(); });
+    return () => L.stop();
+  };
+
+  /* L4: reflection and refraction */
+  S.reflexie = (box) => {
+    const s = stage(box, 600, 320, "O rază de lumină care cade pe o oglindă sau pe apă"); svgEl("rect", { x: 0, y: 0, width: 600, height: 320 }, s, "s-dark");
+    const surf = svgEl("rect", { x: 40, y: 170, width: 520, height: 150 }, s, "s-metal"); svgEl("line", { x1: 300, y1: 20, x2: 300, y2: 310, "stroke-width": 2, "stroke-dasharray": "6 6" }, s, "s-line"); txt(s, 308, 36, "normala", 14, "s-white", "start");
+    const g = svgEl("g", {}, s); const out = div(box, "lx-out"); const row = div(box, "lx-row"); const I = slider(box, "Unghiul de incidență", 10, 80, 5, 40, (v) => v + "°"); let mode = "oglinda";
+    const upd = () => { const i = +I.value * Math.PI / 180, L = 170; g.innerHTML = ""; const sx = 300 - L * Math.sin(i), sy = 170 - L * Math.cos(i);
+      ray(g, [[sx, sy], [300, 170]], "s-ray", 5);
+      if (mode === "oglinda") { surf.setAttribute("class", "s-metal"); surf.setAttribute("height", 12); ray(g, [[300, 170], [300 + L * Math.sin(i), 170 - L * Math.cos(i)]], "s-ray", 5); out.textContent = "REFLEXIE: unghiul de reflexie = unghiul de incidență = " + I.value + "°. Lumina se întoarce în același mediu."; }
+      else { surf.setAttribute("class", "s-water"); surf.setAttribute("height", 150); const r = Math.asin(Math.sin(i) / 1.33); ray(g, [[300, 170], [300 + 150 * Math.tan(r), 320]], "s-ray", 5); ray(g, [[300, 170], [300 + 90 * Math.sin(i), 170 - 90 * Math.cos(i)]], "s-ray-dash", 2);
+        out.textContent = "REFRACȚIE: în apă raza se frânge și se APROPIE de normală (" + I.value + "° în aer, " + Math.round(r * 180 / Math.PI) + "° în apă). O parte din lumină se și reflectă."; } };
+    button(row, "Oglindă", true).addEventListener("click", () => { mode = "oglinda"; upd(); }); button(row, "Apă", true).addEventListener("click", () => { mode = "apa"; upd(); });
+    I.addEventListener("input", upd); upd();
+  };
+
   return S;
 })();

@@ -91,3 +91,7 @@
 @media (prefers-reduced-motion: reduce) {
   .game-root .lx-stage * { transition: none !important; }
 }
+.game-root .s-sky { fill: var(--color-scene-sky); }
+.game-root .s-hot-st { stroke: var(--color-scene-hot); fill: none; }
+.game-root .s-cold-st { stroke: var(--color-scene-cold); fill: none; }
+.game-root .s-ray-dash { stroke: var(--color-scene-light); fill: none; stroke-dasharray: 6 6; }

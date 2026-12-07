@@ -412,6 +412,316 @@ const LESSONS = {
         { q: "Un corp are greutatea 200 N (g = 10 N/kg). Masa lui este:", o: ["20 kg", "2000 kg", "200 kg"], c: 0, e: "m = G : g = 200 : 10 = 20 kg." },
         { q: "Care se schimbă de la o planetă la alta?", o: ["greutatea", "masa", "amândouă"], c: 0, e: "g diferă de la planetă la planetă, deci și greutatea." }
       ]
+    },
+    {
+      id: "u3-l1", unit: 3, n: 1, pages: "84–85", title: "Stare termică. Contact termic. Echilibru termic",
+      intro: "Pui o lingură rece în ceai fierbinte. După un timp lingura e caldă, iar ceaiul s‑a răcit puțin. Ce s‑a întâmplat?",
+      blocks: [
+        { t: "text", h: "Starea termică", html: "<p><b>Starea termică</b> arată cât de cald sau de rece este un corp. Când două corpuri se ating, spunem că sunt în <b>contact termic</b>.</p>" },
+        { t: "text", h: "Echilibrul termic", html: "<p>Căldura trece singură de la corpul <b>mai cald</b> la corpul <b>mai rece</b>. Cel cald se răcește, cel rece se încălzește, până ajung la fel de calde. Atunci sunt în <b>echilibru termic</b>.</p>", key: "Căldura trece de la cald la rece, până la echilibru termic." },
+        { t: "sim", sim: "echilibru", h: "Paharul fierbinte în apă rece", html: "<p>Pune paharul în vas și urmărește cele două termometre.</p>" },
+        { t: "facts", items: [["Mâna te poate păcăli", "o mână ținută în apă rece simte apa călduță ca fiind caldă"], ["Timp de relaxare", "timpul până la echilibrul termic; depinde de materiale"]] }
+      ],
+      quiz: [
+        { q: "Ce se întâmplă cu un pahar cu apă fierbinte lăsat în cameră?", o: ["se răcește până la temperatura camerei", "se încălzește mai tare", "rămâne fierbinte"], c: 0, e: "Cedează căldură aerului până la echilibru termic." },
+        { q: "Căldura trece singură:", o: ["de la corpul cald la cel rece", "de la corpul rece la cel cald", "nu trece"], c: 0, e: "Întotdeauna de la cald la rece." },
+        { q: "Două corpuri sunt în echilibru termic când:", o: ["au aceeași temperatură", "au aceeași masă", "au același volum"], c: 0, e: "Nu mai trece căldură între ele." },
+        { q: "Corpurile care se ating și pot schimba căldură sunt în:", o: ["contact termic", "repaus", "echilibru mecanic"], c: 0, e: "Contactul termic permite trecerea căldurii." },
+        { q: "De ce nu e bine să apreciem temperatura doar cu mâna?", o: ["simțurile ne pot înșela", "mâna e prea mică", "mâna nu simte nimic"], c: 0, e: "Senzația depinde de ce ai atins înainte. Folosim termometrul." }
+      ]
+    },
+    {
+      id: "u3-l2", unit: 3, n: 2, pages: "86–87", title: "Temperatura. Termometrul. Scări de temperatură",
+      intro: "Ca să nu ne certăm dacă afară e „cald” sau „răcoare”, măsurăm cu un număr: <b>temperatura</b>.",
+      blocks: [
+        { t: "text", h: "Temperatura și termometrul", html: "<p><b>Temperatura</b> este mărimea fizică ce arată starea termică a unui corp. Se măsoară cu <b>termometrul</b>. În termometrul cu lichid, lichidul se dilată când se încălzește și urcă în tub.</p>" },
+        { t: "text", h: "Scara Celsius și scara Kelvin", html: "<p>Pe scara <b>Celsius</b> (°C), gheața se topește la <b>0 °C</b> și apa fierbe la <b>100 °C</b>. Scara <b>Kelvin</b> (K) este scara oamenilor de știință: pornește de la cea mai mică temperatură posibilă, 0 K. Kelvinul este unitatea din SI.</p>", key: "<b>T (K) = t (°C) + 273</b>. Exemplu: 27 °C = 300 K." },
+        { t: "sim", sim: "termometru", h: "Termometrul cu două scări", html: "<p>Mută cursorul și citește temperatura pe ambele scări.</p>" },
+        { t: "facts", items: [["Anders Celsius", "a pus inițial 0 la fierbere și 100 la topire; scara a fost întoarsă după moartea lui"], ["Mercurul", "nu se mai folosește în termometre pentru că este foarte toxic"], ["0 K", "niciun corp nu poate fi mai rece de atât"]] }
+      ],
+      quiz: [
+        { q: "La ce temperatură fierbe apa pe scara Celsius (la presiune normală)?", o: ["100 °C", "0 °C", "273 °C"], c: 0, e: "Acesta este al doilea punct de reper al scării Celsius." },
+        { q: "Cât înseamnă 20 °C în kelvini?", o: ["293 K", "253 K", "20 K"], c: 0, e: "T = 20 + 273 = 293 K." },
+        { q: "Cât înseamnă 373 K în grade Celsius?", o: ["100 °C", "273 °C", "373 °C"], c: 0, e: "t = 373 − 273 = 100 °C." },
+        { q: "Unitatea de măsură a temperaturii în SI este:", o: ["kelvinul", "gradul Celsius", "joule‑ul"], c: 0, e: "Kelvinul este unitate fundamentală în SI." },
+        { q: "Termometrul cu lichid funcționează pentru că lichidul:", o: ["se dilată la încălzire", "își schimbă culoarea", "devine mai greu"], c: 0, e: "Lichidul ocupă mai mult loc și urcă în tub." }
+      ]
+    },
+    {
+      id: "u3-l3", unit: 3, n: 3, pages: "88–89", title: "Transmiterea căldurii. Încălzire și răcire",
+      intro: "Coada unei linguri de metal se încălzește în ceai, cea de lemn nu. Apa din oală se încălzește toată, deși focul e doar jos. Căldura are mai multe „drumuri”.",
+      blocks: [
+        { t: "text", h: "Conducția", html: "<p>Căldura trece prin corp, din aproape în aproape. <b>Metalele</b> sunt <b>buni conducători</b> de căldură. Lemnul, plasticul, polistirenul, lâna și aerul sunt <b>izolatori termici</b>.</p>" },
+        { t: "sim", sim: "conductie", h: "Linguri în ceai", html: "" },
+        { t: "text", h: "Convecția", html: "<p>În lichide și gaze, partea încălzită urcă, iar partea rece coboară. Se formează <b>curenți de convecție</b>. Așa se încălzește apa în oală și aerul în cameră.</p>" },
+        { t: "sim", sim: "convectie", h: "Apa din oală", html: "" },
+        { t: "text", h: "Radiația", html: "<p>Căldura Soarelui ajunge la noi prin spațiul gol, fără să atingă nimic. Simți și căldura unui foc de tabără de la distanță. Aceasta este <b>radiația termică</b>.</p>", key: "Trei drumuri: <b>conducție</b> (prin solide), <b>convecție</b> (lichide și gaze), <b>radiație</b> (chiar și prin vid)." },
+        { t: "facts", items: [["Polistirenul pe case", "izolează pereții: iarna păstrează căldura înăuntru, vara afară"], ["Apa caldă stă deasupra", "dacă pui apă caldă peste apă rece, ele nu se amestecă ușor"]] }
+      ],
+      quiz: [
+        { q: "Care este cel mai bun conducător de căldură?", o: ["cuprul", "lemnul", "plasticul"], c: 0, e: "Metalele conduc bine căldura." },
+        { q: "Apa din oală se încălzește în toată masa ei prin:", o: ["convecție", "conducție prin lemn", "reflexie"], c: 0, e: "Apa caldă urcă, cea rece coboară." },
+        { q: "Căldura Soarelui ajunge pe Pământ prin:", o: ["radiație", "convecție", "conducție"], c: 0, e: "Între Soare și Pământ e aproape vid; doar radiația trece." },
+        { q: "De ce au cratițele mânere din plastic sau lemn?", o: ["sunt izolatoare termice", "sunt mai grele", "sunt mai frumoase"], c: 0, e: "Nu lasă căldura să ajungă la mână." },
+        { q: "Polistirenul de pe pereții unei case este:", o: ["izolator termic", "conducător termic", "sursă de căldură"], c: 0, e: "Oprește trecerea căldurii prin perete." }
+      ]
+    },
+    {
+      id: "u3-l4", unit: 3, n: 4, pages: "90–91", title: "Dilatarea și contracția",
+      intro: "Vara, firele de curent atârnă mai jos decât iarna. Între șinele de tren sunt mici spații goale. Totul are legătură cu <b>dilatarea</b>.",
+      blocks: [
+        { t: "text", h: "Ce este dilatarea", html: "<p>Aproape toate corpurile, solide, lichide sau gaze, <b>își măresc dimensiunile când se încălzesc</b>. Aceasta este <b>dilatarea termică</b>. Când se răcesc, se micșorează: <b>contracția termică</b>.</p>", key: "Încălzire → dilatare (crește). Răcire → contracție (scade)." },
+        { t: "sim", sim: "dilatare", h: "Șinele de tren", html: "<p>Schimbă temperatura și privește rostul dintre șine.</p>" },
+        { t: "text", h: "Unde ne ajută și unde ne încurcă", html: "<p>Podurile au <b>rosturi de dilatare</b>, șinele au spații între ele, firele electrice se montează puțin lăsate. Fără ele, vara s‑ar îndoi șinele (manualul arată o astfel de linie deformată). Termometrul și borcanul cu capac strâns pus sub apă caldă folosesc dilatarea.</p>" },
+        { t: "facts", items: [["Turnul Eiffel", "vara e cu câțiva centimetri mai înalt decât iarna"], ["Pirometrul", "pyr = foc, metron = măsură: aparat pentru temperaturi foarte mari"]] }
+      ],
+      quiz: [
+        { q: "Ce se întâmplă cu o șină de fier când se încălzește?", o: ["se lungește", "se scurtează", "rămâne la fel"], c: 0, e: "Fierul se dilată la încălzire." },
+        { q: "De ce se lasă spații între șinele de cale ferată?", o: ["ca să aibă loc să se dilate vara", "ca să fie mai ieftin", "pentru zgomot"], c: 0, e: "Fără rost, șinele s‑ar deforma." },
+        { q: "Micșorarea dimensiunilor unui corp prin răcire se numește:", o: ["contracție", "dilatare", "topire"], c: 0, e: "Contracția termică este opusul dilatării." },
+        { q: "Firele electrice dintre stâlpi atârnă mai mult:", o: ["vara", "iarna", "la fel tot anul"], c: 0, e: "Vara sunt mai lungi, deci se lasă mai mult." },
+        { q: "Un capac de borcan înțepenit se desface mai ușor dacă îl ții sub apă:", o: ["caldă", "rece", "cu gheață"], c: 0, e: "Metalul capacului se dilată mai mult decât sticla." }
+      ]
+    },
+    {
+      id: "u3-l5", unit: 3, n: 5, pages: "92–95", title: "Transformări de stare de agregare",
+      intro: "Un cub de gheață lăsat pe masă devine apă. Apa din fiertor devine abur. Aburul de pe oglinda din baie devine picături. Substanța e aceeași, doar <b>starea</b> se schimbă.",
+      blocks: [
+        { t: "text", h: "Topirea și solidificarea", html: "<p><b>Topirea</b>: solid → lichid (gheața se topește la 0 °C). <b>Solidificarea</b>: lichid → solid (apa îngheață).</p>" },
+        { t: "text", h: "Vaporizarea și condensarea", html: "<p><b>Vaporizarea</b>: lichid → gaz. Poate fi lentă, la suprafață (<b>evaporare</b>, rufele se usucă), sau în toată masa lichidului (<b>fierbere</b>, la 100 °C pentru apă). <b>Condensarea</b>: gaz → lichid (aburul pe geam).</p>", key: "În timpul topirii și al fierberii, temperatura <b>rămâne constantă</b>, chiar dacă încălzim în continuare." },
+        { t: "sim", sim: "curba", h: "Graficul încălzirii gheții", html: "<p>Pune vasul pe foc și privește cele două „paliere” orizontale.</p>" },
+        { t: "text", h: "Atenție la experimente", html: "<p>Apa care fierbe și aburul ard pielea. Fă experimentele doar cu un adult și nu folosi singur surse de foc.</p>" },
+        { t: "facts", items: [["Plasma", "a patra stare de agregare: flacăra, fulgerul, stelele"], ["Roua", "vaporii din aer condensează noaptea pe iarba rece"]] }
+      ],
+      quiz: [
+        { q: "Gheața care devine apă este un exemplu de:", o: ["topire", "solidificare", "condensare"], c: 0, e: "Solid → lichid înseamnă topire." },
+        { q: "Aburul care formează picături pe oglindă este:", o: ["condensare", "evaporare", "topire"], c: 0, e: "Gaz → lichid înseamnă condensare." },
+        { q: "În timp ce apa fierbe la 100 °C și focul arde în continuare, temperatura apei:", o: ["rămâne 100 °C", "crește mereu", "scade"], c: 0, e: "Căldura primită transformă apa în vapori, nu o încălzește mai tare." },
+        { q: "Rufele ude se usucă pe sârmă prin:", o: ["evaporare", "fierbere", "solidificare"], c: 0, e: "Apa trece încet în vapori, la suprafață." },
+        { q: "Apa din tava de cuburi pusă în congelator suferă o:", o: ["solidificare", "topire", "vaporizare"], c: 0, e: "Lichid → solid." }
+      ]
+    },
+    {
+      id: "u4-l1", unit: 4, n: 1, pages: "102–103", title: "Magneți. Poli magnetici. Interacțiuni",
+      intro: "Magnetul de pe frigider ține o foaie, atrage agrafele, dar nu și o lingură de lemn. Ce poate face un magnet?",
+      blocks: [
+        { t: "text", h: "Ce atrage un magnet", html: "<p>Magnetul atrage corpurile din <b>fier</b>, <b>nichel</b>, <b>cobalt</b> și unele aliaje (oțelul). Nu atrage lemnul, plasticul, sticla, hârtia, aluminiul sau cuprul.</p>" },
+        { t: "text", h: "Polii magnetici", html: "<p>Orice magnet are doi poli: <b>Nord (N)</b> și <b>Sud (S)</b>. Polii de <b>același fel se resping</b>, polii <b>diferiți se atrag</b>. Dacă tai un magnet, obții doi magneți, fiecare cu N și S.</p>", key: "N–S se atrag. N–N și S–S se resping." },
+        { t: "sim", sim: "magneti", h: "Joacă‑te cu doi magneți", html: "" },
+        { t: "facts", items: [["Magnet permanent", "își păstrează mereu proprietățile (cel de pe frigider)"], ["Magnet temporar", "un cui atins de magnet atrage și el agrafe, dar doar o vreme"]] }
+      ],
+      quiz: [
+        { q: "Ce se întâmplă când apropii polul N al unui magnet de polul N al altuia?", o: ["se resping", "se atrag", "nimic"], c: 0, e: "Polii de același fel se resping." },
+        { q: "Care obiect este atras de magnet?", o: ["un cui de fier", "o riglă de plastic", "o monedă de aluminiu"], c: 0, e: "Fierul este atras de magnet." },
+        { q: "Tai un magnet în două. Ce obții?", o: ["doi magneți, fiecare cu N și S", "un pol N și un pol S separați", "două bucăți nemagnetice"], c: 0, e: "Polii nu se pot separa." },
+        { q: "Câți poli are un magnet?", o: ["doi", "unul", "trei"], c: 0, e: "Nord și Sud." },
+        { q: "Un cui atins de magnet atrage o vreme agrafe. Cuiul este un magnet:", o: ["temporar", "permanent", "electric"], c: 0, e: "Își pierde după un timp proprietățile magnetice." }
+      ]
+    },
+    {
+      id: "u4-l2", unit: 4, n: 2, pages: "104–105", title: "Magnetismul terestru. Busola",
+      intro: "Marinarii și drumeții se orientează cu un ac mic care arată mereu spre Nord: <b>busola</b>. Cine îl întoarce? Pământul însuși, care este un magnet uriaș.",
+      blocks: [
+        { t: "text", h: "Câmpul magnetic", html: "<p>În jurul unui magnet există o zonă în care el acționează: <b>câmpul magnetic</b>. Pilitura de fier presărată lângă magnet se așază pe niște linii: <b>liniile de câmp</b>.</p>" },
+        { t: "text", h: "Pământul, un magnet uriaș", html: "<p>Busola are un <b>ac magnetic</b>. Polul lui Nord arată spre Nordul geografic. Acolo, lângă Polul Nord geografic, se află de fapt <b>polul Sud magnetic</b> al Pământului, care atrage polul N al acului.</p>", key: "Acul busolei se orientează după câmpul magnetic al Pământului. Un magnet apropiat îl abate." },
+        { t: "sim", sim: "busola", h: "Busola și magnetul", html: "<p>Pune magnetul lângă busolă și mută‑l. Apoi ia‑l.</p>" },
+        { t: "facts", items: [["Păsările migratoare", "simt câmpul magnetic al Pământului și se orientează după el"], ["Țestoasele marine", "găsesc plaja unde își depun ouăle folosind câmpul magnetic"], ["RMN", "aparatul de la spital folosește un câmp magnetic foarte puternic"]] }
+      ],
+      quiz: [
+        { q: "Polul Nord al acului busolei arată spre:", o: ["Nordul geografic", "Sudul geografic", "Est"], c: 0, e: "Așa ne orientăm cu busola." },
+        { q: "Lângă Polul Nord geografic se află polul magnetic:", o: ["Sud", "Nord", "nu există pol"], c: 0, e: "Polul S magnetic atrage polul N al acului." },
+        { q: "Apropii un magnet de busolă. Acul:", o: ["se abate spre magnet", "rămâne nemișcat", "se rupe"], c: 0, e: "Magnetul apropiat e mai puternic decât câmpul Pământului." },
+        { q: "Pilitura de fier lângă un magnet arată:", o: ["liniile de câmp magnetic", "sarcinile electrice", "temperatura"], c: 0, e: "Se așază pe liniile câmpului magnetic." },
+        { q: "Ce animal folosește câmpul magnetic al Pământului ca să se orienteze?", o: ["porumbelul", "pisica de casă", "melcul"], c: 0, e: "Păsările migratoare au o adevărată busolă biologică." }
+      ]
+    },
+    {
+      id: "u4-l3", unit: 4, n: 3, pages: "106–107", title: "Structura atomică a substanței",
+      intro: "Totul în jurul nostru e făcut din bucățele extrem de mici, numite <b>atomi</b>. Un fir de păr are grosimea a sute de mii de atomi puși unul lângă altul.",
+      blocks: [
+        { t: "text", h: "Din ce e făcut atomul", html: "<p>Atomul are în centru un <b>nucleu</b>, cu <b>protoni</b> (sarcină pozitivă, +) și <b>neutroni</b> (fără sarcină). În jurul nucleului se mișcă <b>electronii</b> (sarcină negativă, −).</p>", key: "Într‑un atom sunt tot atâția protoni (+) câți electroni (−), deci atomul este <b>neutru</b>." },
+        { t: "sim", sim: "atom", h: "Construiește atomi", html: "<p>Alege un atom și numără sarcinile.</p>" },
+        { t: "text", h: "De ce contează", html: "<p>Electronii se pot muta de pe un corp pe altul. Când un corp primește electroni în plus, devine negativ. Când pierde electroni, devine pozitiv. Asta vom vedea la electrizare.</p>" }
+      ],
+      quiz: [
+        { q: "Ce sarcină are electronul?", o: ["negativă", "pozitivă", "nu are sarcină"], c: 0, e: "Electronul este negativ." },
+        { q: "Protonii se află:", o: ["în nucleu", "în jurul nucleului", "în afara atomului"], c: 0, e: "Protonii și neutronii formează nucleul." },
+        { q: "Un atom are 6 protoni. Câți electroni are, dacă e neutru?", o: ["6", "12", "3"], c: 0, e: "Atomul neutru are tot atâția electroni câți protoni." },
+        { q: "Neutronul are sarcina:", o: ["zero", "pozitivă", "negativă"], c: 0, e: "Neutronul este neutru electric." },
+        { q: "Un corp care a primit electroni în plus devine:", o: ["negativ", "pozitiv", "neutru"], c: 0, e: "Are exces de sarcină negativă." }
+      ]
+    },
+    {
+      id: "u4-l4", unit: 4, n: 4, pages: "108–109", title: "Electrizarea. Sarcina electrică",
+      intro: "Freci un balon de păr și el se lipește de perete. Părul se ridică după pieptene. Corpurile s‑au <b>electrizat</b>.",
+      blocks: [
+        { t: "text", h: "Electrizarea prin frecare", html: "<p>Când freci două corpuri, <b>electroni</b> trec de pe unul pe celălalt. Corpul care primește electroni devine <b>negativ</b>, cel care pierde electroni devine <b>pozitiv</b>.</p>", key: "Sarcinile de același fel se resping, sarcinile diferite se atrag." },
+        { t: "text", h: "Electroscopul", html: "<p><b>Electroscopul</b> arată dacă un corp e electrizat: atingi discul cu corpul, iar cele două foițe primesc sarcini de același fel și se depărtează. Dacă atingi discul cu mâna, sarcinile pleacă și foițele cad la loc.</p>" },
+        { t: "sim", sim: "electrizare", h: "Bagheta și electroscopul", html: "<p>Freacă bagheta, atinge electroscopul, apoi descarcă‑l cu mâna.</p>" },
+        { t: "text", h: "Alte feluri", html: "<p>Un corp se electrizează și prin <b>contact</b> cu un corp electrizat, sau doar prin apropiere, prin <b>influență</b>: electronii lui se adună într‑o parte.</p>" },
+        { t: "facts", items: [["Dragomir Hurmuzescu", "fizician român care a inventat în 1894 un electroscop foarte sensibil"], ["Pulover pe întuneric", "când îl scoți, auzi pocnete mici: sunt descărcări electrice"]] }
+      ],
+      quiz: [
+        { q: "Prin frecare, de pe un corp pe altul trec:", o: ["electroni", "protoni", "neutroni"], c: 0, e: "Doar electronii se mută ușor." },
+        { q: "Două corpuri încărcate negativ:", o: ["se resping", "se atrag", "nu interacționează"], c: 0, e: "Sarcinile de același fel se resping." },
+        { q: "Foițele electroscopului se depărtează pentru că:", o: ["au sarcini de același fel", "sunt prea grele", "sunt magnetice"], c: 0, e: "Sarcinile de același fel se resping." },
+        { q: "Un corp care a pierdut electroni este încărcat:", o: ["pozitiv", "negativ", "neutru"], c: 0, e: "Are mai mulți protoni decât electroni." },
+        { q: "Balonul frecat se lipește de perete. Este un exemplu de:", o: ["electrizare", "magnetism", "dilatare"], c: 0, e: "Balonul s‑a încărcat electric prin frecare." }
+      ]
+    },
+    {
+      id: "u4-l5", unit: 4, n: 5, pages: "110–111", title: "Fulgerul. Curentul electric",
+      intro: "În timpul furtunii, norii se încarcă cu sarcini electrice uriașe. Când sunt prea multe, ele „sar” printr‑o scânteie gigantică: <b>fulgerul</b>.",
+      blocks: [
+        { t: "text", h: "Fulger și trăsnet", html: "<p><b>Fulgerul</b> este o descărcare electrică între doi nori sau în același nor. <b>Trăsnetul</b> este descărcarea dintre nor și pământ. <b>Paratrăsnetul</b> este o tijă metalică ascuțită, legată la pământ, care conduce trăsnetul în pământ și protejează clădirea.</p>" },
+        { t: "sim", sim: "fulger", h: "Furtuna", html: "" },
+        { t: "text", h: "Curentul electric", html: "<p>Când sarcinile electrice se mișcă ordonat, apare <b>curentul electric</b>. În fulger el durează o fracțiune de secundă; în casă, prin fire, curge continuu cât timp aparatul e pornit.</p>", key: "Curentul electric = mișcarea ordonată a sarcinilor electrice." },
+        { t: "text", h: "Reguli în furtună", html: "<p>Nu te adăposti sub copaci înalți. În câmp deschis, ghemuiește‑te jos. Stai departe de apă și de obiecte metalice înalte.</p>" },
+        { t: "facts", items: [["Benjamin Franklin", "a legat fulgerul de electricitate și a construit primul paratrăsnet, în secolul XVIII"], ["Avioanele", "au tije ascuțite pe aripi care descarcă sarcinile adunate din frecarea cu aerul"]] }
+      ],
+      quiz: [
+        { q: "Trăsnetul este o descărcare electrică între:", o: ["nor și pământ", "doi nori", "două case"], c: 0, e: "Descărcarea dintre doi nori se numește fulger." },
+        { q: "Paratrăsnetul protejează clădirea pentru că:", o: ["conduce trăsnetul în pământ", "respinge norii", "oprește ploaia"], c: 0, e: "Curentul trece prin tija metalică în pământ." },
+        { q: "Curentul electric este:", o: ["mișcarea ordonată a sarcinilor electrice", "un magnet", "lumina becului"], c: 0, e: "Sarcinile se deplasează într‑o anumită direcție." },
+        { q: "În timpul unei furtuni, pe câmp, e periculos să stai:", o: ["sub un copac înalt", "ghemuit jos", "într‑o mașină închisă"], c: 0, e: "Copacii înalți atrag trăsnetul." },
+        { q: "Cine a inventat paratrăsnetul?", o: ["Benjamin Franklin", "Isaac Newton", "Anders Celsius"], c: 0, e: "Franklin l‑a montat întâi pe casa lui din Philadelphia." }
+      ]
+    },
+    {
+      id: "u4-l6", unit: 4, n: 6, pages: "112–113", title: "Generatoare, consumatori, circuite electrice",
+      intro: "Lanterna are o baterie, un bec, fire și un buton. Împreună formează un <b>circuit electric</b>.",
+      blocks: [
+        { t: "text", h: "Elementele circuitului", html: "<p><b>Generatorul</b> (baterie, acumulator, panou solar, generator eolian) pune în mișcare sarcinile. <b>Consumatorul</b> (bec, aparat electrocasnic, motor) funcționează cu curent. <b>Firele</b> leagă totul. <b>Întrerupătorul</b> deschide sau închide circuitul.</p>", key: "Becul luminează doar dacă circuitul este <b>închis</b>: un drum complet de la un capăt al bateriei la celălalt." },
+        { t: "sim", sim: "circuit", h: "Aprinde becul", html: "" },
+        { t: "facts", items: [["Pila Karpen", "inventată de românul Nicolae Vasilescu‑Karpen, se află la Muzeul Tehnic din București"], ["Panoul solar", "transformă lumina Soarelui direct în curent electric"]] }
+      ],
+      quiz: [
+        { q: "Care este generator?", o: ["bateria", "becul", "frigiderul"], c: 0, e: "Bateria produce curentul în circuit." },
+        { q: "Care este consumator?", o: ["becul", "bateria", "panoul solar"], c: 0, e: "Becul funcționează datorită curentului." },
+        { q: "Becul luminează când circuitul este:", o: ["închis", "deschis", "fără baterie"], c: 0, e: "Curentul are nevoie de un drum complet." },
+        { q: "Rolul întrerupătorului este să:", o: ["deschidă sau să închidă circuitul", "producă curent", "facă lumină"], c: 0, e: "Pornește și oprește curentul." },
+        { q: "Un generator eolian folosește energia:", o: ["vântului", "Soarelui", "apei din râu"], c: 0, e: "Eolian vine de la Eol, zeul vântului." }
+      ]
+    },
+    {
+      id: "u4-l7", unit: 4, n: 7, pages: "114–115", title: "Conductoare și izolatoare electrice",
+      intro: "Firul de la încărcător are în interior cupru și la exterior plastic. De ce două materiale diferite?",
+      blocks: [
+        { t: "text", h: "Conductoare și izolatoare", html: "<p><b>Conductoarele</b> lasă curentul electric să treacă: argintul, cuprul, aurul, aluminiul, fierul, grafitul, apa cu sare. <b>Izolatoarele</b> nu lasă curentul să treacă: plasticul, cauciucul, sticla, ceramica, lemnul uscat, aerul.</p>", key: "Firul: cupru în interior (conduce), plastic în exterior (ne protejează)." },
+        { t: "sim", sim: "conductoare", h: "Testează obiectele", html: "<p>Pune pe rând fiecare obiect în golul din circuit.</p>" },
+        { t: "facts", items: [["Argintul", "cel mai bun conductor; nu se folosește la fire pentru că e scump"], ["Corpul omenesc", "conduce curentul: de aceea nu atingem prizele și firele dezizolate"]] }
+      ],
+      quiz: [
+        { q: "Care material este conductor?", o: ["cuprul", "cauciucul", "sticla"], c: 0, e: "Metalele conduc curentul electric." },
+        { q: "De ce sunt firele electrice învelite în plastic?", o: ["plasticul este izolator", "plasticul conduce mai bine", "ca să fie colorate"], c: 0, e: "Plasticul ne protejează de curent." },
+        { q: "Pui o riglă de plastic în circuit. Becul:", o: ["nu se aprinde", "se aprinde", "se arde"], c: 0, e: "Plasticul este izolator." },
+        { q: "Ce material folosesc electricienii pe mânerele sculelor?", o: ["cauciuc sau plastic", "cupru", "aluminiu"], c: 0, e: "Izolatoarele îi protejează." },
+        { q: "Care dintre acestea este izolator?", o: ["aerul", "aluminiul", "fierul"], c: 0, e: "Aerul uscat nu conduce curentul în condiții obișnuite." }
+      ]
+    },
+    {
+      id: "u4-l8", unit: 4, n: 8, pages: "116–117", title: "Circuitul electric simplu. Simboluri",
+      intro: "Electricienii nu desenează becuri și baterii adevărate. Folosesc <b>simboluri</b> simple, pe care le înțelege oricine, în orice țară.",
+      blocks: [
+        { t: "text", h: "Schema electrică", html: "<p>Un <b>circuit simplu</b> are: o sursă (baterie), un consumator (bec), un întrerupător și fire. Desenul lui cu simboluri se numește <b>schemă electrică</b>. Firele se desenează cu linii drepte.</p>", key: "Bateria: o linie lungă (+) și una scurtă și groasă (−). Becul: un cerc cu un X." },
+        { t: "sim", sim: "simboluri", h: "Recunoaște simbolul", html: "<p>Alege numele corect. Joacă de mai multe ori.</p>" },
+        { t: "text", h: "Siguranța fuzibilă", html: "<p>Protejează circuitul: dacă trece un curent prea mare, firul ei subțire se topește și întrerupe circuitul. În tabloul electric al casei sunt siguranțe de 10 A, 16 A sau 20 A.</p>" }
+      ],
+      quiz: [
+        { q: "Cum se desenează becul într‑o schemă?", o: ["un cerc cu un X", "un dreptunghi", "o linie"], c: 0, e: "Este simbolul standard al becului." },
+        { q: "La simbolul bateriei, linia lungă reprezintă polul:", o: ["pozitiv (+)", "negativ (−)", "nu contează"], c: 0, e: "Linia lungă = +, linia scurtă = −." },
+        { q: "Ce rol are siguranța fuzibilă?", o: ["întrerupe circuitul la curent prea mare", "aprinde becul", "produce curent"], c: 0, e: "Protejează aparatele și instalația." },
+        { q: "Un circuit simplu conține:", o: ["sursă, consumator, întrerupător și fire", "doar un bec", "doar o baterie"], c: 0, e: "Toate elementele formează un drum închis." },
+        { q: "Desenul unui circuit cu simboluri se numește:", o: ["schemă electrică", "hartă", "grafic"], c: 0, e: "Schema arată cum sunt legate elementele." }
+      ]
+    },
+    {
+      id: "u4-l9", unit: 4, n: 9, pages: "118–121", title: "Gruparea becurilor în serie și în paralel",
+      intro: "În instalațiile vechi de brad, dacă se ardea un bec, se stingea toată instalația. Acasă, când se arde becul din bucătărie, cel din sufragerie merge în continuare. De ce?",
+      blocks: [
+        { t: "text", h: "În serie", html: "<p>Becurile sunt legate <b>unul după altul</b>, pe un singur drum. Luminează la fel, dar mai slab cu cât sunt mai multe. Dacă unul se arde, <b>se sting toate</b>.</p>" },
+        { t: "text", h: "În paralel", html: "<p>Fiecare bec are <b>drumul lui</b> spre baterie. Fiecare luminează la fel de tare, oricâte ar fi. Dacă unul se arde, <b>celelalte merg</b> în continuare.</p>", key: "Serie: un singur drum. Paralel: drumuri separate. Casa noastră are prizele și becurile în paralel." },
+        { t: "sim", sim: "serieparalel", h: "Compară cele două legări", html: "<p>Schimbă numărul de becuri, apoi „arde” un bec.</p>" },
+        { t: "text", h: "Reguli de siguranță", html: "<p>Nu atinge părți aflate sub tensiune, nu desface aparate băgate în priză, nu folosi aparate cu fire stricate și nu improviza instalații.</p>" }
+      ],
+      quiz: [
+        { q: "Trei becuri în serie: unul se arde. Ce se întâmplă cu celelalte?", o: ["se sting", "luminează mai tare", "luminează la fel"], c: 0, e: "Circuitul are un singur drum, care s‑a întrerupt." },
+        { q: "Becurile din casă sunt legate:", o: ["în paralel", "în serie", "nu sunt legate"], c: 0, e: "Fiecare funcționează independent." },
+        { q: "Adaugi becuri în serie. Lumina fiecărui bec:", o: ["scade", "crește", "rămâne la fel"], c: 0, e: "Curentul scade când crește numărul de becuri în serie." },
+        { q: "Adaugi becuri în paralel. Lumina fiecărui bec:", o: ["rămâne la fel", "scade", "crește"], c: 0, e: "Fiecare are drumul lui la baterie." },
+        { q: "Într‑o legare în paralel, un bec ars:", o: ["nu le afectează pe celelalte", "le stinge pe toate", "le face să clipească"], c: 0, e: "Celelalte drumuri rămân închise." }
+      ]
+    },
+    {
+      id: "u5-l1", unit: 5, n: 1, pages: "126–129", title: "Propagarea rectilinie a luminii. Viteza luminii",
+      intro: "Într‑o cameră întunecată cu praf, raza de soare care intră pe geam se vede ca o linie dreaptă. Lumina merge <b>drept</b>.",
+      blocks: [
+        { t: "text", h: "Surse de lumină și corpuri luminate", html: "<p><b>Sursele de lumină</b> produc lumină: naturale (Soarele, stelele, licuricii, fulgerul) sau artificiale (becul, lanterna, LED‑ul). Luna nu e sursă: ea doar <b>reflectă</b> lumina Soarelui. Vedem un corp când lumina de la el ajunge în ochii noștri.</p>" },
+        { t: "text", h: "Transparent, translucid, opac", html: "<p><b>Transparente</b>: lasă lumina să treacă (geamul, apa curată). <b>Translucide</b>: lasă să treacă doar o parte (hârtia de calc, sticla mată). <b>Opace</b>: nu lasă lumina să treacă (lemnul, metalul, corpul tău).</p>" },
+        { t: "text", h: "Lumina merge în linie dreaptă", html: "<p>Într‑un mediu omogen lumina se propagă <b>rectiliniu</b>. Un fascicul foarte îngust îl desenăm ca o <b>rază de lumină</b>: o linie cu o săgeată.</p>", key: "Lumina se propagă în linie dreaptă, cu aproape <b>300 000 km/s</b> în aer și vid." },
+        { t: "sim", sim: "gauri", h: "Experimentul cu trei cartoane", html: "<p>Mută cartonul din mijloc până când lumina ajunge la ochi.</p>" },
+        { t: "sim", sim: "vitezalumina", h: "Cât de repede vine lumina?", html: "" },
+        { t: "facts", items: [["Laser", "nu îndrepta niciodată un laser spre ochii cuiva!"], ["Ole Rømer", "a arătat în 1676, privind un satelit al lui Jupiter, că lumina are o viteză finită"], ["8 minute", "atât ne „întârzie” lumina Soarelui"]] }
+      ],
+      quiz: [
+        { q: "Care este sursă de lumină?", o: ["Soarele", "Luna", "oglinda"], c: 0, e: "Luna și oglinda doar reflectă lumina." },
+        { q: "Un geam curat este un corp:", o: ["transparent", "opac", "translucid"], c: 0, e: "Lasă lumina să treacă aproape toată." },
+        { q: "Hârtia de calc este:", o: ["translucidă", "transparentă", "opacă"], c: 0, e: "Lasă să treacă doar o parte din lumină." },
+        { q: "Viteza luminii în aer este aproximativ:", o: ["300 000 km/s", "300 km/h", "340 m/s"], c: 0, e: "340 m/s este viteza sunetului." },
+        { q: "Prin trei găuri aliniate vezi lumina lanternei. Asta arată că lumina:", o: ["se propagă în linie dreaptă", "ocolește obstacolele", "e foarte caldă"], c: 0, e: "Dacă muți un carton, lumina e oprită." }
+      ]
+    },
+    {
+      id: "u5-l2", unit: 5, n: 2, pages: "130–131", title: "Umbra",
+      intro: "Faci cu mâinile umbre de animale pe perete. Cum se formează umbra și de ce o poți face mai mare sau mai mică?",
+      blocks: [
+        { t: "text", h: "Cum apare umbra", html: "<p>Un corp <b>opac</b> oprește lumina. În spatele lui rămâne o zonă în care lumina nu ajunge: <b>umbra</b>. Pentru că lumina merge în linie dreaptă, umbra are forma corpului.</p>", key: "Cu cât corpul e mai aproape de sursă, cu atât umbra e mai mare." },
+        { t: "sim", sim: "umbra", h: "Mingea și becul", html: "<p>Apropie și depărtează mingea de bec.</p>" },
+        { t: "text", h: "Umbra și penumbra", html: "<p>O sursă foarte mică dă o umbră cu margini clare. O sursă mare (o lampă lată, Soarele) dă în jurul umbrei o zonă doar puțin întunecată: <b>penumbra</b>.</p>" },
+        { t: "facts", items: [["Umbra ta pe zi", "dimineața și seara e lungă, la amiază e scurtă, pentru că Soarele e sus"], ["Ceasul solar", "arată ora după umbra unui băț"]] }
+      ],
+      quiz: [
+        { q: "Umbra se formează în spatele unui corp:", o: ["opac", "transparent", "luminos"], c: 0, e: "Corpul opac oprește lumina." },
+        { q: "Apropii mâna de lanternă. Umbra de pe perete:", o: ["se mărește", "se micșorează", "dispare"], c: 0, e: "Razele de la sursă se depărtează mai mult după mână." },
+        { q: "Umbra are forma corpului pentru că lumina:", o: ["se propagă în linie dreaptă", "este colorată", "este caldă"], c: 0, e: "Razele trec pe lângă marginile corpului." },
+        { q: "Când este umbra ta cea mai scurtă într‑o zi senină?", o: ["la amiază", "dimineața", "seara"], c: 0, e: "Soarele e cel mai sus pe cer." },
+        { q: "Zona doar puțin întunecată din jurul umbrei se numește:", o: ["penumbră", "reflexie", "eclipsă"], c: 0, e: "Apare la sursele de lumină mari." }
+      ]
+    },
+    {
+      id: "u5-l3", unit: 5, n: 3, pages: "132–133", title: "Eclipsele",
+      intro: "Ziua se face brusc noapte, păsările tac. Pe 11 august 1999, în România s‑a văzut o eclipsă totală de Soare. Cum e posibil?",
+      blocks: [
+        { t: "text", h: "Eclipsa de Soare", html: "<p>Luna trece <b>între Soare și Pământ</b>. Umbra Lunii cade pe o mică parte a Pământului. Acolo Soarele e acoperit.</p>" },
+        { t: "text", h: "Eclipsa de Lună", html: "<p>Pământul trece <b>între Soare și Lună</b>. Luna intră în umbra Pământului și se întunecă, adesea roșiatică. Se vede de oriunde e noapte pe Pământ.</p>", key: "Eclipsele arată că lumina merge drept și formează umbre." },
+        { t: "sim", sim: "eclipsa", h: "Soarele, Pământul și Luna", html: "<p>Desenul nu respectă mărimile și distanțele reale.</p>" },
+        { t: "text", h: "Atenție la ochi!", html: "<p>Nu privi niciodată Soarele direct, nici în timpul eclipsei. Se folosesc doar filtre solare speciale. Ochelarii de soare <b>nu</b> protejează.</p>" },
+        { t: "facts", items: [["1961 și 1999", "ultimele eclipse totale de Soare văzute din România; în 1999 maximul a fost la Râmnicu Vâlcea"], ["3 septembrie 2081", "următoarea eclipsă totală de Soare vizibilă din România"], ["27,3 zile", "atât îi trebuie Lunii să facă o tură în jurul Pământului"]] }
+      ],
+      quiz: [
+        { q: "La eclipsa de Soare, între Soare și Pământ se află:", o: ["Luna", "Marte", "nimic"], c: 0, e: "Luna acoperă Soarele." },
+        { q: "La eclipsa de Lună, Luna intră în umbra:", o: ["Pământului", "Soarelui", "lui Jupiter"], c: 0, e: "Pământul e între Soare și Lună." },
+        { q: "Cum poți privi în siguranță o eclipsă de Soare?", o: ["cu un filtru solar special", "cu ochelari de soare", "direct, pentru scurt timp"], c: 0, e: "Altfel ochiul poate fi grav rănit." },
+        { q: "Ce eclipsă se poate vedea de oriunde e noapte pe Pământ?", o: ["eclipsa de Lună", "eclipsa de Soare", "niciuna"], c: 0, e: "Luna întunecată e vizibilă pe toată partea de noapte." },
+        { q: "În ce an s‑a văzut ultima eclipsă totală de Soare din România?", o: ["1999", "2015", "1961"], c: 0, e: "11 august 1999 (înainte, în 1961)." }
+      ]
+    },
+    {
+      id: "u5-l4", unit: 5, n: 4, pages: "134–137", title: "Reflexia și refracția luminii",
+      intro: "Te vezi în oglindă. Un creion pus în pahar cu apă pare frânt. Ambele sunt jocuri ale luminii când ajunge la o suprafață.",
+      blocks: [
+        { t: "text", h: "Reflexia", html: "<p>Lumina care cade pe o oglindă <b>se întoarce</b> în același mediu. Unghiul cu care vine (față de <b>normală</b>, linia perpendiculară pe oglindă) este egal cu unghiul cu care pleacă.</p>", key: "Reflexie: <b>unghiul de reflexie = unghiul de incidență</b>." },
+        { t: "text", h: "Refracția", html: "<p>Când lumina trece dintr‑un mediu transparent în altul (din aer în apă), își <b>schimbă direcția</b>. Din aer în apă raza se <b>apropie de normală</b>; din apă în aer se depărtează. De aceea fundul apei pare mai aproape decât este.</p>" },
+        { t: "sim", sim: "reflexie", h: "Raza pe oglindă și pe apă", html: "<p>Schimbă unghiul și alege suprafața.</p>" },
+        { t: "facts", items: [["Fibra optică", "lumina se reflectă în interiorul firului de sticlă (reflexie totală) și transmite internetul"], ["Peștele din râu", "pare mai sus decât e: pescarii știu asta"]] }
+      ],
+      quiz: [
+        { q: "Raza cade pe oglindă sub 30° față de normală. Se reflectă sub:", o: ["30°", "60°", "90°"], c: 0, e: "Unghiul de reflexie e egal cu cel de incidență." },
+        { q: "Creionul din pahar pare frânt din cauza:", o: ["refracției", "reflexiei", "umbrei"], c: 0, e: "Lumina își schimbă direcția la trecerea din apă în aer." },
+        { q: "Din aer în apă, raza refractată:", o: ["se apropie de normală", "se depărtează de normală", "nu se schimbă"], c: 0, e: "Apa este mai densă optic decât aerul." },
+        { q: "Copacii se văd oglindiți într‑un lac datorită:", o: ["reflexiei", "refracției", "dilatării"], c: 0, e: "Suprafața apei liniștite reflectă lumina ca o oglindă." },
+        { q: "Normala este:", o: ["linia perpendiculară pe suprafață în punctul de incidență", "raza reflectată", "oglinda"], c: 0, e: "Față de ea măsurăm unghiurile." }
+      ]
     }
 
   ]
