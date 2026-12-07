@@ -103,6 +103,27 @@
   --color-card-edge: color-mix(in srgb, #23303d 15%, transparent); /* playing-card border */
   --color-timer-low: #b3362f;         /* timer about to run out                            */
 
+  /* --- Colour: animated lessons (scenes keep these in every theme) ------ */
+  --color-scene-sky: #dcecf7;         /* scene background                                */
+  --color-scene-ink: #23303d;         /* labels drawn on a scene                         */
+  --color-scene-line: #9aa4ae;        /* guides, axes, metal                             */
+  --color-scene-track: #c8553d;       /* running track                                   */
+  --color-scene-grass: #7fb069;
+  --color-scene-road: #4a4f57;
+  --color-scene-lane: #f2d48a;
+  --color-scene-water: #7fb7e6;
+  --color-scene-glass: #eef6fc;
+  --color-scene-wood: #b07a45;
+  --color-scene-hot: #d8452f;
+  --color-scene-cold: #3d7fc1;
+  --color-scene-light: #f2c300;       /* light rays, bulbs, the Sun                      */
+  --color-scene-dark: #2b3440;        /* shadows, night                                  */
+  --color-scene-white: #ffffff;
+  --color-scene-a: #2563a8;           /* series colours for runners, cars, lines         */
+  --color-scene-b: #c9872a;
+  --color-scene-c: #176b63;
+  --color-scene-d: #b3362f;
+
   /* --- Typography ------------------------------------------------------ */
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;

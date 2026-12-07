@@ -3,13 +3,13 @@
    (no "close the app to update"); the saved copy is used only offline.
    RULE: when you add, rename or delete a file in site/, update PRECACHE_FILES
    and raise CACHE_VERSION. tools/check-site.mjs fails if the list is wrong. */
-const CACHE_VERSION = "playludiq-v42";
+const CACHE_VERSION = "playludiq-v43";
 const OFFLINE_FALLBACK = "index.html";
 const PRECACHE_FILES = [
   "./",
   "index.html", "jocuri.html", "scoala.html", "404.html",
   "confidentialitate.html", "cookies.html", "termeni.html",
-  "integrame.html", "cuvantul.html", "criptograma.html", "roata.html", "potriviri.html",
+  "integrame.html", "cuvantul.html", "criptograma.html", "roata.html", "potriviri.html", "fizica-6.html",
   "quiz.html", "trivia.html", "fotbal.html",
   "piramida.html", "napoleon.html", "ceasul.html", "klondike.html",
   "septica.html", "popa.html", "macao.html",
@@ -25,6 +25,7 @@ const PRECACHE_FILES = [
   "features/criptograma/criptograma.styles.css", "features/criptograma/criptograma.game.js",
   "features/roata/roata.styles.css", "features/roata/roata.game.js",
   "features/potriviri/potriviri.styles.css", "features/potriviri/potriviri.game.js",
+  "features/lectii/lectii.styles.css", "features/lectii/lectii.sims.js", "features/lectii/lectii.data.js", "features/lectii/lectii.game.js",
   "features/quiz/quiz.styles.css", "features/quiz/quiz.data.js", "features/quiz/quiz.game.js",
   "features/trivia/trivia.styles.css", "features/trivia/trivia.data.js", "features/trivia/trivia.game.js",
   "features/fotbal/fotbal.styles.css", "features/fotbal/fotbal.data.js", "features/fotbal/fotbal.game.js",
