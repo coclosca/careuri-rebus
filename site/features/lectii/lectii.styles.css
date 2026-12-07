@@ -145,3 +145,9 @@
 @media (prefers-reduced-motion: reduce) { .game-root .pop, .game-root .k-item { animation: none; } }
 .game-root .lx-item.lx-math .lx-num { background: var(--color-scene-c); color: var(--color-scene-white); }
 .game-root .lx-item.lx-read .lx-num { background: var(--color-scene-d); color: var(--color-scene-white); }
+.game-root .k-sent { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1); margin-top: var(--space-2); }
+.game-root .k-wtile { padding: var(--space-1) var(--space-3); min-height: var(--tap-target); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-ink); font: var(--weight-bold) var(--text-xl) / 1.2 var(--font-body); }
+.game-root .k-wtile.on { background: var(--color-correct-soft); border-color: var(--color-accent); }
+.game-root .k-gap { color: var(--color-wrong); }
+.game-root .k-abc { grid-template-columns: repeat(5, 1fr); margin-bottom: var(--space-3); }
+.game-root .k-abc .k-cell { font-size: var(--text-xl); }

@@ -317,6 +317,435 @@ const LESSONS = {
  },
  "lessons": [
   {
+   "id": "r1-l1",
+   "unit": 1,
+   "n": 1,
+   "pages": "18",
+   "subj": "Comunicare",
+   "title": "Propoziția și cuvântul",
+   "intro": "Când vorbim, spunem <b>propoziții</b>. O propoziție este făcută din <b>cuvinte</b>. „Ana are un măr.” are 4 cuvinte.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Propoziția",
+     "html": "<p>Propoziția spune ceva întreg: <b>Radu citește.</b> La început scriem cu literă mare, la sfârșit punem punct.</p>",
+     "key": "Între cuvinte lăsăm un spațiu, cât un deget."
+    },
+    {
+     "t": "sim",
+     "sim": "propozitie",
+     "h": "Numără cuvintele",
+     "html": "<p>Ascultă propoziția, atinge fiecare cuvânt și spune câte sunt.</p>",
+     "opt": {
+      "items": [
+       [
+        "Ana are un măr.",
+        "🍎"
+       ],
+       [
+        "Radu citește.",
+        "📖"
+       ],
+       [
+        "Pisica doarme.",
+        "🐱"
+       ],
+       [
+        "Mama face o prăjitură.",
+        "🎂"
+       ],
+       [
+        "Câinele aleargă în parc.",
+        "🐕"
+       ],
+       [
+        "Soarele strălucește.",
+        "☀️"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte cuvinte are propoziția „Radu citește.”?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "c": 0,
+     "e": "Radu / citește: 2 cuvinte."
+    },
+    {
+     "q": "Câte cuvinte are propoziția „Ana are un măr.”?",
+     "o": [
+      "4",
+      "3",
+      "5"
+     ],
+     "c": 0,
+     "e": "Ana / are / un / măr: 4 cuvinte."
+    },
+    {
+     "q": "Cu ce începem să scriem o propoziție?",
+     "o": [
+      "cu literă mare",
+      "cu literă mică",
+      "cu punct"
+     ],
+     "c": 0,
+     "e": "Prima literă a propoziției este mare."
+    },
+    {
+     "q": "Ce punem la sfârșitul propoziției „Pisica doarme”?",
+     "o": [
+      "punct",
+      "virgulă",
+      "nimic"
+     ],
+     "c": 0,
+     "e": "Pisica doarme."
+    },
+    {
+     "q": "Ce lăsăm între două cuvinte când scriem?",
+     "o": [
+      "un spațiu",
+      "o literă",
+      "un punct"
+     ],
+     "c": 0,
+     "e": "Un spațiu cât un deget."
+    }
+   ]
+  },
+  {
+   "id": "r1-l2",
+   "unit": 1,
+   "n": 2,
+   "pages": "19–21",
+   "subj": "Comunicare",
+   "title": "Silaba și sunetul",
+   "intro": "Cuvintele se împart în bucăți mici, numite <b>silabe</b>. Bate din palme: <b>ma-ma</b> (2 bătăi), <b>pi-si-că</b> (3 bătăi).",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Silaba",
+     "html": "<p>Spune cuvântul rar și bate din palme la fiecare bucată: <b>ca-să</b>, <b>flu-tu-re</b>. Fiecare bătaie este o silabă.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "palme",
+     "h": "Bate din palme",
+     "html": "<p>Câte silabe are fiecare cuvânt?</p>",
+     "opt": {
+      "items": [
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "ca-să",
+        "🏠"
+       ],
+       [
+        "pi-si-că",
+        "🐱"
+       ],
+       [
+        "flu-tu-re",
+        "🦋"
+       ],
+       [
+        "soa-re",
+        "☀️"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "ba-na-nă",
+        "🍌"
+       ],
+       [
+        "hi-po-po-tam",
+        "🦛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Sunetul",
+     "html": "<p>Silabele sunt făcute din <b>sunete</b>. În cuvântul <b>pom</b> auzim trei sunete: p, o, m. Când scriem un sunet, folosim o <b>literă</b>.</p>",
+     "key": "Auzim sunete, scriem litere."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte silabe are cuvântul „ca-să” 🏠?",
+     "o": [
+      "2",
+      "1",
+      "3"
+     ],
+     "c": 0,
+     "e": "ca-să: 2 silabe."
+    },
+    {
+     "q": "Câte silabe are cuvântul „pom” 🌳?",
+     "o": [
+      "1",
+      "2",
+      "3"
+     ],
+     "c": 0,
+     "e": "pom: o singură silabă."
+    },
+    {
+     "q": "Câte silabe are cuvântul „pi-si-că” 🐱?",
+     "o": [
+      "3",
+      "2",
+      "4"
+     ],
+     "c": 0,
+     "e": "pi-si-că: 3 silabe."
+    },
+    {
+     "q": "Câte sunete auzi în cuvântul „pom”?",
+     "o": [
+      "3",
+      "1",
+      "2"
+     ],
+     "c": 0,
+     "e": "p - o - m: 3 sunete."
+    },
+    {
+     "q": "Când scriem un sunet folosim:",
+     "o": [
+      "o literă",
+      "o cifră",
+      "o silabă"
+     ],
+     "c": 0,
+     "e": "Sunetul se scrie cu literă."
+    }
+   ]
+  },
+  {
+   "id": "r2-l1",
+   "unit": 2,
+   "n": 1,
+   "pages": "24–25",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele a, A",
+   "intro": "Deschide gura mare, ca la doctor, și spune „aaa”. Acesta este sunetul <b>a</b>, primul din alfabet!",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera a",
+     "html": "<p>Litera <b>A</b> mare și litera <b>a</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "a",
+      "U": "A",
+      "lo": "a",
+      "sound": "a, ca în avion",
+      "words": [
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "albină",
+        "🐝"
+       ],
+       [
+        "arici",
+        "🦔"
+       ],
+       [
+        "ananas",
+        "🍍"
+       ],
+       [
+        "ac",
+        "🪡"
+       ],
+       [
+        "apă",
+        "💧"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "lupă",
+        "🔍"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "A mare și a mic",
+     "html": "<p>Scriem cu <b>A</b> mare la începutul numelor de oameni: <b>Ana</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul a?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "a",
+      "words": [
+       [
+        "avion",
+        "✈️",
+        0
+       ],
+       [
+        "albină",
+        "🐝",
+        0
+       ],
+       [
+        "arici",
+        "🦔",
+        0
+       ],
+       [
+        "pat",
+        "🛏️",
+        1
+       ],
+       [
+        "cal",
+        "🐎",
+        1
+       ],
+       [
+        "foca",
+        "🦭",
+        2
+       ],
+       [
+        "lupa",
+        "🔍",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>a</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "a",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "l",
+       "r"
+      ],
+      "words": [
+       [
+        "A-na",
+        "Ana",
+        "👧"
+       ],
+       [
+        "a-vi-on",
+        "avion",
+        "✈️"
+       ],
+       [
+        "a-ri-ci",
+        "arici",
+        "🦔"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>A</b> și <b>a</b>.</p>",
+     "opt": {
+      "L": "a",
+      "U": "A"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul a?",
+     "o": [
+      "✈️ avion",
+      "🧺 coș",
+      "💇 păr"
+     ],
+     "c": 0,
+     "e": "<b>avion</b> are a."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>a</b>?",
+     "say": "Ce silabă fac m și a?",
+     "o": [
+      "ma",
+      "am",
+      "na"
+     ],
+     "c": 0,
+     "e": "m + a = ma."
+    },
+    {
+     "q": "Unde auzi a în cuvântul „lupa” 🔍?",
+     "say": "Unde auzi a în cuvântul lupa?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "lupa: a se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Ana</b>?",
+     "say": "Cum scriem numele Ana? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „avion”?",
+     "say": "Câte silabe are cuvântul avion?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "a-vi-on: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
    "id": "r2-l2",
    "unit": 2,
    "n": 2,
@@ -535,6 +964,1843 @@ const LESSONS = {
    ]
   },
   {
+   "id": "r2-l3",
+   "unit": 2,
+   "n": 3,
+   "pages": "28–29",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele u, U",
+   "intro": "Țuguie buzele ca pentru un fluier și spune „uuu”, ca vântul. Acesta este sunetul <b>u</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera u",
+     "html": "<p>Litera <b>U</b> mare și litera <b>u</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "u",
+      "U": "U",
+      "lo": "u",
+      "sound": "u, ca în urs",
+      "words": [
+       [
+        "urs",
+        "🐻"
+       ],
+       [
+        "ou",
+        "🥚"
+       ],
+       [
+        "unu",
+        "1️⃣"
+       ],
+       [
+        "umbrelă",
+        "☂️"
+       ],
+       [
+        "ureche",
+        "👂"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "struguri",
+        "🍇"
+       ],
+       [
+        "fum",
+        "💨"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "U mare și u mic",
+     "html": "<p>Scriem cu <b>U</b> mare la începutul numelor de oameni: <b>Ursu</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul u?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "u",
+      "words": [
+       [
+        "urs",
+        "🐻",
+        0
+       ],
+       [
+        "umbrelă",
+        "☂️",
+        0
+       ],
+       [
+        "lup",
+        "🐺",
+        1
+       ],
+       [
+        "fum",
+        "💨",
+        1
+       ],
+       [
+        "ou",
+        "🥚",
+        2
+       ],
+       [
+        "tablou",
+        "🖼️",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>u</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "u",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "l",
+       "r"
+      ],
+      "words": [
+       [
+        "u-nu",
+        "unu",
+        "1️⃣"
+       ],
+       [
+        "um-bre-lă",
+        "umbrelă",
+        "☂️"
+       ],
+       [
+        "u-re-che",
+        "ureche",
+        "👂"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>U</b> și <b>u</b>.</p>",
+     "opt": {
+      "L": "u",
+      "U": "U"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul u?",
+     "o": [
+      "🐻 urs",
+      "👇 aici",
+      "🧀 brânză"
+     ],
+     "c": 0,
+     "e": "<b>urs</b> are u."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>u</b>?",
+     "say": "Ce silabă fac m și u?",
+     "o": [
+      "mu",
+      "um",
+      "nu"
+     ],
+     "c": 0,
+     "e": "m + u = mu."
+    },
+    {
+     "q": "Unde auzi u în cuvântul „tablou” 🖼️?",
+     "say": "Unde auzi u în cuvântul tablou?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "tablou: u se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Ursu</b>?",
+     "say": "Cum scriem numele Ursu? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „umbrelă”?",
+     "say": "Câte silabe are cuvântul umbrelă?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "um-bre-lă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r2-l4",
+   "unit": 2,
+   "n": 4,
+   "pages": "30–31",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele n, N",
+   "intro": "Lipește limba sus, după dinți, și spune „nnn” pe nas. Acesta este sunetul <b>n</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera n",
+     "html": "<p>Litera <b>N</b> mare și litera <b>n</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "n",
+      "U": "N",
+      "lo": "n",
+      "sound": "n, ca în nas",
+      "words": [
+       [
+        "nas",
+        "👃"
+       ],
+       [
+        "nor",
+        "☁️"
+       ],
+       [
+        "nucă",
+        "🌰"
+       ],
+       [
+        "nod",
+        "🪢"
+       ],
+       [
+        "banană",
+        "🍌"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "pian",
+        "🎹"
+       ],
+       [
+        "ban",
+        "🪙"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "N mare și n mic",
+     "html": "<p>Scriem cu <b>N</b> mare la începutul numelor de oameni: <b>Nora</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul n?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "n",
+      "words": [
+       [
+        "nas",
+        "👃",
+        0
+       ],
+       [
+        "nor",
+        "☁️",
+        0
+       ],
+       [
+        "lună",
+        "🌙",
+        1
+       ],
+       [
+        "cană",
+        "☕",
+        1
+       ],
+       [
+        "ban",
+        "🪙",
+        2
+       ],
+       [
+        "pian",
+        "🎹",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>n</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "n",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "nu-că",
+        "nucă",
+        "🌰"
+       ],
+       [
+        "lu-nă",
+        "lună",
+        "🌙"
+       ],
+       [
+        "ba-na-nă",
+        "banană",
+        "🍌"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>N</b> și <b>n</b>.</p>",
+     "opt": {
+      "L": "n",
+      "U": "N"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul n?",
+     "o": [
+      "👃 nas",
+      "🍇 struguri",
+      "🚕 taxi"
+     ],
+     "c": 0,
+     "e": "<b>nas</b> are n."
+    },
+    {
+     "q": "Ce silabă fac <b>n</b> și <b>a</b>?",
+     "say": "Ce silabă fac n și a?",
+     "o": [
+      "na",
+      "an",
+      "no"
+     ],
+     "c": 0,
+     "e": "n + a = na."
+    },
+    {
+     "q": "Unde auzi n în cuvântul „pian” 🎹?",
+     "say": "Unde auzi n în cuvântul pian?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "pian: n se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Nora</b>?",
+     "say": "Cum scriem numele Nora? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „banană”?",
+     "say": "Câte silabe are cuvântul banană?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ba-na-nă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r2-l5",
+   "unit": 2,
+   "n": 5,
+   "pages": "32–33",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele i, I",
+   "intro": "Zâmbește larg și spune „iii”, ca un șoricel. Acesta este sunetul <b>i</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera i",
+     "html": "<p>Litera <b>I</b> mare și litera <b>i</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "i",
+      "U": "I",
+      "lo": "i",
+      "sound": "i, ca în iepure",
+      "words": [
+       [
+        "iepure",
+        "🐇"
+       ],
+       [
+        "insulă",
+        "🏝️"
+       ],
+       [
+        "inimă",
+        "❤️"
+       ],
+       [
+        "iaurt",
+        "🥛"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "pin",
+        "🌲"
+       ],
+       [
+        "pui",
+        "🐥"
+       ],
+       [
+        "taxi",
+        "🚕"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "I mare și i mic",
+     "html": "<p>Scriem cu <b>I</b> mare la începutul numelor de oameni: <b>Ioana</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul i?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "i",
+      "words": [
+       [
+        "iepure",
+        "🐇",
+        0
+       ],
+       [
+        "insulă",
+        "🏝️",
+        0
+       ],
+       [
+        "pin",
+        "🌲",
+        1
+       ],
+       [
+        "fir",
+        "🧵",
+        1
+       ],
+       [
+        "pui",
+        "🐥",
+        2
+       ],
+       [
+        "taxi",
+        "🚕",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>i</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "i",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "l",
+       "r"
+      ],
+      "words": [
+       [
+        "i-ni-mă",
+        "inimă",
+        "❤️"
+       ],
+       [
+        "ie-pu-re",
+        "iepure",
+        "🐇"
+       ],
+       [
+        "pi-si-că",
+        "pisică",
+        "🐱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>I</b> și <b>i</b>.</p>",
+     "opt": {
+      "L": "i",
+      "U": "I"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul i?",
+     "o": [
+      "🐇 iepure",
+      "🍬 jeleu",
+      "🐌 melc"
+     ],
+     "c": 0,
+     "e": "<b>iepure</b> are i."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>i</b>?",
+     "say": "Ce silabă fac m și i?",
+     "o": [
+      "mi",
+      "im",
+      "ni"
+     ],
+     "c": 0,
+     "e": "m + i = mi."
+    },
+    {
+     "q": "Unde auzi i în cuvântul „taxi” 🚕?",
+     "say": "Unde auzi i în cuvântul taxi?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "taxi: i se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Ioana</b>?",
+     "say": "Cum scriem numele Ioana? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „iepure”?",
+     "say": "Câte silabe are cuvântul iepure?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ie-pu-re: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r3-l1",
+   "unit": 3,
+   "n": 1,
+   "pages": "37–38",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele e, E",
+   "intro": "Deschide puțin gura, ca un zâmbet mic, și spune „eee”. Acesta este sunetul <b>e</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera e",
+     "html": "<p>Litera <b>E</b> mare și litera <b>e</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "e",
+      "U": "E",
+      "lo": "e",
+      "sound": "e, ca în elefant",
+      "words": [
+       [
+        "elefant",
+        "🐘"
+       ],
+       [
+        "elicopter",
+        "🚁"
+       ],
+       [
+        "ecran",
+        "🖥️"
+       ],
+       [
+        "mere",
+        "🍎"
+       ],
+       [
+        "melc",
+        "🐌"
+       ],
+       [
+        "leu",
+        "🦁"
+       ],
+       [
+        "carte",
+        "📕"
+       ],
+       [
+        "lapte",
+        "🥛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "E mare și e mic",
+     "html": "<p>Scriem cu <b>E</b> mare la începutul numelor de oameni: <b>Elena</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul e?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "e",
+      "words": [
+       [
+        "ecran",
+        "🖥️",
+        0
+       ],
+       [
+        "evantai",
+        "🪭",
+        0
+       ],
+       [
+        "melc",
+        "🐌",
+        1
+       ],
+       [
+        "leu",
+        "🦁",
+        1
+       ],
+       [
+        "carte",
+        "📕",
+        2
+       ],
+       [
+        "lapte",
+        "🥛",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>e</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "e",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "l",
+       "r"
+      ],
+      "words": [
+       [
+        "e-le-fant",
+        "elefant",
+        "🐘"
+       ],
+       [
+        "car-te",
+        "carte",
+        "📕"
+       ],
+       [
+        "lap-te",
+        "lapte",
+        "🥛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>E</b> și <b>e</b>.</p>",
+     "opt": {
+      "L": "e",
+      "U": "E"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul e?",
+     "o": [
+      "🐘 elefant",
+      "✈️ avion",
+      "🪿 gâscă"
+     ],
+     "c": 0,
+     "e": "<b>elefant</b> are e."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>e</b>?",
+     "say": "Ce silabă fac m și e?",
+     "o": [
+      "me",
+      "em",
+      "ne"
+     ],
+     "c": 0,
+     "e": "m + e = me."
+    },
+    {
+     "q": "Unde auzi e în cuvântul „lapte” 🥛?",
+     "say": "Unde auzi e în cuvântul lapte?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "lapte: e se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Elena</b>?",
+     "say": "Cum scriem numele Elena? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „elefant”?",
+     "say": "Câte silabe are cuvântul elefant?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "e-le-fant: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r3-l2",
+   "unit": 3,
+   "n": 2,
+   "pages": "39–40",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele r, R",
+   "intro": "Fă limba să vibreze, ca un motor: „rrr”. Acesta este sunetul <b>r</b>. Cu el începe numele lui <b>Radu</b>!",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera r",
+     "html": "<p>Litera <b>R</b> mare și litera <b>r</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "r",
+      "U": "R",
+      "lo": "r",
+      "sound": "r, ca în rață",
+      "words": [
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "roșie",
+        "🍅"
+       ],
+       [
+        "rac",
+        "🦀"
+       ],
+       [
+        "rachetă",
+        "🚀"
+       ],
+       [
+        "tren",
+        "🚂"
+       ],
+       [
+        "morcov",
+        "🥕"
+       ],
+       [
+        "zar",
+        "🎲"
+       ],
+       [
+        "nor",
+        "☁️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "R mare și r mic",
+     "html": "<p>Scriem cu <b>R</b> mare la începutul numelor de oameni: <b>Radu</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul r?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "r",
+      "words": [
+       [
+        "rață",
+        "🦆",
+        0
+       ],
+       [
+        "rac",
+        "🦀",
+        0
+       ],
+       [
+        "tren",
+        "🚂",
+        1
+       ],
+       [
+        "morcov",
+        "🥕",
+        1
+       ],
+       [
+        "zar",
+        "🎲",
+        2
+       ],
+       [
+        "nor",
+        "☁️",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>r</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "r",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "Ra-du",
+        "Radu",
+        "👦"
+       ],
+       [
+        "ra-ță",
+        "rață",
+        "🦆"
+       ],
+       [
+        "ra-che-tă",
+        "rachetă",
+        "🚀"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>R</b> și <b>r</b>.</p>",
+     "opt": {
+      "L": "r",
+      "U": "R"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul r?",
+     "o": [
+      "🦆 rață",
+      "🪢 nod",
+      "🛌 pijama"
+     ],
+     "c": 0,
+     "e": "<b>rață</b> are r."
+    },
+    {
+     "q": "Ce silabă fac <b>r</b> și <b>a</b>?",
+     "say": "Ce silabă fac r și a?",
+     "o": [
+      "ra",
+      "ar",
+      "ro"
+     ],
+     "c": 0,
+     "e": "r + a = ra."
+    },
+    {
+     "q": "Unde auzi r în cuvântul „nor” ☁️?",
+     "say": "Unde auzi r în cuvântul nor?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "nor: r se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Radu</b>?",
+     "say": "Cum scriem numele Radu? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „rachetă”?",
+     "say": "Câte silabe are cuvântul rachetă?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ra-che-tă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r3-l3",
+   "unit": 3,
+   "n": 3,
+   "pages": "41–42",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele o, O",
+   "intro": "Fă gura rotundă, ca litera O, și spune „ooo”, ca atunci când te miri.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera o",
+     "html": "<p>Litera <b>O</b> mare și litera <b>o</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "o",
+      "U": "O",
+      "lo": "o",
+      "sound": "o, ca în ou",
+      "words": [
+       [
+        "ou",
+        "🥚"
+       ],
+       [
+        "oaie",
+        "🐑"
+       ],
+       [
+        "ochelari",
+        "👓"
+       ],
+       [
+        "om",
+        "🧍"
+       ],
+       [
+        "os",
+        "🦴"
+       ],
+       [
+        "nor",
+        "☁️"
+       ],
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "radio",
+        "📻"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "O mare și o mic",
+     "html": "<p>Scriem cu <b>O</b> mare la începutul numelor de oameni: <b>Oana</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul o?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "o",
+      "words": [
+       [
+        "os",
+        "🦴",
+        0
+       ],
+       [
+        "om",
+        "🧍",
+        0
+       ],
+       [
+        "pom",
+        "🌳",
+        1
+       ],
+       [
+        "nor",
+        "☁️",
+        1
+       ],
+       [
+        "radio",
+        "📻",
+        2
+       ],
+       [
+        "zero",
+        "0️⃣",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>o</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "o",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "l",
+       "r"
+      ],
+      "words": [
+       [
+        "o-chi",
+        "ochi",
+        "👁️"
+       ],
+       [
+        "oa-ie",
+        "oaie",
+        "🐑"
+       ],
+       [
+        "o-che-la-ri",
+        "ochelari",
+        "👓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>O</b> și <b>o</b>.</p>",
+     "opt": {
+      "L": "o",
+      "U": "O"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul o?",
+     "o": [
+      "🥚 ou",
+      "🧅 ceapă",
+      "1️⃣ unu"
+     ],
+     "c": 0,
+     "e": "<b>ou</b> are o."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>o</b>?",
+     "say": "Ce silabă fac m și o?",
+     "o": [
+      "mo",
+      "om",
+      "no"
+     ],
+     "c": 0,
+     "e": "m + o = mo."
+    },
+    {
+     "q": "Unde auzi o în cuvântul „zero” 0️⃣?",
+     "say": "Unde auzi o în cuvântul zero?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "zero: o se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Oana</b>?",
+     "say": "Cum scriem numele Oana? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „ochelari”?",
+     "say": "Câte silabe are cuvântul ochelari?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "o-che-la-ri: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r3-l4",
+   "unit": 3,
+   "n": 4,
+   "pages": "43–44",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele c, C",
+   "intro": "Spune „c” scurt, din fundul gurii: „c, c, c”. Acesta este sunetul <b>c</b>, din casă și cal.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera c",
+     "html": "<p>Litera <b>C</b> mare și litera <b>c</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "c",
+      "U": "C",
+      "lo": "c",
+      "sound": "c, ca în casă",
+      "words": [
+       [
+        "casă",
+        "🏠"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "cană",
+        "☕"
+       ],
+       [
+        "carte",
+        "📕"
+       ],
+       [
+        "cub",
+        "🧊"
+       ],
+       [
+        "vacă",
+        "🐄"
+       ],
+       [
+        "rac",
+        "🦀"
+       ],
+       [
+        "ac",
+        "🪡"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "C mare și c mic",
+     "html": "<p>Scriem cu <b>C</b> mare la începutul numelor de oameni: <b>Carmen</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "text",
+     "h": "Atenție",
+     "html": "<p>Atenție: <b>c</b> cu <b>e</b> sau cu <b>i</b> sună altfel (ce, ci). Le învățăm mai târziu.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul c?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "c",
+      "words": [
+       [
+        "cal",
+        "🐎",
+        0
+       ],
+       [
+        "cană",
+        "☕",
+        0
+       ],
+       [
+        "vacă",
+        "🐄",
+        1
+       ],
+       [
+        "nucă",
+        "🌰",
+        1
+       ],
+       [
+        "rac",
+        "🦀",
+        2
+       ],
+       [
+        "lac",
+        "🏞️",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>c</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "c",
+      "V": [
+       "a",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "ca-să",
+        "casă",
+        "🏠"
+       ],
+       [
+        "va-că",
+        "vacă",
+        "🐄"
+       ],
+       [
+        "cu-lori",
+        "culori",
+        "🎨"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>C</b> și <b>c</b>.</p>",
+     "opt": {
+      "L": "c",
+      "U": "C"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul c?",
+     "o": [
+      "🏠 casă",
+      "🏝️ insulă",
+      "⬅️ stânga"
+     ],
+     "c": 0,
+     "e": "<b>casă</b> are c."
+    },
+    {
+     "q": "Ce silabă fac <b>c</b> și <b>a</b>?",
+     "say": "Ce silabă fac c și a?",
+     "o": [
+      "ca",
+      "ac",
+      "co"
+     ],
+     "c": 0,
+     "e": "c + a = ca."
+    },
+    {
+     "q": "Unde auzi c în cuvântul „lac” 🏞️?",
+     "say": "Unde auzi c în cuvântul lac?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "lac: c se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Carmen</b>?",
+     "say": "Cum scriem numele Carmen? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „casă”?",
+     "say": "Câte silabe are cuvântul casă?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "c": 0,
+     "e": "ca-să: 2 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r3-l5",
+   "unit": 3,
+   "n": 5,
+   "pages": "45–46",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele ă, Ă",
+   "intro": "Deschide gura puțin, relaxat, și spune „ăăă”, ca atunci când te gândești. Acesta este sunetul <b>ă</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera ă",
+     "html": "<p>Litera <b>Ă</b> mare și litera <b>ă</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ă",
+      "U": "Ă",
+      "lo": "ă",
+      "sound": "ă, ca în rață",
+      "words": [
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "mână",
+        "✋"
+       ],
+       [
+        "casă",
+        "🏠"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "apă",
+        "💧"
+       ],
+       [
+        "măr",
+        "🍎"
+       ],
+       [
+        "păr",
+        "💇"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul ă?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ă",
+      "words": [
+       [
+        "măr",
+        "🍎",
+        1
+       ],
+       [
+        "păr",
+        "💇",
+        1
+       ],
+       [
+        "casă",
+        "🏠",
+        2
+       ],
+       [
+        "lună",
+        "🌙",
+        2
+       ],
+       [
+        "apă",
+        "💧",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o consoană înainte de <b>ă</b> și citește silaba.</p>",
+     "opt": {
+      "fixV": "ă",
+      "Cs": [
+       "m",
+       "n",
+       "p",
+       "t",
+       "c",
+       "r"
+      ],
+      "words": [
+       [
+        "ca-să",
+        "casă",
+        "🏠"
+       ],
+       [
+        "lu-nă",
+        "lună",
+        "🌙"
+       ],
+       [
+        "a-pă",
+        "apă",
+        "💧"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Ă</b> și <b>ă</b>.</p>",
+     "opt": {
+      "L": "ă",
+      "U": "Ă"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt are sunetul ă?",
+     "o": [
+      "🦆 rață",
+      "🌋 lavă",
+      "🌰 nucă"
+     ],
+     "c": 0,
+     "e": "<b>rață</b> are ă."
+    },
+    {
+     "q": "Ce silabă fac <b>m</b> și <b>ă</b>?",
+     "say": "Ce silabă fac m și ă?",
+     "o": [
+      "mă",
+      "ăm",
+      "nă"
+     ],
+     "c": 0,
+     "e": "m + ă = mă."
+    },
+    {
+     "q": "Unde auzi ă în cuvântul „apă” 💧?",
+     "say": "Unde auzi ă în cuvântul apă?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "apă: ă se aude la sfârșit."
+    },
+    {
+     "q": "Câte silabe are cuvântul „casă”?",
+     "say": "Câte silabe are cuvântul casă?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "c": 0,
+     "e": "ca-să: 2 silabe. Bate din palme!"
+    },
+    {
+     "q": "Care este litera mare pentru <b>ă</b>?",
+     "say": "Care este litera mare pentru ă?",
+     "o": [
+      "Ă",
+      "A",
+      "M"
+     ],
+     "c": 0,
+     "e": "ă mic, Ă mare."
+    }
+   ]
+  },
+  {
+   "id": "r3-l6",
+   "unit": 3,
+   "n": 6,
+   "pages": "47–48",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele l, L",
+   "intro": "Pune vârful limbii sus, după dinți, și spune „lll”. Acesta este sunetul <b>l</b>, din lună și lup.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera l",
+     "html": "<p>Litera <b>L</b> mare și litera <b>l</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "l",
+      "U": "L",
+      "lo": "l",
+      "sound": "l, ca în lup",
+      "words": [
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "lămâie",
+        "🍋"
+       ],
+       [
+        "lalea",
+        "🌷"
+       ],
+       [
+        "leu",
+        "🦁"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "melc",
+        "🐌"
+       ],
+       [
+        "fluture",
+        "🦋"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "L mare și l mic",
+     "html": "<p>Scriem cu <b>L</b> mare la începutul numelor de oameni: <b>Luca</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul l?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "l",
+      "words": [
+       [
+        "lup",
+        "🐺",
+        0
+       ],
+       [
+        "lună",
+        "🌙",
+        0
+       ],
+       [
+        "melc",
+        "🐌",
+        1
+       ],
+       [
+        "fluture",
+        "🦋",
+        1
+       ],
+       [
+        "cal",
+        "🐎",
+        2
+       ],
+       [
+        "fotbal",
+        "⚽",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>l</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "l",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "la-lea",
+        "lalea",
+        "🌷"
+       ],
+       [
+        "lu-nă",
+        "lună",
+        "🌙"
+       ],
+       [
+        "lă-mâ-ie",
+        "lămâie",
+        "🍋"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>L</b> și <b>l</b>.</p>",
+     "opt": {
+      "L": "l",
+      "U": "L"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul l?",
+     "o": [
+      "🐺 lup",
+      "🧅 ceapă",
+      "🐱 pisică"
+     ],
+     "c": 0,
+     "e": "<b>lup</b> are l."
+    },
+    {
+     "q": "Ce silabă fac <b>l</b> și <b>a</b>?",
+     "say": "Ce silabă fac l și a?",
+     "o": [
+      "la",
+      "al",
+      "lo"
+     ],
+     "c": 0,
+     "e": "l + a = la."
+    },
+    {
+     "q": "Unde auzi l în cuvântul „fotbal” ⚽?",
+     "say": "Unde auzi l în cuvântul fotbal?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "fotbal: l se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Luca</b>?",
+     "say": "Cum scriem numele Luca? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „lămâie”?",
+     "say": "Câte silabe are cuvântul lămâie?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "lă-mâ-ie: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
    "id": "m3-l2",
    "unit": 3,
    "n": 8,
@@ -634,6 +2900,5153 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "2 + 8 = 10 vagoane."
+    }
+   ]
+  },
+  {
+   "id": "r4-l1",
+   "unit": 4,
+   "n": 1,
+   "pages": "53–54",
+   "subj": "Comunicare",
+   "title": "Grupul de litere ce, Ce",
+   "intro": "Când după <b>c</b> vine <b>e</b>, nu mai spunem „c”, ci „<b>ce</b>”, ca în ceas și ceapă. <b>c + e</b> se citesc împreună.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul ce",
+     "html": "<p>Grupul <b>Ce</b> mare și <b>ce</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ce",
+      "U": "Ce",
+      "lo": "ce",
+      "sound": "ce, ca în ceas",
+      "words": [
+       [
+        "ceas",
+        "⌚"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "cerb",
+        "🦌"
+       ],
+       [
+        "cerc",
+        "⭕"
+       ],
+       [
+        "ceașcă",
+        "☕"
+       ],
+       [
+        "dulce",
+        "🍬"
+       ],
+       [
+        "rece",
+        "🧊"
+       ],
+       [
+        "pace",
+        "🕊️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ce mare și ce mic",
+     "html": "<p>Scriem cu <b>Ce</b> mare la începutul numelor de oameni: <b>Cezar</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul ce?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ce",
+      "words": [
+       [
+        "ceas",
+        "⌚",
+        0
+       ],
+       [
+        "ceapă",
+        "🧅",
+        0
+       ],
+       [
+        "cerb",
+        "🦌",
+        0
+       ],
+       [
+        "dulce",
+        "🍬",
+        2
+       ],
+       [
+        "pace",
+        "🕊️",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>c</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "c",
+      "V": [
+       "e",
+       "a",
+       "o",
+       "u"
+      ],
+      "words": [
+       [
+        "cea-pă",
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "cerb",
+        "cerb",
+        "🦌"
+       ],
+       [
+        "dul-ce",
+        "dulce",
+        "🍬"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "ce",
+       "ca"
+      ],
+      "items": [
+       [
+        "",
+        "as",
+        "ce",
+        "⌚"
+       ],
+       [
+        "",
+        "să",
+        "ca",
+        "🏠"
+       ],
+       [
+        "",
+        "apă",
+        "ce",
+        "🧅"
+       ],
+       [
+        "",
+        "l",
+        "ca",
+        "🐎"
+       ],
+       [
+        "dul",
+        "",
+        "ce",
+        "🍬"
+       ],
+       [
+        "va",
+        "",
+        "ca",
+        "🐄"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul ce?",
+     "o": [
+      "⌚ ceas",
+      "🐕 câine",
+      "🌋 lavă"
+     ],
+     "c": 0,
+     "e": "<b>ceas</b> are ce."
+    },
+    {
+     "q": "Ce silabă fac <b>c</b> și <b>e</b>?",
+     "say": "Ce silabă fac c și e?",
+     "o": [
+      "ce",
+      "ec",
+      "co"
+     ],
+     "c": 0,
+     "e": "c + e = ce."
+    },
+    {
+     "q": "Unde auzi ce în cuvântul „pace” 🕊️?",
+     "say": "Unde auzi ce în cuvântul pace?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "pace: ce se aude la sfârșit."
+    },
+    {
+     "q": "Ce lipsește: ⌚ __as?",
+     "say": "Ce lipsește din cuvântul ceas?",
+     "o": [
+      "ce",
+      "ca"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>ceas</b>."
+    },
+    {
+     "q": "Cum scriem numele <b>Cezar</b>?",
+     "say": "Cum scriem numele Cezar? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    }
+   ]
+  },
+  {
+   "id": "r4-l2",
+   "unit": 4,
+   "n": 2,
+   "pages": "55–56",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele t, T",
+   "intro": "Atinge cu limba dinții de sus și dă-i drumul repede: „t, t, t”, ca un ceas: tic-tac.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera t",
+     "html": "<p>Litera <b>T</b> mare și litera <b>t</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "t",
+      "U": "T",
+      "lo": "t",
+      "sound": "t, ca în tren",
+      "words": [
+       [
+        "tren",
+        "🚂"
+       ],
+       [
+        "tobă",
+        "🥁"
+       ],
+       [
+        "telefon",
+        "📱"
+       ],
+       [
+        "tigru",
+        "🐯"
+       ],
+       [
+        "tort",
+        "🎂"
+       ],
+       [
+        "pat",
+        "🛏️"
+       ],
+       [
+        "cort",
+        "⛺"
+       ],
+       [
+        "cartof",
+        "🥔"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "T mare și t mic",
+     "html": "<p>Scriem cu <b>T</b> mare la începutul numelor de oameni: <b>Tudor</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul t?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "t",
+      "words": [
+       [
+        "tren",
+        "🚂",
+        0
+       ],
+       [
+        "tobă",
+        "🥁",
+        0
+       ],
+       [
+        "fluture",
+        "🦋",
+        1
+       ],
+       [
+        "cartof",
+        "🥔",
+        1
+       ],
+       [
+        "pat",
+        "🛏️",
+        2
+       ],
+       [
+        "cort",
+        "⛺",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>t</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "t",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "to-bă",
+        "tobă",
+        "🥁"
+       ],
+       [
+        "ti-gru",
+        "tigru",
+        "🐯"
+       ],
+       [
+        "te-le-fon",
+        "telefon",
+        "📱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>T</b> și <b>t</b>.</p>",
+     "opt": {
+      "L": "t",
+      "U": "T"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul t?",
+     "o": [
+      "🚂 tren",
+      "👃 nas",
+      "🎷 saxofon"
+     ],
+     "c": 0,
+     "e": "<b>tren</b> are t."
+    },
+    {
+     "q": "Ce silabă fac <b>t</b> și <b>a</b>?",
+     "say": "Ce silabă fac t și a?",
+     "o": [
+      "ta",
+      "at",
+      "to"
+     ],
+     "c": 0,
+     "e": "t + a = ta."
+    },
+    {
+     "q": "Unde auzi t în cuvântul „cort” ⛺?",
+     "say": "Unde auzi t în cuvântul cort?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "cort: t se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Tudor</b>?",
+     "say": "Cum scriem numele Tudor? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „telefon”?",
+     "say": "Câte silabe are cuvântul telefon?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "te-le-fon: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r4-l3",
+   "unit": 4,
+   "n": 3,
+   "pages": "57–58",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele s, S",
+   "intro": "Strânge dinții și suflă printre ei: „sss”, ca un șarpe mic. Acesta este sunetul <b>s</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera s",
+     "html": "<p>Litera <b>S</b> mare și litera <b>s</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "s",
+      "U": "S",
+      "lo": "s",
+      "sound": "s, ca în soare",
+      "words": [
+       [
+        "soare",
+        "☀️"
+       ],
+       [
+        "sanie",
+        "🛷"
+       ],
+       [
+        "sare",
+        "🧂"
+       ],
+       [
+        "suc",
+        "🧃"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "castel",
+        "🏰"
+       ],
+       [
+        "nas",
+        "👃"
+       ],
+       [
+        "os",
+        "🦴"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "S mare și s mic",
+     "html": "<p>Scriem cu <b>S</b> mare la începutul numelor de oameni: <b>Sara</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul s?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "s",
+      "words": [
+       [
+        "soare",
+        "☀️",
+        0
+       ],
+       [
+        "sanie",
+        "🛷",
+        0
+       ],
+       [
+        "pisică",
+        "🐱",
+        1
+       ],
+       [
+        "castel",
+        "🏰",
+        1
+       ],
+       [
+        "nas",
+        "👃",
+        2
+       ],
+       [
+        "os",
+        "🦴",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>s</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "s",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "soa-re",
+        "soare",
+        "☀️"
+       ],
+       [
+        "sa-ni-e",
+        "sanie",
+        "🛷"
+       ],
+       [
+        "pi-si-că",
+        "pisică",
+        "🐱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>S</b> și <b>s</b>.</p>",
+     "opt": {
+      "L": "s",
+      "U": "S"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul s?",
+     "o": [
+      "☀️ soare",
+      "🌽 porumb",
+      "🐌 melc"
+     ],
+     "c": 0,
+     "e": "<b>soare</b> are s."
+    },
+    {
+     "q": "Ce silabă fac <b>s</b> și <b>a</b>?",
+     "say": "Ce silabă fac s și a?",
+     "o": [
+      "sa",
+      "as",
+      "so"
+     ],
+     "c": 0,
+     "e": "s + a = sa."
+    },
+    {
+     "q": "Unde auzi s în cuvântul „os” 🦴?",
+     "say": "Unde auzi s în cuvântul os?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "os: s se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Sara</b>?",
+     "say": "Cum scriem numele Sara? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „pisică”?",
+     "say": "Câte silabe are cuvântul pisică?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "pi-si-că: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r5-l1",
+   "unit": 5,
+   "n": 1,
+   "pages": "63–64",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele p, P",
+   "intro": "Strânge buzele și dă-le drumul cu un pic de aer: „p, p, p”, ca bulele de săpun care se sparg.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera p",
+     "html": "<p>Litera <b>P</b> mare și litera <b>p</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "p",
+      "U": "P",
+      "lo": "p",
+      "sound": "p, ca în pom",
+      "words": [
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "pește",
+        "🐟"
+       ],
+       [
+        "pantof",
+        "👞"
+       ],
+       [
+        "păpușă",
+        "🪆"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "țap",
+        "🐐"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "P mare și p mic",
+     "html": "<p>Scriem cu <b>P</b> mare la începutul numelor de oameni: <b>Paul</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul p?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "p",
+      "words": [
+       [
+        "pom",
+        "🌳",
+        0
+       ],
+       [
+        "pește",
+        "🐟",
+        0
+       ],
+       [
+        "ceapă",
+        "🧅",
+        1
+       ],
+       [
+        "lupă",
+        "🔍",
+        1
+       ],
+       [
+        "lup",
+        "🐺",
+        2
+       ],
+       [
+        "țap",
+        "🐐",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>p</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "p",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "pan-tof",
+        "pantof",
+        "👞"
+       ],
+       [
+        "pă-pu-șă",
+        "păpușă",
+        "🪆"
+       ],
+       [
+        "pom",
+        "pom",
+        "🌳"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>P</b> și <b>p</b>.</p>",
+     "opt": {
+      "L": "p",
+      "U": "P"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul p?",
+     "o": [
+      "🌳 pom",
+      "🌙 lună",
+      "🦓 zebră"
+     ],
+     "c": 0,
+     "e": "<b>pom</b> are p."
+    },
+    {
+     "q": "Ce silabă fac <b>p</b> și <b>a</b>?",
+     "say": "Ce silabă fac p și a?",
+     "o": [
+      "pa",
+      "ap",
+      "po"
+     ],
+     "c": 0,
+     "e": "p + a = pa."
+    },
+    {
+     "q": "Unde auzi p în cuvântul „țap” 🐐?",
+     "say": "Unde auzi p în cuvântul țap?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "țap: p se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Paul</b>?",
+     "say": "Cum scriem numele Paul? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „păpușă”?",
+     "say": "Câte silabe are cuvântul păpușă?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "pă-pu-șă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r5-l2",
+   "unit": 5,
+   "n": 2,
+   "pages": "65–66",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele v, V",
+   "intro": "Pune dinții de sus pe buza de jos și spune „vvv”, ca o albină mare.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera v",
+     "html": "<p>Litera <b>V</b> mare și litera <b>v</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "v",
+      "U": "V",
+      "lo": "v",
+      "sound": "v, ca în vapor",
+      "words": [
+       [
+        "vapor",
+        "🛳️"
+       ],
+       [
+        "vacă",
+        "🐄"
+       ],
+       [
+        "vulpe",
+        "🦊"
+       ],
+       [
+        "vioară",
+        "🎻"
+       ],
+       [
+        "val",
+        "🌊"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "lavă",
+        "🌋"
+       ],
+       [
+        "morcov",
+        "🥕"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "V mare și v mic",
+     "html": "<p>Scriem cu <b>V</b> mare la începutul numelor de oameni: <b>Vlad</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul v?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "v",
+      "words": [
+       [
+        "vacă",
+        "🐄",
+        0
+       ],
+       [
+        "vulpe",
+        "🦊",
+        0
+       ],
+       [
+        "avion",
+        "✈️",
+        1
+       ],
+       [
+        "lavă",
+        "🌋",
+        1
+       ],
+       [
+        "morcov",
+        "🥕",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>v</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "v",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "va-că",
+        "vacă",
+        "🐄"
+       ],
+       [
+        "vul-pe",
+        "vulpe",
+        "🦊"
+       ],
+       [
+        "va-por",
+        "vapor",
+        "🛳️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>V</b> și <b>v</b>.</p>",
+     "opt": {
+      "L": "v",
+      "U": "V"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul v?",
+     "o": [
+      "🛳️ vapor",
+      "🐹 hamster",
+      "🚲 bicicletă"
+     ],
+     "c": 0,
+     "e": "<b>vapor</b> are v."
+    },
+    {
+     "q": "Ce silabă fac <b>v</b> și <b>a</b>?",
+     "say": "Ce silabă fac v și a?",
+     "o": [
+      "va",
+      "av",
+      "vo"
+     ],
+     "c": 0,
+     "e": "v + a = va."
+    },
+    {
+     "q": "Unde auzi v în cuvântul „morcov” 🥕?",
+     "say": "Unde auzi v în cuvântul morcov?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "morcov: v se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Vlad</b>?",
+     "say": "Cum scriem numele Vlad? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „vioară”?",
+     "say": "Câte silabe are cuvântul vioară?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "vi-oa-ră: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r5-l3",
+   "unit": 5,
+   "n": 3,
+   "pages": "67–68",
+   "subj": "Comunicare",
+   "title": "Grupul de litere ci, Ci",
+   "intro": "Când după <b>c</b> vine <b>i</b>, spunem „<b>ci</b>”, ca în cireșe și cinci. <b>c + i</b> se citesc împreună.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul ci",
+     "html": "<p>Grupul <b>Ci</b> mare și <b>ci</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ci",
+      "U": "Ci",
+      "lo": "ci",
+      "sound": "ci, ca în cireșe",
+      "words": [
+       [
+        "cireșe",
+        "🍒"
+       ],
+       [
+        "ciupercă",
+        "🍄"
+       ],
+       [
+        "ciocan",
+        "🔨"
+       ],
+       [
+        "ciorap",
+        "🧦"
+       ],
+       [
+        "ciocolată",
+        "🍫"
+       ],
+       [
+        "cinci",
+        "5️⃣"
+       ],
+       [
+        "arici",
+        "🦔"
+       ],
+       [
+        "aici",
+        "👇"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ci mare și ci mic",
+     "html": "<p>Scriem cu <b>Ci</b> mare la începutul numelor de oameni: <b>Ciprian</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul ci?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ci",
+      "words": [
+       [
+        "cireșe",
+        "🍒",
+        0
+       ],
+       [
+        "ciocan",
+        "🔨",
+        0
+       ],
+       [
+        "dulciuri",
+        "🍬",
+        1
+       ],
+       [
+        "arici",
+        "🦔",
+        2
+       ],
+       [
+        "aici",
+        "👇",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>c</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "c",
+      "V": [
+       "i",
+       "a",
+       "o",
+       "u"
+      ],
+      "words": [
+       [
+        "ci-re-șe",
+        "cireșe",
+        "🍒"
+       ],
+       [
+        "a-ri-ci",
+        "arici",
+        "🦔"
+       ],
+       [
+        "cin-ci",
+        "cinci",
+        "5️⃣"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "ci",
+       "ce"
+      ],
+      "items": [
+       [
+        "",
+        "reșe",
+        "ci",
+        "🍒"
+       ],
+       [
+        "",
+        "as",
+        "ce",
+        "⌚"
+       ],
+       [
+        "a-ri",
+        "",
+        "ci",
+        "🦔"
+       ],
+       [
+        "",
+        "apă",
+        "ce",
+        "🧅"
+       ],
+       [
+        "",
+        "nci",
+        "ci",
+        "5️⃣"
+       ],
+       [
+        "",
+        "rb",
+        "ce",
+        "🦌"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul ci?",
+     "o": [
+      "🍒 cireșe",
+      "📶 Wi-Fi",
+      "💨 fum"
+     ],
+     "c": 0,
+     "e": "<b>cireșe</b> are ci."
+    },
+    {
+     "q": "Ce silabă fac <b>c</b> și <b>i</b>?",
+     "say": "Ce silabă fac c și i?",
+     "o": [
+      "ci",
+      "ic",
+      "co"
+     ],
+     "c": 0,
+     "e": "c + i = ci."
+    },
+    {
+     "q": "Unde auzi ci în cuvântul „aici” 👇?",
+     "say": "Unde auzi ci în cuvântul aici?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "aici: ci se aude la sfârșit."
+    },
+    {
+     "q": "Ce lipsește: 🍒 __reșe?",
+     "say": "Ce lipsește din cuvântul cireșe?",
+     "o": [
+      "ci",
+      "ce"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>cireșe</b>."
+    },
+    {
+     "q": "Cum scriem numele <b>Ciprian</b>?",
+     "say": "Cum scriem numele Ciprian? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    }
+   ]
+  },
+  {
+   "id": "r6-l1",
+   "unit": 6,
+   "n": 1,
+   "pages": "73–74",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele d, D",
+   "intro": "Atinge dinții de sus cu limba și spune „d, d, d”, ca o tobă mică.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera d",
+     "html": "<p>Litera <b>D</b> mare și litera <b>d</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "d",
+      "U": "D",
+      "lo": "d",
+      "sound": "d, ca în delfin",
+      "words": [
+       [
+        "delfin",
+        "🐬"
+       ],
+       [
+        "dovleac",
+        "🎃"
+       ],
+       [
+        "dinte",
+        "🦷"
+       ],
+       [
+        "dulap",
+        "🗄️"
+       ],
+       [
+        "radio",
+        "📻"
+       ],
+       [
+        "cadou",
+        "🎁"
+       ],
+       [
+        "pod",
+        "🌉"
+       ],
+       [
+        "nod",
+        "🪢"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "D mare și d mic",
+     "html": "<p>Scriem cu <b>D</b> mare la începutul numelor de oameni: <b>Dan</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul d?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "d",
+      "words": [
+       [
+        "delfin",
+        "🐬",
+        0
+       ],
+       [
+        "dovleac",
+        "🎃",
+        0
+       ],
+       [
+        "radio",
+        "📻",
+        1
+       ],
+       [
+        "cadou",
+        "🎁",
+        1
+       ],
+       [
+        "pod",
+        "🌉",
+        2
+       ],
+       [
+        "nod",
+        "🪢",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>d</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "d",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "del-fin",
+        "delfin",
+        "🐬"
+       ],
+       [
+        "ca-dou",
+        "cadou",
+        "🎁"
+       ],
+       [
+        "dov-leac",
+        "dovleac",
+        "🎃"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>D</b> și <b>d</b>.</p>",
+     "opt": {
+      "L": "d",
+      "U": "D"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul d?",
+     "o": [
+      "🐬 delfin",
+      "🐸 broască",
+      "🚲 bicicletă"
+     ],
+     "c": 0,
+     "e": "<b>delfin</b> are d."
+    },
+    {
+     "q": "Ce silabă fac <b>d</b> și <b>a</b>?",
+     "say": "Ce silabă fac d și a?",
+     "o": [
+      "da",
+      "ad",
+      "do"
+     ],
+     "c": 0,
+     "e": "d + a = da."
+    },
+    {
+     "q": "Unde auzi d în cuvântul „nod” 🪢?",
+     "say": "Unde auzi d în cuvântul nod?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "nod: d se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Dan</b>?",
+     "say": "Cum scriem numele Dan? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „cadou”?",
+     "say": "Câte silabe are cuvântul cadou?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "c": 0,
+     "e": "ca-dou: 2 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r6-l2",
+   "unit": 6,
+   "n": 2,
+   "pages": "75–76",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele ș, Ș",
+   "intro": "Pune un deget pe buze și spune „șșș”, ca atunci când ceri liniște. Acesta este sunetul <b>ș</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera ș",
+     "html": "<p>Litera <b>Ș</b> mare și litera <b>ș</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ș",
+      "U": "Ș",
+      "lo": "ș",
+      "sound": "ș, ca în șarpe",
+      "words": [
+       [
+        "șarpe",
+        "🐍"
+       ],
+       [
+        "șoarece",
+        "🐭"
+       ],
+       [
+        "șosete",
+        "🧦"
+       ],
+       [
+        "șurub",
+        "🔩"
+       ],
+       [
+        "pește",
+        "🐟"
+       ],
+       [
+        "ușă",
+        "🚪"
+       ],
+       [
+        "coș",
+        "🧺"
+       ],
+       [
+        "cocoș",
+        "🐓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ș mare și ș mic",
+     "html": "<p>Scriem cu <b>Ș</b> mare la începutul numelor de oameni: <b>Șerban</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul ș?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ș",
+      "words": [
+       [
+        "șarpe",
+        "🐍",
+        0
+       ],
+       [
+        "șoarece",
+        "🐭",
+        0
+       ],
+       [
+        "ușă",
+        "🚪",
+        1
+       ],
+       [
+        "pește",
+        "🐟",
+        1
+       ],
+       [
+        "coș",
+        "🧺",
+        2
+       ],
+       [
+        "cocoș",
+        "🐓",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>ș</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "ș",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "șar-pe",
+        "șarpe",
+        "🐍"
+       ],
+       [
+        "u-șă",
+        "ușă",
+        "🚪"
+       ],
+       [
+        "co-coș",
+        "cocoș",
+        "🐓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Ș</b> și <b>ș</b>.</p>",
+     "opt": {
+      "L": "ș",
+      "U": "Ș"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul ș?",
+     "o": [
+      "🐍 șarpe",
+      "👃 nas",
+      "👂 ureche"
+     ],
+     "c": 0,
+     "e": "<b>șarpe</b> are ș."
+    },
+    {
+     "q": "Ce silabă fac <b>ș</b> și <b>a</b>?",
+     "say": "Ce silabă fac ș și a?",
+     "o": [
+      "șa",
+      "aș",
+      "șo"
+     ],
+     "c": 0,
+     "e": "ș + a = șa."
+    },
+    {
+     "q": "Unde auzi ș în cuvântul „cocoș” 🐓?",
+     "say": "Unde auzi ș în cuvântul cocoș?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "cocoș: ș se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Șerban</b>?",
+     "say": "Cum scriem numele Șerban? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „șoarece”?",
+     "say": "Câte silabe are cuvântul șoarece?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "șoa-re-ce: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r6-l3",
+   "unit": 6,
+   "n": 3,
+   "pages": "77–78",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele î, Î",
+   "intro": "Strânge puțin buzele și spune „îîî”, ca atunci când nu ești sigur. Acesta este sunetul <b>î</b>. La începutul cuvântului îl scriem cu <b>î</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera î",
+     "html": "<p>Litera <b>Î</b> mare și litera <b>î</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "î",
+      "U": "Î",
+      "lo": "î",
+      "sound": "î, ca în înghețată",
+      "words": [
+       [
+        "înghețată",
+        "🍦"
+       ],
+       [
+        "înger",
+        "👼"
+       ],
+       [
+        "înot",
+        "🏊"
+       ],
+       [
+        "împărat",
+        "🤴"
+       ],
+       [
+        "închis",
+        "🔒"
+       ],
+       [
+        "întuneric",
+        "🌑"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Cum îl scriem?",
+     "html": "<p>Sunetul î se scrie cu <b>î</b> la începutul cuvântului (înger, înot) și la sfârșit (a coborî). În interiorul cuvântului îl scriem cu <b>â</b>: mână, câine.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "î",
+       "â"
+      ],
+      "items": [
+       [
+        "",
+        "nger",
+        "î",
+        "👼"
+       ],
+       [
+        "m",
+        "nă",
+        "â",
+        "✋"
+       ],
+       [
+        "",
+        "not",
+        "î",
+        "🏊"
+       ],
+       [
+        "c",
+        "ine",
+        "â",
+        "🐕"
+       ],
+       [
+        "p",
+        "ine",
+        "â",
+        "🍞"
+       ],
+       [
+        "",
+        "nghețată",
+        "î",
+        "🍦"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Î</b> și <b>î</b>.</p>",
+     "opt": {
+      "L": "î",
+      "U": "Î"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cu ce scriem sunetul î la începutul cuvântului?",
+     "o": [
+      "î",
+      "â",
+      "a"
+     ],
+     "c": 0,
+     "e": "La început: î (înger, înot)."
+    },
+    {
+     "q": "Care cuvânt începe cu sunetul î?",
+     "o": [
+      "🍦 înghețată",
+      "🏠 casă",
+      "☂️ umbrelă"
+     ],
+     "c": 0,
+     "e": "<b>înghețată</b> are î."
+    },
+    {
+     "q": "Ce lipsește: 👼 __nger?",
+     "say": "Ce lipsește din cuvântul înger?",
+     "o": [
+      "î",
+      "â"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>înger</b>."
+    },
+    {
+     "q": "Câte silabe are cuvântul „înghețată”?",
+     "say": "Câte silabe are cuvântul înghețată?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "în-ghe-ța-tă: 4 silabe. Bate din palme!"
+    },
+    {
+     "q": "Care este litera mare pentru <b>î</b>?",
+     "say": "Care este litera mare pentru î?",
+     "o": [
+      "Î",
+      "A",
+      "M"
+     ],
+     "c": 0,
+     "e": "î mic, Î mare."
+    }
+   ]
+  },
+  {
+   "id": "r6-l4",
+   "unit": 6,
+   "n": 4,
+   "pages": "79–80",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele â, Â",
+   "intro": "Sunetul <b>â</b> se aude la fel ca <b>î</b>. Diferența e doar la scris: în mijlocul cuvântului îl scriem cu <b>â</b>, ca în mână și câine.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera â",
+     "html": "<p>Litera <b>Â</b> mare și litera <b>â</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "â",
+      "U": "Â",
+      "lo": "â",
+      "sound": "â, ca în mână",
+      "words": [
+       [
+        "mână",
+        "✋"
+       ],
+       [
+        "câine",
+        "🐕"
+       ],
+       [
+        "pâine",
+        "🍞"
+       ],
+       [
+        "lână",
+        "🧶"
+       ],
+       [
+        "fântână",
+        "⛲"
+       ],
+       [
+        "stânga",
+        "⬅️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Cum îl scriem?",
+     "html": "<p><b>â</b> stă în interiorul cuvântului: mână, pâine, câine. <b>Â</b> mare apare în cuvinte scrise numai cu litere mari: ROMÂNIA.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "î",
+       "â"
+      ],
+      "items": [
+       [
+        "l",
+        "nă",
+        "â",
+        "🧶"
+       ],
+       [
+        "",
+        "nchis",
+        "î",
+        "🔒"
+       ],
+       [
+        "f",
+        "ntână",
+        "â",
+        "⛲"
+       ],
+       [
+        "",
+        "mpărat",
+        "î",
+        "🤴"
+       ],
+       [
+        "st",
+        "nga",
+        "â",
+        "⬅️"
+       ],
+       [
+        "",
+        "ntuneric",
+        "î",
+        "🌑"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Â</b> și <b>â</b>.</p>",
+     "opt": {
+      "L": "â",
+      "U": "Â"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cu ce scriem sunetul î în mijlocul cuvântului?",
+     "o": [
+      "â",
+      "î",
+      "a"
+     ],
+     "c": 0,
+     "e": "În interior: â (mână, câine)."
+    },
+    {
+     "q": "Care cuvânt are sunetul â?",
+     "o": [
+      "✋ mână",
+      "🐓 cocoș",
+      "🥊 box"
+     ],
+     "c": 0,
+     "e": "<b>mână</b> are â."
+    },
+    {
+     "q": "Ce lipsește: 🧶 l__nă?",
+     "say": "Ce lipsește din cuvântul lână?",
+     "o": [
+      "â",
+      "î"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>lână</b>."
+    },
+    {
+     "q": "Câte silabe are cuvântul „fântână”?",
+     "say": "Câte silabe are cuvântul fântână?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "fân-tâ-nă: 3 silabe. Bate din palme!"
+    },
+    {
+     "q": "Care este litera mare pentru <b>â</b>?",
+     "say": "Care este litera mare pentru â?",
+     "o": [
+      "Â",
+      "A",
+      "M"
+     ],
+     "c": 0,
+     "e": "â mic, Â mare."
+    }
+   ]
+  },
+  {
+   "id": "r6-l5",
+   "unit": 6,
+   "n": 5,
+   "pages": "81–82",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele b, B",
+   "intro": "Strânge buzele și dă-le drumul cu voce: „b, b, b”, ca un balon care face bum.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera b",
+     "html": "<p>Litera <b>B</b> mare și litera <b>b</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "b",
+      "U": "B",
+      "lo": "b",
+      "sound": "b, ca în balon",
+      "words": [
+       [
+        "balon",
+        "🎈"
+       ],
+       [
+        "banană",
+        "🍌"
+       ],
+       [
+        "broască",
+        "🐸"
+       ],
+       [
+        "buburuză",
+        "🐞"
+       ],
+       [
+        "bicicletă",
+        "🚲"
+       ],
+       [
+        "zebră",
+        "🦓"
+       ],
+       [
+        "albină",
+        "🐝"
+       ],
+       [
+        "porumb",
+        "🌽"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "B mare și b mic",
+     "html": "<p>Scriem cu <b>B</b> mare la începutul numelor de oameni: <b>Bianca</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul b?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "b",
+      "words": [
+       [
+        "balon",
+        "🎈",
+        0
+       ],
+       [
+        "broască",
+        "🐸",
+        0
+       ],
+       [
+        "zebră",
+        "🦓",
+        1
+       ],
+       [
+        "albină",
+        "🐝",
+        1
+       ],
+       [
+        "porumb",
+        "🌽",
+        2
+       ],
+       [
+        "cub",
+        "🧊",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>b</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "b",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "ba-lon",
+        "balon",
+        "🎈"
+       ],
+       [
+        "al-bi-nă",
+        "albină",
+        "🐝"
+       ],
+       [
+        "ba-na-nă",
+        "banană",
+        "🍌"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>B</b> și <b>b</b>.</p>",
+     "opt": {
+      "L": "b",
+      "U": "B"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul b?",
+     "o": [
+      "🎈 balon",
+      "📕 carte",
+      "🦋 fluture"
+     ],
+     "c": 0,
+     "e": "<b>balon</b> are b."
+    },
+    {
+     "q": "Ce silabă fac <b>b</b> și <b>a</b>?",
+     "say": "Ce silabă fac b și a?",
+     "o": [
+      "ba",
+      "ab",
+      "bo"
+     ],
+     "c": 0,
+     "e": "b + a = ba."
+    },
+    {
+     "q": "Unde auzi b în cuvântul „cub” 🧊?",
+     "say": "Unde auzi b în cuvântul cub?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "cub: b se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Bianca</b>?",
+     "say": "Cum scriem numele Bianca? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „buburuză”?",
+     "say": "Câte silabe are cuvântul buburuză?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "bu-bu-ru-ză: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l1",
+   "unit": 7,
+   "n": 1,
+   "pages": "87–88",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele j, J",
+   "intro": "Țuguie buzele și spune „jjj”, ca un motor de mașinuță.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera j",
+     "html": "<p>Litera <b>J</b> mare și litera <b>j</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "j",
+      "U": "J",
+      "lo": "j",
+      "sound": "j, ca în jucărie",
+      "words": [
+       [
+        "jucărie",
+        "🧸"
+       ],
+       [
+        "joc",
+        "🎮"
+       ],
+       [
+        "jaguar",
+        "🐆"
+       ],
+       [
+        "jeleu",
+        "🍬"
+       ],
+       [
+        "pijama",
+        "🛌"
+       ],
+       [
+        "ruj",
+        "💄"
+       ],
+       [
+        "vârtej",
+        "🌀"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "J mare și j mic",
+     "html": "<p>Scriem cu <b>J</b> mare la începutul numelor de oameni: <b>Jana</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul j?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "j",
+      "words": [
+       [
+        "joc",
+        "🎮",
+        0
+       ],
+       [
+        "jaguar",
+        "🐆",
+        0
+       ],
+       [
+        "pijama",
+        "🛌",
+        1
+       ],
+       [
+        "ajutor",
+        "🆘",
+        1
+       ],
+       [
+        "ruj",
+        "💄",
+        2
+       ],
+       [
+        "vârtej",
+        "🌀",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>j</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "j",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "ja-guar",
+        "jaguar",
+        "🐆"
+       ],
+       [
+        "joc",
+        "joc",
+        "🎮"
+       ],
+       [
+        "pi-ja-ma",
+        "pijama",
+        "🛌"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>J</b> și <b>j</b>.</p>",
+     "opt": {
+      "L": "j",
+      "U": "J"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul j?",
+     "o": [
+      "🧸 jucărie",
+      "👞 pantof",
+      "🐌 melc"
+     ],
+     "c": 0,
+     "e": "<b>jucărie</b> are j."
+    },
+    {
+     "q": "Ce silabă fac <b>j</b> și <b>a</b>?",
+     "say": "Ce silabă fac j și a?",
+     "o": [
+      "ja",
+      "aj",
+      "jo"
+     ],
+     "c": 0,
+     "e": "j + a = ja."
+    },
+    {
+     "q": "Unde auzi j în cuvântul „vârtej” 🌀?",
+     "say": "Unde auzi j în cuvântul vârtej?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "vârtej: j se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Jana</b>?",
+     "say": "Cum scriem numele Jana? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „jucărie”?",
+     "say": "Câte silabe are cuvântul jucărie?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "ju-că-ri-e: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l2",
+   "unit": 7,
+   "n": 2,
+   "pages": "89–90",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele h, H",
+   "intro": "Suflă aer cald pe geamul rece: „hhh”. Acesta este sunetul <b>h</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera h",
+     "html": "<p>Litera <b>H</b> mare și litera <b>h</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "h",
+      "U": "H",
+      "lo": "h",
+      "sound": "h, ca în hartă",
+      "words": [
+       [
+        "hartă",
+        "🗺️"
+       ],
+       [
+        "hamster",
+        "🐹"
+       ],
+       [
+        "hipopotam",
+        "🦛"
+       ],
+       [
+        "haină",
+        "🧥"
+       ],
+       [
+        "hotel",
+        "🏨"
+       ],
+       [
+        "pahar",
+        "🥛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "H mare și h mic",
+     "html": "<p>Scriem cu <b>H</b> mare la începutul numelor de oameni: <b>Horia</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul h?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "h",
+      "words": [
+       [
+        "hartă",
+        "🗺️",
+        0
+       ],
+       [
+        "hamster",
+        "🐹",
+        0
+       ],
+       [
+        "haină",
+        "🧥",
+        0
+       ],
+       [
+        "pahar",
+        "🥛",
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>h</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "h",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "har-tă",
+        "hartă",
+        "🗺️"
+       ],
+       [
+        "pa-har",
+        "pahar",
+        "🥛"
+       ],
+       [
+        "hi-po-po-tam",
+        "hipopotam",
+        "🦛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>H</b> și <b>h</b>.</p>",
+     "opt": {
+      "L": "h",
+      "U": "H"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul h?",
+     "o": [
+      "🗺️ hartă",
+      "🔩 șurub",
+      "🐥 pui"
+     ],
+     "c": 0,
+     "e": "<b>hartă</b> are h."
+    },
+    {
+     "q": "Ce silabă fac <b>h</b> și <b>a</b>?",
+     "say": "Ce silabă fac h și a?",
+     "o": [
+      "ha",
+      "ah",
+      "ho"
+     ],
+     "c": 0,
+     "e": "h + a = ha."
+    },
+    {
+     "q": "Unde auzi h în cuvântul „pahar” 🥛?",
+     "say": "Unde auzi h în cuvântul pahar?",
+     "o": [
+      "la mijloc",
+      "la început",
+      "la sfârșit"
+     ],
+     "c": 0,
+     "e": "pahar: h se aude la mijloc."
+    },
+    {
+     "q": "Cum scriem numele <b>Horia</b>?",
+     "say": "Cum scriem numele Horia? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „hipopotam”?",
+     "say": "Câte silabe are cuvântul hipopotam?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "hi-po-po-tam: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l3",
+   "unit": 7,
+   "n": 3,
+   "pages": "91–92",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele g, G",
+   "intro": "Spune „g” din fundul gâtului, ca gâsca: „ga-ga-ga”. Acesta este sunetul <b>g</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera g",
+     "html": "<p>Litera <b>G</b> mare și litera <b>g</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "g",
+      "U": "G",
+      "lo": "g",
+      "sound": "g, ca în gâscă",
+      "words": [
+       [
+        "gâscă",
+        "🪿"
+       ],
+       [
+        "gură",
+        "👄"
+       ],
+       [
+        "gol",
+        "⚽"
+       ],
+       [
+        "grădină",
+        "🌻"
+       ],
+       [
+        "tigru",
+        "🐯"
+       ],
+       [
+        "pungă",
+        "🛍️"
+       ],
+       [
+        "steag",
+        "🚩"
+       ],
+       [
+        "fulg",
+        "❄️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "G mare și g mic",
+     "html": "<p>Scriem cu <b>G</b> mare la începutul numelor de oameni: <b>Gabi</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "text",
+     "h": "Atenție",
+     "html": "<p>Atenție: <b>g</b> cu <b>e</b> sau cu <b>i</b> sună altfel (ge, gi). Le învățăm în lecțiile următoare.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul g?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "g",
+      "words": [
+       [
+        "gâscă",
+        "🪿",
+        0
+       ],
+       [
+        "gură",
+        "👄",
+        0
+       ],
+       [
+        "tigru",
+        "🐯",
+        1
+       ],
+       [
+        "pungă",
+        "🛍️",
+        1
+       ],
+       [
+        "steag",
+        "🚩",
+        2
+       ],
+       [
+        "fulg",
+        "❄️",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>g</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "g",
+      "V": [
+       "a",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "gâs-că",
+        "gâscă",
+        "🪿"
+       ],
+       [
+        "ti-gru",
+        "tigru",
+        "🐯"
+       ],
+       [
+        "pun-gă",
+        "pungă",
+        "🛍️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>G</b> și <b>g</b>.</p>",
+     "opt": {
+      "L": "g",
+      "U": "G"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul g?",
+     "o": [
+      "🪿 gâscă",
+      "🌑 întuneric",
+      "🐌 melc"
+     ],
+     "c": 0,
+     "e": "<b>gâscă</b> are g."
+    },
+    {
+     "q": "Ce silabă fac <b>g</b> și <b>a</b>?",
+     "say": "Ce silabă fac g și a?",
+     "o": [
+      "ga",
+      "ag",
+      "go"
+     ],
+     "c": 0,
+     "e": "g + a = ga."
+    },
+    {
+     "q": "Unde auzi g în cuvântul „fulg” ❄️?",
+     "say": "Unde auzi g în cuvântul fulg?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "fulg: g se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Gabi</b>?",
+     "say": "Cum scriem numele Gabi? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „grădină”?",
+     "say": "Câte silabe are cuvântul grădină?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "gră-di-nă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l4",
+   "unit": 7,
+   "n": 4,
+   "pages": "93–94",
+   "subj": "Comunicare",
+   "title": "Grupul de litere ge, Ge",
+   "intro": "Când după <b>g</b> vine <b>e</b>, spunem „<b>ge</b>”, ca în geam și ger. <b>g + e</b> se citesc împreună.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul ge",
+     "html": "<p>Grupul <b>Ge</b> mare și <b>ge</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ge",
+      "U": "Ge",
+      "lo": "ge",
+      "sound": "ge, ca în geantă",
+      "words": [
+       [
+        "geantă",
+        "👜"
+       ],
+       [
+        "geam",
+        "🪟"
+       ],
+       [
+        "ger",
+        "🥶"
+       ],
+       [
+        "gem",
+        "🍓"
+       ],
+       [
+        "legume",
+        "🥕"
+       ],
+       [
+        "mărgele",
+        "📿"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ge mare și ge mic",
+     "html": "<p>Scriem cu <b>Ge</b> mare la începutul numelor de oameni: <b>George</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul ge?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ge",
+      "words": [
+       [
+        "geantă",
+        "👜",
+        0
+       ],
+       [
+        "geam",
+        "🪟",
+        0
+       ],
+       [
+        "legume",
+        "🥕",
+        1
+       ],
+       [
+        "mărgele",
+        "📿",
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>g</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "g",
+      "V": [
+       "e",
+       "a",
+       "o",
+       "u"
+      ],
+      "words": [
+       [
+        "gean-tă",
+        "geantă",
+        "👜"
+       ],
+       [
+        "le-gu-me",
+        "legume",
+        "🥕"
+       ],
+       [
+        "măr-ge-le",
+        "mărgele",
+        "📿"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "ge",
+       "ga"
+      ],
+      "items": [
+       [
+        "",
+        "antă",
+        "ge",
+        "👜"
+       ],
+       [
+        "",
+        "ră",
+        "ga",
+        "🚉"
+       ],
+       [
+        "",
+        "r",
+        "ge",
+        "🥶"
+       ],
+       [
+        "",
+        "m",
+        "ge",
+        "🍓"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul ge?",
+     "o": [
+      "👜 geantă",
+      "🐓 cocoș",
+      "🦒 girafă"
+     ],
+     "c": 0,
+     "e": "<b>geantă</b> are ge."
+    },
+    {
+     "q": "Ce silabă fac <b>g</b> și <b>e</b>?",
+     "say": "Ce silabă fac g și e?",
+     "o": [
+      "ge",
+      "eg",
+      "go"
+     ],
+     "c": 0,
+     "e": "g + e = ge."
+    },
+    {
+     "q": "Unde auzi ge în cuvântul „mărgele” 📿?",
+     "say": "Unde auzi ge în cuvântul mărgele?",
+     "o": [
+      "la mijloc",
+      "la început",
+      "la sfârșit"
+     ],
+     "c": 0,
+     "e": "mărgele: ge se aude la mijloc."
+    },
+    {
+     "q": "Ce lipsește: 👜 __antă?",
+     "say": "Ce lipsește din cuvântul geantă?",
+     "o": [
+      "ge",
+      "ga"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>geantă</b>."
+    },
+    {
+     "q": "Cum scriem numele <b>George</b>?",
+     "say": "Cum scriem numele George? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    }
+   ]
+  },
+  {
+   "id": "r7-l5",
+   "unit": 7,
+   "n": 5,
+   "pages": "95–96",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele ț, Ț",
+   "intro": "Spune „ț” repede, ca un țânțar care țiuie: „ț, ț, ț”. Acesta este sunetul <b>ț</b>.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera ț",
+     "html": "<p>Litera <b>Ț</b> mare și litera <b>ț</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ț",
+      "U": "Ț",
+      "lo": "ț",
+      "sound": "ț, ca în țestoasă",
+      "words": [
+       [
+        "țestoasă",
+        "🐢"
+       ],
+       [
+        "țânțar",
+        "🦟"
+       ],
+       [
+        "țap",
+        "🐐"
+       ],
+       [
+        "ață",
+        "🧵"
+       ],
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "pițigoi",
+        "🐦"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ț mare și ț mic",
+     "html": "<p>Scriem cu <b>Ț</b> mare la începutul numelor de oameni: <b>Țicu</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul ț?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ț",
+      "words": [
+       [
+        "țestoasă",
+        "🐢",
+        0
+       ],
+       [
+        "țap",
+        "🐐",
+        0
+       ],
+       [
+        "ață",
+        "🧵",
+        1
+       ],
+       [
+        "rață",
+        "🦆",
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>ț</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "ț",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "ra-ță",
+        "rață",
+        "🦆"
+       ],
+       [
+        "a-ță",
+        "ață",
+        "🧵"
+       ],
+       [
+        "țes-toa-să",
+        "țestoasă",
+        "🐢"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Ț</b> și <b>ț</b>.</p>",
+     "opt": {
+      "L": "ț",
+      "U": "Ț"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul ț?",
+     "o": [
+      "🐢 țestoasă",
+      "🪿 gâscă",
+      "☁️ nor"
+     ],
+     "c": 0,
+     "e": "<b>țestoasă</b> are ț."
+    },
+    {
+     "q": "Ce silabă fac <b>ț</b> și <b>a</b>?",
+     "say": "Ce silabă fac ț și a?",
+     "o": [
+      "ța",
+      "aț",
+      "țo"
+     ],
+     "c": 0,
+     "e": "ț + a = ța."
+    },
+    {
+     "q": "Unde auzi ț în cuvântul „rață” 🦆?",
+     "say": "Unde auzi ț în cuvântul rață?",
+     "o": [
+      "la mijloc",
+      "la început",
+      "la sfârșit"
+     ],
+     "c": 0,
+     "e": "rață: ț se aude la mijloc."
+    },
+    {
+     "q": "Cum scriem numele <b>Țicu</b>?",
+     "say": "Cum scriem numele Țicu? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „țestoasă”?",
+     "say": "Câte silabe are cuvântul țestoasă?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "țes-toa-să: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l6",
+   "unit": 7,
+   "n": 6,
+   "pages": "97–98",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele z, Z",
+   "intro": "Strânge dinții și spune „zzz”, ca o albină care zboară.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera z",
+     "html": "<p>Litera <b>Z</b> mare și litera <b>z</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "z",
+      "U": "Z",
+      "lo": "z",
+      "sound": "z, ca în zebră",
+      "words": [
+       [
+        "zebră",
+        "🦓"
+       ],
+       [
+        "zar",
+        "🎲"
+       ],
+       [
+        "zmeu",
+        "🪁"
+       ],
+       [
+        "zăpadă",
+        "❄️"
+       ],
+       [
+        "buză",
+        "👄"
+       ],
+       [
+        "brânză",
+        "🧀"
+       ],
+       [
+        "orez",
+        "🍚"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Z mare și z mic",
+     "html": "<p>Scriem cu <b>Z</b> mare la începutul numelor de oameni: <b>Zoe</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul z?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "z",
+      "words": [
+       [
+        "zebră",
+        "🦓",
+        0
+       ],
+       [
+        "zar",
+        "🎲",
+        0
+       ],
+       [
+        "buză",
+        "👄",
+        1
+       ],
+       [
+        "brânză",
+        "🧀",
+        1
+       ],
+       [
+        "orez",
+        "🍚",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>z</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "z",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "ze-bră",
+        "zebră",
+        "🦓"
+       ],
+       [
+        "zmeu",
+        "zmeu",
+        "🪁"
+       ],
+       [
+        "ză-pa-dă",
+        "zăpadă",
+        "❄️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>Z</b> și <b>z</b>.</p>",
+     "opt": {
+      "L": "z",
+      "U": "Z"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul z?",
+     "o": [
+      "🦓 zebră",
+      "❤️ inimă",
+      "🌑 întuneric"
+     ],
+     "c": 0,
+     "e": "<b>zebră</b> are z."
+    },
+    {
+     "q": "Ce silabă fac <b>z</b> și <b>a</b>?",
+     "say": "Ce silabă fac z și a?",
+     "o": [
+      "za",
+      "az",
+      "zo"
+     ],
+     "c": 0,
+     "e": "z + a = za."
+    },
+    {
+     "q": "Unde auzi z în cuvântul „orez” 🍚?",
+     "say": "Unde auzi z în cuvântul orez?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "orez: z se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Zoe</b>?",
+     "say": "Cum scriem numele Zoe? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „zăpadă”?",
+     "say": "Câte silabe are cuvântul zăpadă?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ză-pa-dă: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r7-l7",
+   "unit": 7,
+   "n": 7,
+   "pages": "99–100",
+   "subj": "Comunicare",
+   "title": "Grupul de litere gi, Gi",
+   "intro": "Când după <b>g</b> vine <b>i</b>, spunem „<b>gi</b>”, ca în girafă. <b>g + i</b> se citesc împreună.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul gi",
+     "html": "<p>Grupul <b>Gi</b> mare și <b>gi</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "gi",
+      "U": "Gi",
+      "lo": "gi",
+      "sound": "gi, ca în girafă",
+      "words": [
+       [
+        "girafă",
+        "🦒"
+       ],
+       [
+        "gimnastică",
+        "🤸"
+       ],
+       [
+        "regină",
+        "👸"
+       ],
+       [
+        "magician",
+        "🎩"
+       ],
+       [
+        "fragi",
+        "🍓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Gi mare și gi mic",
+     "html": "<p>Scriem cu <b>Gi</b> mare la începutul numelor de oameni: <b>Gina</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul gi?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "gi",
+      "words": [
+       [
+        "girafă",
+        "🦒",
+        0
+       ],
+       [
+        "gimnastică",
+        "🤸",
+        0
+       ],
+       [
+        "regină",
+        "👸",
+        1
+       ],
+       [
+        "magician",
+        "🎩",
+        1
+       ],
+       [
+        "fragi",
+        "🍓",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>g</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "g",
+      "V": [
+       "i",
+       "e",
+       "a",
+       "o"
+      ],
+      "words": [
+       [
+        "gi-ra-fă",
+        "girafă",
+        "🦒"
+       ],
+       [
+        "re-gi-nă",
+        "regină",
+        "👸"
+       ],
+       [
+        "fra-gi",
+        "fragi",
+        "🍓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "gi",
+       "ge"
+      ],
+      "items": [
+       [
+        "",
+        "rafă",
+        "gi",
+        "🦒"
+       ],
+       [
+        "",
+        "antă",
+        "ge",
+        "👜"
+       ],
+       [
+        "re",
+        "nă",
+        "gi",
+        "👸"
+       ],
+       [
+        "",
+        "am",
+        "ge",
+        "🪟"
+       ],
+       [
+        "fra",
+        "",
+        "gi",
+        "🍓"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul gi?",
+     "o": [
+      "🦒 girafă",
+      "🏊 înot",
+      "🌽 porumb"
+     ],
+     "c": 0,
+     "e": "<b>girafă</b> are gi."
+    },
+    {
+     "q": "Ce silabă fac <b>g</b> și <b>i</b>?",
+     "say": "Ce silabă fac g și i?",
+     "o": [
+      "gi",
+      "ig",
+      "go"
+     ],
+     "c": 0,
+     "e": "g + i = gi."
+    },
+    {
+     "q": "Unde auzi gi în cuvântul „fragi” 🍓?",
+     "say": "Unde auzi gi în cuvântul fragi?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "fragi: gi se aude la sfârșit."
+    },
+    {
+     "q": "Ce lipsește: 🦒 __rafă?",
+     "say": "Ce lipsește din cuvântul girafă?",
+     "o": [
+      "gi",
+      "ge"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>girafă</b>."
+    },
+    {
+     "q": "Cum scriem numele <b>Gina</b>?",
+     "say": "Cum scriem numele Gina? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    }
+   ]
+  },
+  {
+   "id": "r8-l1",
+   "unit": 8,
+   "n": 1,
+   "pages": "107–108",
+   "subj": "Comunicare",
+   "title": "Sunetul și literele f, F",
+   "intro": "Pune dinții de sus pe buza de jos și suflă: „fff”, ca un balon care se dezumflă.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera f",
+     "html": "<p>Litera <b>F</b> mare și litera <b>f</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "f",
+      "U": "F",
+      "lo": "f",
+      "sound": "f, ca în fluture",
+      "words": [
+       [
+        "fluture",
+        "🦋"
+       ],
+       [
+        "floare",
+        "🌸"
+       ],
+       [
+        "fular",
+        "🧣"
+       ],
+       [
+        "foc",
+        "🔥"
+       ],
+       [
+        "furculiță",
+        "🍴"
+       ],
+       [
+        "girafă",
+        "🦒"
+       ],
+       [
+        "cafea",
+        "☕"
+       ],
+       [
+        "cartof",
+        "🥔"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "F mare și f mic",
+     "html": "<p>Scriem cu <b>F</b> mare la începutul numelor de oameni: <b>Filip</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul f?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "f",
+      "words": [
+       [
+        "floare",
+        "🌸",
+        0
+       ],
+       [
+        "foc",
+        "🔥",
+        0
+       ],
+       [
+        "cafea",
+        "☕",
+        1
+       ],
+       [
+        "girafă",
+        "🦒",
+        1
+       ],
+       [
+        "cartof",
+        "🥔",
+        2
+       ],
+       [
+        "pantof",
+        "👞",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>f</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "f",
+      "V": [
+       "a",
+       "e",
+       "i",
+       "o",
+       "u",
+       "ă"
+      ],
+      "words": [
+       [
+        "flu-tu-re",
+        "fluture",
+        "🦋"
+       ],
+       [
+        "ca-fe-a",
+        "cafea",
+        "☕"
+       ],
+       [
+        "car-tof",
+        "cartof",
+        "🥔"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>F</b> și <b>f</b>.</p>",
+     "opt": {
+      "L": "f",
+      "U": "F"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt începe cu sunetul f?",
+     "o": [
+      "🦋 fluture",
+      "🐑 oaie",
+      "🛷 sanie"
+     ],
+     "c": 0,
+     "e": "<b>fluture</b> are f."
+    },
+    {
+     "q": "Ce silabă fac <b>f</b> și <b>a</b>?",
+     "say": "Ce silabă fac f și a?",
+     "o": [
+      "fa",
+      "af",
+      "fo"
+     ],
+     "c": 0,
+     "e": "f + a = fa."
+    },
+    {
+     "q": "Unde auzi f în cuvântul „pantof” 👞?",
+     "say": "Unde auzi f în cuvântul pantof?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "pantof: f se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Filip</b>?",
+     "say": "Cum scriem numele Filip? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „furculiță”?",
+     "say": "Câte silabe are cuvântul furculiță?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "fur-cu-li-ță: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r8-l2",
+   "unit": 8,
+   "n": 2,
+   "pages": "109–110",
+   "subj": "Comunicare",
+   "title": "Grupul de litere che, Che",
+   "intro": "Vrem să citim „<b>che</b>”, ca în cheie. Pentru asta scriem trei litere: <b>c, h, e</b>. Litera <b>h</b> e ca un zid care îl oprește pe <b>c</b> să sune „ce”.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul che",
+     "html": "<p>Grupul <b>Che</b> mare și <b>che</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "che",
+      "U": "Che",
+      "lo": "che",
+      "sound": "che, ca în cheie",
+      "words": [
+       [
+        "cheie",
+        "🔑"
+       ],
+       [
+        "chec",
+        "🍰"
+       ],
+       [
+        "ochelari",
+        "👓"
+       ],
+       [
+        "ureche",
+        "👂"
+       ],
+       [
+        "pereche",
+        "🧦"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul che?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "che",
+      "words": [
+       [
+        "cheie",
+        "🔑",
+        0
+       ],
+       [
+        "chec",
+        "🍰",
+        0
+       ],
+       [
+        "ochelari",
+        "👓",
+        1
+       ],
+       [
+        "ureche",
+        "👂",
+        2
+       ],
+       [
+        "pereche",
+        "🧦",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>ch</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "ch",
+      "V": [
+       "e",
+       "i"
+      ],
+      "words": [
+       [
+        "che-ie",
+        "cheie",
+        "🔑"
+       ],
+       [
+        "u-re-che",
+        "ureche",
+        "👂"
+       ],
+       [
+        "o-che-la-ri",
+        "ochelari",
+        "👓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "che",
+       "ce"
+      ],
+      "items": [
+       [
+        "",
+        "ie",
+        "che",
+        "🔑"
+       ],
+       [
+        "",
+        "as",
+        "ce",
+        "⌚"
+       ],
+       [
+        "ure",
+        "",
+        "che",
+        "👂"
+       ],
+       [
+        "",
+        "apă",
+        "ce",
+        "🧅"
+       ],
+       [
+        "o",
+        "lari",
+        "che",
+        "👓"
+       ],
+       [
+        "dul",
+        "",
+        "ce",
+        "🍬"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul che?",
+     "o": [
+      "🔑 cheie",
+      "🐇 iepure",
+      "🐟 pește"
+     ],
+     "c": 0,
+     "e": "<b>cheie</b> are che."
+    },
+    {
+     "q": "Ce silabă fac <b>ch</b> și <b>e</b>?",
+     "say": "Ce silabă fac ch și e?",
+     "o": [
+      "che",
+      "ech",
+      "cho"
+     ],
+     "c": 0,
+     "e": "ch + e = che."
+    },
+    {
+     "q": "Unde auzi che în cuvântul „pereche” 🧦?",
+     "say": "Unde auzi che în cuvântul pereche?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "pereche: che se aude la sfârșit."
+    },
+    {
+     "q": "Ce lipsește: 🔑 __ie?",
+     "say": "Ce lipsește din cuvântul cheie?",
+     "o": [
+      "che",
+      "ce"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>cheie</b>."
+    },
+    {
+     "q": "Câte silabe are cuvântul „ochelari”?",
+     "say": "Câte silabe are cuvântul ochelari?",
+     "o": [
+      "4",
+      "5",
+      "3"
+     ],
+     "c": 0,
+     "e": "o-che-la-ri: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r8-l3",
+   "unit": 8,
+   "n": 3,
+   "pages": "111–112",
+   "subj": "Comunicare",
+   "title": "Grupul de litere chi, Chi",
+   "intro": "Ca să citim „<b>chi</b>”, ca în chitară, scriem <b>c, h, i</b>. Fără <b>h</b>, am citi „ci”, ca în cireșe.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul chi",
+     "html": "<p>Grupul <b>Chi</b> mare și <b>chi</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "chi",
+      "U": "Chi",
+      "lo": "chi",
+      "sound": "chi, ca în chitară",
+      "words": [
+       [
+        "chitară",
+        "🎸"
+       ],
+       [
+        "chiuvetă",
+        "🚰"
+       ],
+       [
+        "rechin",
+        "🦈"
+       ],
+       [
+        "ochi",
+        "👁️"
+       ],
+       [
+        "unchi",
+        "👨"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul chi?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "chi",
+      "words": [
+       [
+        "chitară",
+        "🎸",
+        0
+       ],
+       [
+        "chiuvetă",
+        "🚰",
+        0
+       ],
+       [
+        "rechin",
+        "🦈",
+        1
+       ],
+       [
+        "ochi",
+        "👁️",
+        2
+       ],
+       [
+        "unchi",
+        "👨",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>ch</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "ch",
+      "V": [
+       "i",
+       "e"
+      ],
+      "words": [
+       [
+        "chi-ta-ră",
+        "chitară",
+        "🎸"
+       ],
+       [
+        "re-chin",
+        "rechin",
+        "🦈"
+       ],
+       [
+        "o-chi",
+        "ochi",
+        "👁️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "chi",
+       "ci"
+      ],
+      "items": [
+       [
+        "",
+        "tară",
+        "chi",
+        "🎸"
+       ],
+       [
+        "",
+        "reșe",
+        "ci",
+        "🍒"
+       ],
+       [
+        "o",
+        "",
+        "chi",
+        "👁️"
+       ],
+       [
+        "a-ri",
+        "",
+        "ci",
+        "🦔"
+       ],
+       [
+        "re",
+        "n",
+        "chi",
+        "🦈"
+       ],
+       [
+        "",
+        "nci",
+        "ci",
+        "5️⃣"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul chi?",
+     "o": [
+      "🎸 chitară",
+      "🛍️ pungă",
+      "👃 nas"
+     ],
+     "c": 0,
+     "e": "<b>chitară</b> are chi."
+    },
+    {
+     "q": "Ce silabă fac <b>ch</b> și <b>i</b>?",
+     "say": "Ce silabă fac ch și i?",
+     "o": [
+      "chi",
+      "ich",
+      "cho"
+     ],
+     "c": 0,
+     "e": "ch + i = chi."
+    },
+    {
+     "q": "Unde auzi chi în cuvântul „unchi” 👨?",
+     "say": "Unde auzi chi în cuvântul unchi?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "unchi: chi se aude la sfârșit."
+    },
+    {
+     "q": "Ce lipsește: 🎸 __tară?",
+     "say": "Ce lipsește din cuvântul chitară?",
+     "o": [
+      "chi",
+      "ci"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>chitară</b>."
+    },
+    {
+     "q": "Câte silabe are cuvântul „chitară”?",
+     "say": "Câte silabe are cuvântul chitară?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "chi-ta-ră: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r9-l1",
+   "unit": 9,
+   "n": 1,
+   "pages": "119",
+   "subj": "Comunicare",
+   "title": "Literele x, X",
+   "intro": "Litera <b>x</b> se citește de obicei „<b>cs</b>”: taxi se citește „tacsi”. Uneori se citește „<b>gz</b>”, ca în examen.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera x",
+     "html": "<p>Litera <b>X</b> mare și litera <b>x</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "x",
+      "U": "X",
+      "lo": "x",
+      "sound": "x, ca în taxi",
+      "words": [
+       [
+        "taxi",
+        "🚕"
+       ],
+       [
+        "saxofon",
+        "🎷"
+       ],
+       [
+        "pix",
+        "🖊️"
+       ],
+       [
+        "box",
+        "🥊"
+       ],
+       [
+        "xilofon",
+        "🎶"
+       ],
+       [
+        "examen",
+        "📝"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "X mare și x mic",
+     "html": "<p>Scriem cu <b>X</b> mare la începutul numelor de oameni: <b>Xenia</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi sunetul x?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "x",
+      "words": [
+       [
+        "xilofon",
+        "🎶",
+        0
+       ],
+       [
+        "taxi",
+        "🚕",
+        1
+       ],
+       [
+        "saxofon",
+        "🎷",
+        1
+       ],
+       [
+        "pix",
+        "🖊️",
+        2
+       ],
+       [
+        "box",
+        "🥊",
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>X</b> și <b>x</b>.</p>",
+     "opt": {
+      "L": "x",
+      "U": "X"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cum se citește „taxi” 🚕?",
+     "say": "Cum se citește cuvântul taxi?",
+     "o": [
+      "tacsi",
+      "tași",
+      "tați"
+     ],
+     "c": 0,
+     "e": "x se citește cs."
+    },
+    {
+     "q": "Care cuvânt începe cu sunetul x?",
+     "o": [
+      "🎶 xilofon",
+      "👼 înger",
+      "💨 fum"
+     ],
+     "c": 0,
+     "e": "<b>xilofon</b> are x."
+    },
+    {
+     "q": "Unde auzi x în cuvântul „box” 🥊?",
+     "say": "Unde auzi x în cuvântul box?",
+     "o": [
+      "la sfârșit",
+      "la început",
+      "la mijloc"
+     ],
+     "c": 0,
+     "e": "box: x se aude la sfârșit."
+    },
+    {
+     "q": "Cum scriem numele <b>Xenia</b>?",
+     "say": "Cum scriem numele Xenia? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „saxofon”?",
+     "say": "Câte silabe are cuvântul saxofon?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "sa-xo-fon: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r9-l2",
+   "unit": 9,
+   "n": 2,
+   "pages": "120–122",
+   "subj": "Comunicare",
+   "title": "Grupul de litere ghe, Ghe",
+   "intro": "Ca să citim „<b>ghe</b>”, ca în gheață, scriem <b>g, h, e</b>. Fără <b>h</b> am citi „ge”, ca în geantă.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul ghe",
+     "html": "<p>Grupul <b>Ghe</b> mare și <b>ghe</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ghe",
+      "U": "Ghe",
+      "lo": "ghe",
+      "sound": "ghe, ca în gheață",
+      "words": [
+       [
+        "gheață",
+        "🧊"
+       ],
+       [
+        "ghete",
+        "🥾"
+       ],
+       [
+        "ghepard",
+        "🐆"
+       ],
+       [
+        "ghem",
+        "🧶"
+       ],
+       [
+        "veghe",
+        "🦉"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ghe mare și ghe mic",
+     "html": "<p>Scriem cu <b>Ghe</b> mare la începutul numelor de oameni: <b>Gheorghe</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>gh</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "gh",
+      "V": [
+       "e",
+       "i"
+      ],
+      "words": [
+       [
+        "ghea-ță",
+        "gheață",
+        "🧊"
+       ],
+       [
+        "ghe-te",
+        "ghete",
+        "🥾"
+       ],
+       [
+        "ghe-pard",
+        "ghepard",
+        "🐆"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "ghe",
+       "ge"
+      ],
+      "items": [
+       [
+        "",
+        "ață",
+        "ghe",
+        "🧊"
+       ],
+       [
+        "",
+        "antă",
+        "ge",
+        "👜"
+       ],
+       [
+        "",
+        "m",
+        "ghe",
+        "🧶"
+       ],
+       [
+        "",
+        "r",
+        "ge",
+        "🥶"
+       ],
+       [
+        "",
+        "te",
+        "ghe",
+        "🥾"
+       ],
+       [
+        "măr",
+        "le",
+        "ge",
+        "📿"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul ghe?",
+     "o": [
+      "🧊 gheață",
+      "🐸 broască",
+      "🦴 os"
+     ],
+     "c": 0,
+     "e": "<b>gheață</b> are ghe."
+    },
+    {
+     "q": "Ce silabă fac <b>gh</b> și <b>e</b>?",
+     "say": "Ce silabă fac gh și e?",
+     "o": [
+      "ghe",
+      "egh",
+      "gho"
+     ],
+     "c": 0,
+     "e": "gh + e = ghe."
+    },
+    {
+     "q": "Ce lipsește: 🧊 __ață?",
+     "say": "Ce lipsește din cuvântul gheață?",
+     "o": [
+      "ghe",
+      "ge"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>gheață</b>."
+    },
+    {
+     "q": "Cum scriem numele <b>Gheorghe</b>?",
+     "say": "Cum scriem numele Gheorghe? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „ghepard”?",
+     "say": "Câte silabe are cuvântul ghepard?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "c": 0,
+     "e": "ghe-pard: 2 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r9-l3",
+   "unit": 9,
+   "n": 3,
+   "pages": "123–124",
+   "subj": "Comunicare",
+   "title": "Grupul de litere ghi, Ghi",
+   "intro": "Ca să citim „<b>ghi</b>”, ca în ghiozdan, scriem <b>g, h, i</b>. Fără <b>h</b> am citi „gi”, ca în girafă.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Grupul ghi",
+     "html": "<p>Grupul <b>Ghi</b> mare și <b>ghi</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "ghi",
+      "U": "Ghi",
+      "lo": "ghi",
+      "sound": "ghi, ca în ghiozdan",
+      "words": [
+       [
+        "ghiozdan",
+        "🎒"
+       ],
+       [
+        "ghindă",
+        "🌰"
+       ],
+       [
+        "ghiocel",
+        "🌼"
+       ],
+       [
+        "unghie",
+        "💅"
+       ],
+       [
+        "ghidon",
+        "🚲"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "unde",
+     "h": "Unde auzi grupul ghi?",
+     "html": "<p>Ascultă cuvântul și alege: la început, la mijloc sau la sfârșit?</p>",
+     "opt": {
+      "L": "ghi",
+      "words": [
+       [
+        "ghiozdan",
+        "🎒",
+        0
+       ],
+       [
+        "ghindă",
+        "🌰",
+        0
+       ],
+       [
+        "ghiocel",
+        "🌼",
+        0
+       ],
+       [
+        "unghie",
+        "💅",
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "silabe",
+     "h": "Facem silabe",
+     "html": "<p>Pune o vocală după <b>gh</b> și ascultă cum sună.</p>",
+     "opt": {
+      "C": "gh",
+      "V": [
+       "i",
+       "e"
+      ],
+      "words": [
+       [
+        "ghioz-dan",
+        "ghiozdan",
+        "🎒"
+       ],
+       [
+        "ghi-o-cel",
+        "ghiocel",
+        "🌼"
+       ],
+       [
+        "un-ghi-e",
+        "unghie",
+        "💅"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "alege",
+     "h": "Ce lipsește?",
+     "html": "<p>Alege ce lipsește din cuvânt. Ai grijă: seamănă!</p>",
+     "opt": {
+      "choices": [
+       "ghi",
+       "gi"
+      ],
+      "items": [
+       [
+        "",
+        "rafă",
+        "gi",
+        "🦒"
+       ],
+       [
+        "",
+        "ozdan",
+        "ghi",
+        "🎒"
+       ],
+       [
+        "",
+        "ndă",
+        "ghi",
+        "🌰"
+       ],
+       [
+        "re",
+        "nă",
+        "gi",
+        "👸"
+       ],
+       [
+        "un",
+        "e",
+        "ghi",
+        "💅"
+       ],
+       [
+        "fra",
+        "",
+        "gi",
+        "🍓"
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care cuvânt conține grupul ghi?",
+     "o": [
+      "🎒 ghiozdan",
+      "👇 aici",
+      "🧥 haină"
+     ],
+     "c": 0,
+     "e": "<b>ghiozdan</b> are ghi."
+    },
+    {
+     "q": "Ce silabă fac <b>gh</b> și <b>i</b>?",
+     "say": "Ce silabă fac gh și i?",
+     "o": [
+      "ghi",
+      "igh",
+      "gho"
+     ],
+     "c": 0,
+     "e": "gh + i = ghi."
+    },
+    {
+     "q": "Unde auzi ghi în cuvântul „unghie” 💅?",
+     "say": "Unde auzi ghi în cuvântul unghie?",
+     "o": [
+      "la mijloc",
+      "la început",
+      "la sfârșit"
+     ],
+     "c": 0,
+     "e": "unghie: ghi se aude la mijloc."
+    },
+    {
+     "q": "Ce lipsește: 🦒 __rafă?",
+     "say": "Ce lipsește din cuvântul girafă?",
+     "o": [
+      "gi",
+      "ghi"
+     ],
+     "c": 0,
+     "e": "Se scrie <b>girafă</b>."
+    },
+    {
+     "q": "Câte silabe are cuvântul „ghiocel”?",
+     "say": "Câte silabe are cuvântul ghiocel?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ghi-o-cel: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "r9-l4",
+   "unit": 9,
+   "n": 4,
+   "pages": "125",
+   "subj": "Comunicare",
+   "title": "Literele k, K",
+   "intro": "Litera <b>k</b> se citește ca <b>c</b>: kiwi se citește „chivi”. O găsim în cuvinte venite din alte limbi.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Litera k",
+     "html": "<p>Litera <b>K</b> mare și litera <b>k</b> mic. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "k",
+      "U": "K",
+      "lo": "k",
+      "sound": "k, ca în kiwi",
+      "words": [
+       [
+        "kiwi",
+        "🥝"
+       ],
+       [
+        "karate",
+        "🥋"
+       ],
+       [
+        "koala",
+        "🐨"
+       ],
+       [
+        "kilogram",
+        "⚖️"
+       ],
+       [
+        "caiac",
+        "🛶"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "K mare și k mic",
+     "html": "<p>Scriem cu <b>K</b> mare la începutul numelor de oameni: <b>Karina</b>. La început de propoziție scriem tot cu literă mare.</p>",
+     "key": "Numele încep mereu cu literă mare."
+    },
+    {
+     "t": "sim",
+     "sim": "cauta",
+     "h": "Vânătoarea de litere",
+     "html": "<p>Găsește toate literele <b>K</b> și <b>k</b>.</p>",
+     "opt": {
+      "L": "k",
+      "U": "K"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cum se citește cuvântul „kiwi” 🥝?",
+     "say": "Cum se citește cuvântul kiwi?",
+     "o": [
+      "chivi",
+      "civi",
+      "jivi"
+     ],
+     "c": 0,
+     "e": "k se citește ca c: chivi."
+    },
+    {
+     "q": "Care cuvânt începe cu sunetul k?",
+     "o": [
+      "🥝 kiwi",
+      "🐍 șarpe",
+      "🧅 ceapă"
+     ],
+     "c": 0,
+     "e": "<b>kiwi</b> are k."
+    },
+    {
+     "q": "Cum scriem numele <b>Karina</b>?",
+     "say": "Cum scriem numele Karina? Cu literă mare sau cu literă mică?",
+     "o": [
+      "cu literă mare la început",
+      "cu literă mică la început",
+      "numai cu litere mici"
+     ],
+     "c": 0,
+     "e": "Numele de oameni încep cu literă mare."
+    },
+    {
+     "q": "Câte silabe are cuvântul „karate”?",
+     "say": "Câte silabe are cuvântul karate?",
+     "o": [
+      "3",
+      "4",
+      "2"
+     ],
+     "c": 0,
+     "e": "ka-ra-te: 3 silabe. Bate din palme!"
+    },
+    {
+     "q": "Care este litera mare pentru <b>k</b>?",
+     "say": "Care este litera mare pentru k?",
+     "o": [
+      "K",
+      "A",
+      "M"
+     ],
+     "c": 0,
+     "e": "k mic, K mare."
+    }
+   ]
+  },
+  {
+   "id": "r9-l5",
+   "unit": 9,
+   "n": 5,
+   "pages": "126",
+   "subj": "Comunicare",
+   "title": "Literele q, w, y",
+   "intro": "Literele <b>q</b>, <b>w</b> și <b>y</b> apar mai ales în cuvinte și nume venite din alte limbi: <b>w</b> din Wi-Fi, <b>y</b> din yo-yo.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "litera",
+     "h": "Literele q, w, y",
+     "html": "<p>Literele <b>Q q</b>, <b>W w</b>, <b>Y y</b>. Atinge pozele.</p>",
+     "say": "Atinge pozele și ascultă cuvintele.",
+     "opt": {
+      "L": "",
+      "U": "Q W Y",
+      "lo": "q w y",
+      "sound": "q, ca în yo-yo",
+      "words": [
+       [
+        "yo-yo",
+        "🪀"
+       ],
+       [
+        "yoga",
+        "🧘"
+       ],
+       [
+        "Wi-Fi",
+        "📶"
+       ],
+       [
+        "sandwich",
+        "🥪"
+       ],
+       [
+        "hockey",
+        "🏒"
+       ],
+       [
+        "quiz",
+        "❓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Cum îl scriem?",
+     "html": "<p><b>Q q</b> se citește „chiu”, <b>W w</b> se citește „dublu v”, <b>Y y</b> se citește „i grec”. Le întâlnim în nume și cuvinte din alte limbi: Wi-Fi, yo-yo, quiz.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce literă găsești în cuvântul „yo-yo” 🪀?",
+     "o": [
+      "y",
+      "w",
+      "q"
+     ],
+     "c": 0,
+     "e": "yo-yo se scrie cu y."
+    },
+    {
+     "q": "Ce literă găsești în „Wi-Fi” 📶?",
+     "o": [
+      "w",
+      "y",
+      "q"
+     ],
+     "c": 0,
+     "e": "Wi-Fi începe cu W."
+    },
+    {
+     "q": "Literele q, w și y apar mai ales în:",
+     "o": [
+      "cuvinte venite din alte limbi",
+      "toate cuvintele românești",
+      "numere"
+     ],
+     "c": 0,
+     "e": "Le întâlnim în cuvinte și nume străine."
+    },
+    {
+     "q": "Câte litere are alfabetul limbii române?",
+     "o": [
+      "31",
+      "26",
+      "20"
+     ],
+     "c": 0,
+     "e": "Alfabetul nostru are 31 de litere, de la A la Z."
+    },
+    {
+     "q": "Ce literă găsești în cuvântul „quiz” ❓?",
+     "o": [
+      "q",
+      "y",
+      "w"
+     ],
+     "c": 0,
+     "e": "quiz începe cu q."
+    }
+   ]
+  },
+  {
+   "id": "r10-l1",
+   "unit": 10,
+   "n": 1,
+   "pages": "132",
+   "subj": "Comunicare",
+   "title": "Alfabetul limbii române",
+   "intro": "Ai învățat toate literele! Alfabetul limbii române are <b>31 de litere</b>, de la A la Z.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "alfabet",
+     "h": "Alfabetul",
+     "html": "<p>Atinge fiecare literă ca s-o auzi. Apoi joacă „Ce literă urmează?”.</p>"
+    },
+    {
+     "t": "text",
+     "h": "Vocale și consoane",
+     "html": "<p><b>Vocalele</b> se pot cânta lung: a, ă, â, e, i, î, o, u. Celelalte litere sunt <b>consoane</b>.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte litere are alfabetul limbii române?",
+     "o": [
+      "31",
+      "26",
+      "20"
+     ],
+     "c": 0,
+     "e": "31 de litere."
+    },
+    {
+     "q": "Ce literă vine după A în alfabet?",
+     "o": [
+      "Ă",
+      "B",
+      "C"
+     ],
+     "c": 0,
+     "e": "A, Ă, Â, B..."
+    },
+    {
+     "q": "Care este ultima literă din alfabet?",
+     "o": [
+      "Z",
+      "Y",
+      "X"
+     ],
+     "c": 0,
+     "e": "Alfabetul se termină cu Z."
+    },
+    {
+     "q": "Care literă este vocală?",
+     "o": [
+      "o",
+      "m",
+      "t"
+     ],
+     "c": 0,
+     "e": "o se poate cânta lung: ooo."
+    },
+    {
+     "q": "Ce literă vine după S?",
+     "o": [
+      "Ș",
+      "T",
+      "R"
+     ],
+     "c": 0,
+     "e": "S, Ș, T, Ț..."
     }
    ]
   }
