@@ -53,7 +53,9 @@
         if (L) a.href = "#" + id;
         const num = h("span", "lx-num", progress[id] ? "✓" : String(id.split("-l")[1]));
         const txt = h("span"); txt.append(document.createTextNode(title));
-        txt.append(h("small", null, L ? (progress[id] ? "Terminată · " + progress[id].s + "/" + progress[id].n + " la verificare" : "Pagina " + L.pages + " din manual") : "în curând"));
+        const sj = COURSE.subjects && COURSE.subjects[id];
+        if (sj) a.classList.add(sj === "Matematică" ? "lx-math" : "lx-read");
+        txt.append(h("small", null, (sj ? sj + " · " : "") + (L ? (progress[id] ? "Terminată · " + progress[id].s + "/" + progress[id].n + " la verificare" : "Pagina " + L.pages + " din manual") : "în curând")));
         a.append(num, txt); ul.append(a);
       });
       box.append(ul); units.append(box);
@@ -67,7 +69,7 @@
     root.innerHTML = "";
     const back = h("a", "back-link"); back.href = "#lista"; back.innerHTML = icon("arrow-left") + " Toate lecțiile";
     const head = h("div", "lx-head");
-    head.append(h("small", null, COURSE.short + " · Unitatea " + L.unit + " · Lecția " + L.n + (KID && L.pages ? " · manual pag. " + L.pages : "")), h("h1", null, L.title));
+    head.append(h("small", null, COURSE.short + (L.subj ? " · " + L.subj : "") + " · Unitatea " + L.unit + " · Lecția " + L.n + (KID && L.pages ? " · manual pag. " + L.pages : "")), h("h1", null, L.title));
     head.append(rich("p", "lx-intro", L.intro));
     if (KID) head.append(sayBtn(() => L.title + ". " + plain(L.intro)));
     root.append(back, head);

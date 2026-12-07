@@ -143,3 +143,5 @@
 .game-root .k-dot.k-b { background: var(--color-wrong); }
 .game-root .k-dot.k-gone { opacity: 0.25; }
 @media (prefers-reduced-motion: reduce) { .game-root .pop, .game-root .k-item { animation: none; } }
+.game-root .lx-item.lx-math .lx-num { background: var(--color-scene-c); color: var(--color-scene-white); }
+.game-root .lx-item.lx-read .lx-num { background: var(--color-scene-d); color: var(--color-scene-white); }
