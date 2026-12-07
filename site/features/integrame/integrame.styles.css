@@ -355,3 +355,40 @@
               transform var(--duration-base) var(--ease-out);
 }
 .game-root #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* --- On-page letter keyboard (phones and tablets) ----------------------- */
+/* Replaces the phone keyboard, which used to cover the grid. Hidden when
+   there is a real keyboard and mouse. Letters in alphabet order (class I). */
+.game-root .kbd {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-1);
+  margin: var(--space-2) calc(var(--space-2) * -1) 0;
+  padding: var(--space-2);
+  border-top: var(--border-width) solid var(--color-line);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--color-surface-sunken);
+  box-shadow: var(--shadow-raised);
+}
+.game-root .kbd button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-target);
+  border: var(--border-width) solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: var(--weight-bold) var(--text-lg) / 1 var(--font-body);
+  touch-action: manipulation;
+}
+.game-root .kbd button:active { transform: translateY(var(--border-width)); background: var(--board-soft-accent); }
+.game-root .kbd .kbd-wide { grid-column: span 2; font-size: var(--text-xs); gap: var(--space-1); }
+.game-root .kbd .kbd-full { grid-column: 1 / -1; }
+.game-root .kbd .kbd-wide .icon { color: var(--color-accent); }
+@media (hover: hover) and (pointer: fine) {
+  .game-root .kbd { display: none; }
+}

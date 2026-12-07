@@ -81,7 +81,8 @@ function select(r,c,toggle){
   highlight();
   focusHidden();
 }
-function focusHidden(){ try{ hidden.value=""; hidden.focus({preventScroll:true}); }catch(e){} }
+const TOUCH = !(window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches);
+function focusHidden(){ if(TOUCH) return; try{ hidden.value=""; hidden.focus({preventScroll:true}); }catch(e){} }
 
 function advance(){
   const w=wordAt(cur.r,cur.c,dir); if(!w) return;
@@ -230,6 +231,14 @@ document.addEventListener("keydown",e=>{
   else if(e.key==="Backspace"){ e.preventDefault(); del(); }
 });
 
+/* on-page keyboard: letters A-Z, delete, switch direction */
+(function buildKbd(){
+  const k=$("kbd"); if(!k) return;
+  const add=(html,cls,label,fn)=>{ const b=document.createElement("button"); b.type="button"; if(cls) b.className=cls; if(label) b.setAttribute("aria-label",label); b.innerHTML=html; b.addEventListener("click",fn); k.appendChild(b); };
+  "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach(ch=>add(ch,"",null,()=>typeLetter(ch)));
+  add(iconMarkup("arrow-left")+"Șterge","kbd-wide","Șterge litera",()=>del());
+  add(iconMarkup("restart")+"Orizontal / Vertical","kbd-wide kbd-full","Schimbă direcția",()=>{ dir=dir==="A"?"D":"A"; if(!wordAt(cur.r,cur.c,dir)) dir=dir==="A"?"D":"A"; highlight(); });
+})();
 $("prevClue").onclick=()=>cycleClue(-1);
 $("nextClue").onclick=()=>cycleClue(1);
 
