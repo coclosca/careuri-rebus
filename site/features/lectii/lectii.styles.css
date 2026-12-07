@@ -95,3 +95,51 @@
 .game-root .s-hot-st { stroke: var(--color-scene-hot); fill: none; }
 .game-root .s-cold-st { stroke: var(--color-scene-cold); fill: none; }
 .game-root .s-ray-dash { stroke: var(--color-scene-light); fill: none; stroke-dasharray: 6 6; }
+
+/* ===== Class I lessons (kid mode): bigger text, read-aloud, tap games ===== */
+.game-root .lx-kid { font-size: var(--text-lg); }
+.game-root .lx-kid .lx-q { font-size: var(--text-lg); }
+.game-root .lx-kid .lx-opts button { font-size: var(--text-xl); min-height: calc(var(--space-7) + var(--space-2)); }
+.game-root .lx-say { display: inline-flex; align-items: center; gap: var(--space-1); margin: var(--space-2) 0; padding: var(--space-1) var(--space-3); min-height: var(--tap-target); border: var(--border-width) solid var(--color-accent); border-radius: var(--radius-pill); background: var(--color-surface); color: var(--color-accent); font: var(--weight-bold) var(--text-sm) / 1 var(--font-body); cursor: pointer; }
+.game-root .lx-say[hidden] { display: none; }
+.game-root .lx-q .lx-say { display: flex; margin-top: var(--space-1); }
+.game-root .lx-q .lx-say[hidden] { display: none; }
+.game-root .k-hint { color: var(--color-ink-muted); font-size: var(--text-md); margin: var(--space-2) 0; }
+.game-root .k-letter { display: flex; justify-content: center; align-items: baseline; gap: var(--space-5); width: 100%; padding: var(--space-3); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-lg); background: var(--color-surface); color: var(--color-accent); font: var(--weight-display) calc(var(--text-3xl) * 2.5) / 1 var(--font-display); cursor: pointer; }
+.game-root .k-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--space-8) * 1.6), 1fr)); gap: var(--space-2); }
+.game-root .k-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-2); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-ink); cursor: pointer; }
+.game-root .k-pic { font-size: var(--text-3xl); line-height: 1; }
+.game-root .k-pic.big { font-size: calc(var(--text-3xl) * 2.2); }
+.game-root .k-word { font: var(--weight-bold) var(--text-xl) / 1.1 var(--font-body); }
+.game-root .k-word b { color: var(--color-wrong); }
+.game-root .pop { animation: k-pop var(--duration-door) var(--ease-out); }
+@keyframes k-pop { 30% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.game-root .k-ask { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.game-root .k-say-word { border: 0; background: none; color: var(--color-ink); font: var(--weight-display) var(--text-2xl) / 1 var(--font-display); cursor: pointer; }
+.game-root .k-choices { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; margin-top: var(--space-3); }
+.game-root .k-pos { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); min-width: calc(var(--space-8) * 1.4); padding: var(--space-2); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-ink); font: var(--weight-bold) var(--text-md) / 1.1 var(--font-body); cursor: pointer; }
+.game-root .k-dots { display: flex; gap: var(--space-1); }
+.game-root .k-dots i { width: var(--space-5); height: var(--space-5); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-sm); }
+.game-root .k-dots i.on { background: var(--color-accent); border-color: var(--color-accent); }
+.game-root .ok { background: var(--color-correct-soft) !important; border-color: var(--color-correct) !important; }
+.game-root .no { background: var(--color-wrong-soft) !important; border-color: var(--color-wrong) !important; }
+.game-root .k-syl { display: flex; align-items: center; justify-content: center; gap: var(--space-2); flex-wrap: wrap; }
+.game-root .k-tile { display: inline-flex; align-items: center; justify-content: center; min-width: calc(var(--space-7) + var(--space-2)); min-height: calc(var(--space-7) + var(--space-2)); padding: 0 var(--space-2); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-ink); font: var(--weight-display) var(--text-2xl) / 1 var(--font-display); }
+.game-root .k-cons { color: var(--color-wrong); }
+.game-root .k-res { color: var(--color-accent); min-width: calc(var(--space-8) + var(--space-5)); }
+.game-root .k-btn { cursor: pointer; }
+.game-root .k-plus { font: var(--weight-display) var(--text-2xl) / 1 var(--font-display); color: var(--color-ink-muted); }
+.game-root .k-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-1); }
+.game-root .k-cell { min-height: var(--space-7); border: var(--border-width) solid var(--color-line); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-ink); font: var(--weight-display) var(--text-2xl) / 1 var(--font-display); cursor: pointer; }
+.game-root .k-add { display: flex; align-items: center; justify-content: center; gap: var(--space-2); flex-wrap: wrap; }
+.game-root .k-basket { position: relative; display: flex; flex-wrap: wrap; align-content: flex-start; gap: var(--space-1); width: calc(var(--space-8) * 2); min-height: calc(var(--space-8) * 1.4); padding: var(--space-2); border: var(--border-width) dashed var(--color-line); border-radius: var(--radius-lg); background: var(--color-surface-sunken); }
+.game-root .k-add.joined .k-basket:last-child { opacity: 0.4; }
+.game-root .k-item { font-size: var(--text-2xl); line-height: 1; animation: k-pop var(--duration-door) var(--ease-out); }
+.game-root .k-item.k-b { filter: hue-rotate(90deg); }
+.game-root .k-count { position: absolute; right: var(--space-2); bottom: var(--space-1); font: var(--weight-display) var(--text-2xl) / 1 var(--font-display); color: var(--color-accent); }
+.game-root .k-eq { margin: var(--space-3) 0 var(--space-2); text-align: center; font: var(--weight-display) calc(var(--text-3xl) * 1.3) / 1 var(--font-display); color: var(--color-ink); }
+.game-root .k-dots-row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1); }
+.game-root .k-dot { width: var(--space-5); height: var(--space-5); border-radius: var(--radius-pill); background: var(--color-accent); }
+.game-root .k-dot.k-b { background: var(--color-wrong); }
+.game-root .k-dot.k-gone { opacity: 0.25; }
+@media (prefers-reduced-motion: reduce) { .game-root .pop, .game-root .k-item { animation: none; } }

@@ -783,5 +783,7 @@ const SIMS = (function () {
     I.addEventListener("input", upd); upd();
   };
 
+  /* shared helpers for other sim files (class I lessons) */
+  Object.defineProperty(S, "_h", { value: { NS, reduce, svgEl, txt, stage, div, button, slider, num, loop }, enumerable: false });
   return S;
 })();
