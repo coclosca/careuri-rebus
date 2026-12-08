@@ -127,7 +127,8 @@ const LESSONS = {
     "m8-l2",
     "m8-l3",
     "m8-l4",
-    "m8-l5"
+    "m8-l5",
+    "m8-l6"
    ]
   },
   {
@@ -221,9 +222,10 @@ const LESSONS = {
   "r8-l3": "Grupul de litere chi, Chi",
   "m8-l1": "Transformările apei",
   "m8-l2": "Centimetrul și rigla",
-  "m8-l3": "Capacitatea. Litrul",
-  "m8-l4": "Timpul: ora, ziua, săptămâna, luna, anul",
-  "m8-l5": "Leul. Monede și bancnote",
+  "m8-l3": "Capacitatea",
+  "m8-l4": "Litrul",
+  "m8-l5": "Timpul: ora, ziua, săptămâna, luna, anul",
+  "m8-l6": "Leul. Monede și bancnote",
   "r9-l1": "Literele x, X",
   "r9-l2": "Grupul de litere ghe, Ghe",
   "r9-l3": "Grupul de litere ghi, Ghi",
@@ -304,6 +306,7 @@ const LESSONS = {
   "m8-l3": "Matematică",
   "m8-l4": "Matematică",
   "m8-l5": "Matematică",
+  "m8-l6": "Matematică",
   "r9-l1": "Comunicare",
   "r9-l2": "Comunicare",
   "r9-l3": "Comunicare",
@@ -532,6 +535,182 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "Sunetul se scrie cu literă."
+    }
+   ]
+  },
+  {
+   "id": "m1-l1",
+   "unit": 1,
+   "n": 3,
+   "pages": "12–13",
+   "subj": "Matematică",
+   "title": "Numerele de la 0 la 10",
+   "intro": "Hai să ne amintim numerele de la <b>0</b> la <b>10</b>. Le folosim când numărăm jucăriile, merele sau colegii.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Numărăm",
+     "html": "<p>Numărăm arătând cu degetul fiecare lucru o singură dată: unu, doi, trei... Ultimul număr spus ne arată câte sunt.</p>",
+     "key": "<b>0</b> înseamnă „nimic”: un coș gol are 0 mere."
+    },
+    {
+     "t": "sim",
+     "sim": "numara",
+     "h": "Câte sunt?",
+     "html": "<p>Numără pozele și alege numărul.</p>",
+     "opt": {
+      "min": 0,
+      "max": 10
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "lipsa",
+     "h": "Ce număr lipsește?",
+     "html": "<p>Numerele stau în ordine, ca pe o scară.</p>",
+     "opt": {
+      "max": 10,
+      "step": 1
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte stele sunt? ⭐⭐⭐⭐",
+     "o": [
+      "4",
+      "3",
+      "5"
+     ],
+     "c": 0,
+     "e": "Numărăm: 1, 2, 3, 4."
+    },
+    {
+     "q": "Ce număr vine după 6?",
+     "o": [
+      "7",
+      "5",
+      "8"
+     ],
+     "c": 0,
+     "e": "6, 7: după 6 vine 7."
+    },
+    {
+     "q": "Ce număr vine înainte de 10?",
+     "o": [
+      "9",
+      "8",
+      "11"
+     ],
+     "c": 0,
+     "e": "9, 10."
+    },
+    {
+     "q": "Câte mere sunt într-un coș gol?",
+     "o": [
+      "0",
+      "1",
+      "10"
+     ],
+     "c": 0,
+     "e": "Gol înseamnă 0."
+    },
+    {
+     "q": "Care număr este cel mai mare?",
+     "o": [
+      "10",
+      "7",
+      "9"
+     ],
+     "c": 0,
+     "e": "10 este cel mai mare dintre ele."
+    }
+   ]
+  },
+  {
+   "id": "m1-l2",
+   "unit": 1,
+   "n": 4,
+   "pages": "14–17",
+   "subj": "Matematică",
+   "title": "Numerele de la 0 la 31",
+   "intro": "Numerele continuă după 10: 11, 12, ... până la <b>31</b>. Un calendar are zilele de la 1 la 31!",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Zeci și unități",
+     "html": "<p>10 bețișoare legate fac <b>o zece</b>. Numărul 13 înseamnă <b>1 zece și 3 unități</b>. Numărul 25 înseamnă <b>2 zeci și 5 unități</b>.</p>",
+     "key": "Prima cifră arată zecile, a doua arată unitățile."
+    },
+    {
+     "t": "sim",
+     "sim": "zeci",
+     "h": "Pachete de câte 10",
+     "html": "<p>Mută cursorii și vezi ce număr se formează.</p>",
+     "opt": {
+      "max": 31
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "lipsa",
+     "h": "Ce număr lipsește?",
+     "html": "",
+     "opt": {
+      "max": 31
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte zeci are numărul 23?",
+     "o": [
+      "2",
+      "3",
+      "5"
+     ],
+     "c": 0,
+     "e": "23 = 2 zeci și 3 unități."
+    },
+    {
+     "q": "Ce număr are 1 zece și 5 unități?",
+     "o": [
+      "15",
+      "51",
+      "6"
+     ],
+     "c": 0,
+     "e": "10 + 5 = 15."
+    },
+    {
+     "q": "Ce număr vine după 19?",
+     "o": [
+      "20",
+      "18",
+      "110"
+     ],
+     "c": 0,
+     "e": "După 19 vine 20."
+    },
+    {
+     "q": "Câte zile are luna cea mai lungă?",
+     "o": [
+      "31",
+      "30",
+      "20"
+     ],
+     "c": 0,
+     "e": "Lunile lungi au 31 de zile."
+    },
+    {
+     "q": "Ce număr vine înainte de 30?",
+     "o": [
+      "29",
+      "31",
+      "20"
+     ],
+     "c": 0,
+     "e": "29, 30."
     }
    ]
   },
@@ -1575,6 +1754,370 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "ie-pu-re: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "m2-l1",
+   "unit": 2,
+   "n": 6,
+   "pages": "20–21",
+   "subj": "Matematică",
+   "title": "Soarele, sursă de căldură și lumină",
+   "intro": "Fără <b>Soare</b> ar fi întuneric și frig. Soarele ne dă <b>lumină</b> și <b>căldură</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Soarele",
+     "html": "<p>Soarele este o stea uriașă și foarte fierbinte. Ziua îl vedem pe cer și ne luminează. Vara ne încălzește mai tare, iarna mai puțin.</p>",
+     "key": "Nu privi niciodată direct în Soare: îți poate răni ochii!"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Lumină naturală sau făcută de om?",
+     "html": "<p>De unde vine lumina?</p>",
+     "opt": {
+      "groups": [
+       "de la natură",
+       "făcută de om"
+      ],
+      "items": [
+       [
+        "Soarele",
+        "☀️",
+        0
+       ],
+       [
+        "becul",
+        "💡",
+        1
+       ],
+       [
+        "lanterna",
+        "🔦",
+        1
+       ],
+       [
+        "fulgerul",
+        "⚡",
+        0
+       ],
+       [
+        "lumânarea",
+        "🕯️",
+        1
+       ],
+       [
+        "licuriciul",
+        "🪲",
+        0
+       ],
+       [
+        "stelele",
+        "⭐",
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Soarele și viețuitoarele",
+     "html": "<p>Plantele au nevoie de lumina Soarelui ca să crească. Animalele și oamenii au nevoie de căldura lui. Fără Soare, nimic nu ar trăi pe Pământ.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce ne dă Soarele?",
+     "o": [
+      "lumină și căldură",
+      "ploaie",
+      "zăpadă"
+     ],
+     "c": 0,
+     "e": "Soarele ne luminează și ne încălzește."
+    },
+    {
+     "q": "Ai voie să privești direct în Soare?",
+     "o": [
+      "nu",
+      "da",
+      "doar dimineața"
+     ],
+     "c": 0,
+     "e": "Lumina lui puternică rănește ochii."
+    },
+    {
+     "q": "Care lumină vine de la natură?",
+     "o": [
+      "fulgerul",
+      "becul",
+      "lanterna"
+     ],
+     "c": 0,
+     "e": "Fulgerul nu e făcut de om."
+    },
+    {
+     "q": "De ce au nevoie plantele ca să crească?",
+     "o": [
+      "de lumina Soarelui",
+      "de întuneric",
+      "de zăpadă"
+     ],
+     "c": 0,
+     "e": "Plantele cresc spre lumină."
+    },
+    {
+     "q": "Ce este Soarele?",
+     "o": [
+      "o stea",
+      "o planetă",
+      "un nor"
+     ],
+     "c": 0,
+     "e": "Soarele este cea mai apropiată stea de noi."
+    }
+   ]
+  },
+  {
+   "id": "m2-l2",
+   "unit": 2,
+   "n": 7,
+   "pages": "22–23",
+   "subj": "Matematică",
+   "title": "Numerele de la 0 la 31",
+   "intro": "Hai să scriem și să citim numerele până la <b>31</b>, ca pe calendar.",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "zeci",
+     "h": "Formează numărul",
+     "html": "<p>Câte zeci? Câte unități?</p>",
+     "opt": {
+      "max": 31
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "numara",
+     "h": "Numără",
+     "html": "",
+     "opt": {
+      "min": 5,
+      "max": 20
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cum citim 27?",
+     "o": [
+      "douăzeci și șapte",
+      "șaptezeci și doi",
+      "doi și șapte"
+     ],
+     "c": 0,
+     "e": "2 zeci și 7 unități."
+    },
+    {
+     "q": "Ce număr are 3 zeci și 0 unități?",
+     "o": [
+      "30",
+      "3",
+      "13"
+     ],
+     "c": 0,
+     "e": "3 zeci = 30."
+    },
+    {
+     "q": "Câte unități are 18?",
+     "o": [
+      "8",
+      "1",
+      "18"
+     ],
+     "c": 0,
+     "e": "18 = 1 zece și 8 unități."
+    },
+    {
+     "q": "Ce număr scriem pentru „douăzeci și unu”?",
+     "o": [
+      "21",
+      "12",
+      "201"
+     ],
+     "c": 0,
+     "e": "2 zeci și 1 unitate."
+    },
+    {
+     "q": "Câte zeci are 31?",
+     "o": [
+      "3",
+      "1",
+      "31"
+     ],
+     "c": 0,
+     "e": "31 = 3 zeci și 1 unitate."
+    }
+   ]
+  },
+  {
+   "id": "m2-l3",
+   "unit": 2,
+   "n": 8,
+   "pages": "24–25",
+   "subj": "Matematică",
+   "title": "Compararea și ordonarea numerelor",
+   "intro": "Cine are mai multe bomboane? Comparăm numerele cu semnele <b>&lt;</b> (mai mic), <b>&gt;</b> (mai mare) și <b>=</b> (egal).",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Ciocul crocodilului",
+     "html": "<p>Semnul &lt; sau &gt; este ca o gură deschisă de crocodil: el vrea să mănânce mereu <b>numărul mai mare</b>. 8 &gt; 3, 3 &lt; 8.</p>",
+     "key": "Gura deschisă spre numărul mai mare."
+    },
+    {
+     "t": "sim",
+     "sim": "compara",
+     "h": "Pune semnul potrivit",
+     "html": "",
+     "opt": {
+      "max": 31
+     }
+    },
+    {
+     "t": "text",
+     "h": "Ordonăm",
+     "html": "<p>Putem așeza numerele de la cel mai mic la cel mai mare (crescător): 3, 9, 15, 22. Sau de la cel mai mare la cel mai mic (descrescător): 22, 15, 9, 3.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care semn pui între 12 și 7?",
+     "o": [
+      "&gt;",
+      "&lt;",
+      "="
+     ],
+     "c": 0,
+     "e": "12 este mai mare decât 7: 12 &gt; 7."
+    },
+    {
+     "q": "Care semn pui între 5 și 5?",
+     "o": [
+      "=",
+      "&lt;",
+      "&gt;"
+     ],
+     "c": 0,
+     "e": "Sunt egale."
+    },
+    {
+     "q": "Care număr este mai mic: 19 sau 21?",
+     "o": [
+      "19",
+      "21",
+      "sunt egale"
+     ],
+     "c": 0,
+     "e": "19 &lt; 21."
+    },
+    {
+     "q": "Care șir este crescător?",
+     "o": [
+      "2, 8, 14",
+      "14, 8, 2",
+      "8, 2, 14"
+     ],
+     "c": 0,
+     "e": "Crescător: de la mic la mare."
+    },
+    {
+     "q": "Spre ce număr deschide gura crocodilul?",
+     "o": [
+      "spre cel mai mare",
+      "spre cel mai mic",
+      "spre zero"
+     ],
+     "c": 0,
+     "e": "Crocodilul vrea numărul mai mare."
+    }
+   ]
+  },
+  {
+   "id": "m2-l4",
+   "unit": 2,
+   "n": 9,
+   "pages": "27",
+   "subj": "Matematică",
+   "title": "Numere pare și impare",
+   "intro": "Pantofii stau în <b>perechi</b>. Dacă toți au pereche, numărul este <b>par</b>. Dacă unul rămâne singur, numărul este <b>impar</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Par și impar",
+     "html": "<p>Numere pare: 0, 2, 4, 6, 8, 10... Numere impare: 1, 3, 5, 7, 9, 11...</p>",
+     "key": "Uită-te la ultima cifră: 0, 2, 4, 6, 8 înseamnă par."
+    },
+    {
+     "t": "sim",
+     "sim": "paritate",
+     "h": "Fac perechi",
+     "html": "<p>Toți au pereche sau rămâne unul singur?</p>",
+     "opt": {
+      "max": 14
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "6 este număr:",
+     "o": [
+      "par",
+      "impar"
+     ],
+     "c": 0,
+     "e": "6 = 3 perechi."
+    },
+    {
+     "q": "7 este număr:",
+     "o": [
+      "impar",
+      "par"
+     ],
+     "c": 0,
+     "e": "7: unul rămâne fără pereche."
+    },
+    {
+     "q": "Care număr este par?",
+     "o": [
+      "10",
+      "9",
+      "13"
+     ],
+     "c": 0,
+     "e": "10 se termină în 0."
+    },
+    {
+     "q": "Care număr este impar?",
+     "o": [
+      "15",
+      "12",
+      "20"
+     ],
+     "c": 0,
+     "e": "15 se termină în 5."
+    },
+    {
+     "q": "Câte perechi fac 8 șosete?",
+     "o": [
+      "4",
+      "8",
+      "2"
+     ],
+     "c": 0,
+     "e": "8 = 4 perechi."
     }
    ]
   },
@@ -2801,6 +3344,129 @@ const LESSONS = {
    ]
   },
   {
+   "id": "m3-l1",
+   "unit": 3,
+   "n": 7,
+   "pages": "32–33",
+   "subj": "Matematică",
+   "title": "Forme și surse de energie",
+   "intro": "Becul, televizorul și frigiderul merg cu <b>electricitate</b>. Soarele ne dă <b>lumină</b> și <b>căldură</b>. Toate acestea sunt forme de <b>energie</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Forme de energie",
+     "html": "<p><b>Lumina</b> ne ajută să vedem. <b>Căldura</b> ne încălzește. <b>Electricitatea</b> pune în funcțiune aparatele.</p>"
+    },
+    {
+     "t": "text",
+     "h": "Surse de energie",
+     "html": "<p>Energia vine din: <b>Soare</b> ☀️, <b>apă</b> 💧, <b>vânt</b> 🌬️, <b>cărbuni</b> și <b>petrol</b>. Morile de vânt (turbinele eoliene) fac curent din vânt.</p>",
+     "key": "Soarele, apa și vântul nu se termină niciodată."
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Merge cu curent electric?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "cu curent",
+       "fără curent"
+      ],
+      "items": [
+       [
+        "frigiderul",
+        "🧊",
+        0
+       ],
+       [
+        "bicicleta",
+        "🚲",
+        1
+       ],
+       [
+        "televizorul",
+        "📺",
+        0
+       ],
+       [
+        "mingea",
+        "⚽",
+        1
+       ],
+       [
+        "lampa",
+        "💡",
+        0
+       ],
+       [
+        "zmeul",
+        "🪁",
+        1
+       ],
+       [
+        "calculatorul",
+        "💻",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care merge cu curent electric?",
+     "o": [
+      "televizorul",
+      "bicicleta",
+      "mingea"
+     ],
+     "c": 0,
+     "e": "Televizorul se bagă în priză."
+    },
+    {
+     "q": "Din ce fac curent morile de vânt?",
+     "o": [
+      "din vânt",
+      "din zăpadă",
+      "din nisip"
+     ],
+     "c": 0,
+     "e": "Turbinele eoliene folosesc vântul."
+    },
+    {
+     "q": "Ce ne dă focul?",
+     "o": [
+      "căldură și lumină",
+      "apă",
+      "vânt"
+     ],
+     "c": 0,
+     "e": "Focul încălzește și luminează."
+    },
+    {
+     "q": "Care sursă de energie nu se termină?",
+     "o": [
+      "Soarele",
+      "cărbunii",
+      "petrolul"
+     ],
+     "c": 0,
+     "e": "Soarele strălucește mereu."
+    },
+    {
+     "q": "Ce nu avem voie să facem cu priza?",
+     "o": [
+      "să băgăm degetele în ea",
+      "să o privim",
+      "să o arătăm unui adult"
+     ],
+     "c": 0,
+     "e": "Curentul electric este periculos!"
+    }
+   ]
+  },
+  {
    "id": "m3-l2",
    "unit": 3,
    "n": 8,
@@ -2900,6 +3566,298 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "2 + 8 = 10 vagoane."
+    }
+   ]
+  },
+  {
+   "id": "m3-l3",
+   "unit": 3,
+   "n": 9,
+   "pages": "37–39",
+   "subj": "Matematică",
+   "title": "Scăderea numerelor de la 0 la 10",
+   "intro": "Radu are 7 baloane. 3 baloane zboară. Câte îi rămân? Ca să aflăm, <b>scădem</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Ce înseamnă să scazi",
+     "html": "<p>A scădea înseamnă a <b>lua</b> o parte. Scriem <b>7 − 3 = 4</b> și citim „șapte <b>minus</b> trei fac patru”.</p>",
+     "key": "Rezultatul scăderii se numește <b>diferență</b> (rest)."
+    },
+    {
+     "t": "sim",
+     "sim": "scadere",
+     "h": "Mâncăm mere",
+     "html": "<p>Apasă și vezi câte rămân.</p>",
+     "opt": {
+      "max": 10
+     }
+    },
+    {
+     "t": "text",
+     "h": "Două secrete",
+     "html": "<p>Dacă scazi <b>0</b>, numărul rămâne la fel: 6 − 0 = 6. Dacă scazi tot, rămâne <b>0</b>: 6 − 6 = 0.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament: 10 scăderi",
+     "html": "",
+     "opt": {
+      "mode": "sub10"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "7 − 3 = ?",
+     "o": [
+      "4",
+      "10",
+      "3"
+     ],
+     "c": 0,
+     "e": "7 minus 3 fac 4."
+    },
+    {
+     "q": "10 − 6 = ?",
+     "o": [
+      "4",
+      "16",
+      "6"
+     ],
+     "c": 0,
+     "e": "10 minus 6 fac 4."
+    },
+    {
+     "q": "5 − 0 = ?",
+     "o": [
+      "5",
+      "0",
+      "50"
+     ],
+     "c": 0,
+     "e": "Scazi nimic: rămâne 5."
+    },
+    {
+     "q": "8 − 8 = ?",
+     "o": [
+      "0",
+      "8",
+      "16"
+     ],
+     "c": 0,
+     "e": "Iei tot: rămâne 0."
+    },
+    {
+     "q": "Ana are 9 creioane și dă 2. Câte îi rămân?",
+     "o": [
+      "7",
+      "11",
+      "6"
+     ],
+     "c": 0,
+     "e": "9 − 2 = 7."
+    }
+   ]
+  },
+  {
+   "id": "m3-l4",
+   "unit": 3,
+   "n": 10,
+   "pages": "40",
+   "subj": "Matematică",
+   "title": "Aflarea numărului necunoscut",
+   "intro": "Știm cât facem în total, dar un număr s-a ascuns. Îl găsim cu socoteala!",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Numărul ascuns",
+     "html": "<p>□ + 3 = 7. Ce număr adunat cu 3 dă 7? Scădem: 7 − 3 = <b>4</b>. Verificăm: 4 + 3 = 7. ✔</p>",
+     "key": "Ca să găsești un termen ascuns la adunare, scazi."
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Găsește numărul care lipsește",
+     "html": "",
+     "opt": {
+      "mode": "unk"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "4 + ? = 9",
+     "o": [
+      "5",
+      "13",
+      "4"
+     ],
+     "c": 0,
+     "e": "9 − 4 = 5."
+    },
+    {
+     "q": "? + 2 = 6",
+     "o": [
+      "4",
+      "8",
+      "3"
+     ],
+     "c": 0,
+     "e": "6 − 2 = 4."
+    },
+    {
+     "q": "8 − ? = 5",
+     "o": [
+      "3",
+      "13",
+      "2"
+     ],
+     "c": 0,
+     "e": "8 − 3 = 5."
+    },
+    {
+     "q": "? + 0 = 7",
+     "o": [
+      "7",
+      "0",
+      "70"
+     ],
+     "c": 0,
+     "e": "7 + 0 = 7."
+    },
+    {
+     "q": "10 − ? = 10",
+     "o": [
+      "0",
+      "10",
+      "1"
+     ],
+     "c": 0,
+     "e": "Scazi 0, rămâne 10."
+    }
+   ]
+  },
+  {
+   "id": "m3-l5",
+   "unit": 3,
+   "n": 11,
+   "pages": "41",
+   "subj": "Matematică",
+   "title": "Probleme cu o operație",
+   "intro": "O <b>problemă</b> este o mică poveste cu numere. Citim, ne gândim dacă se adună sau se scade, apoi răspundem.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Cum rezolvăm",
+     "html": "<p>1. Ascultă povestea. 2. Ce se întâmplă: <b>se adaugă</b> (adunăm) sau <b>se ia</b> (scădem)? 3. Calculează și scrie răspunsul.</p>",
+     "key": "„Mai primește”, „în total”: adunăm. „Dă”, „pierde”, „rămân”: scădem."
+    },
+    {
+     "t": "sim",
+     "sim": "intrebari",
+     "h": "Probleme",
+     "html": "",
+     "opt": {
+      "items": [
+       [
+        "Bunica are 4 găini și mai cumpără 3. Câte găini are acum?",
+        "🐔",
+        7,
+        [
+         6,
+         1
+        ]
+       ],
+       [
+        "Pe lac sunt 9 rațe. 4 zboară. Câte rămân?",
+        "🦆",
+        5,
+        [
+         13,
+         4
+        ]
+       ],
+       [
+        "Radu are 2 mașinuțe și primește 5. Câte are?",
+        "🚗",
+        7,
+        [
+         3,
+         8
+        ]
+       ],
+       [
+        "Ana are 8 baloane și dă 3. Câte îi rămân?",
+        "🎈",
+        5,
+        [
+         11,
+         6
+        ]
+       ],
+       [
+        "În cuib sunt 6 ouă și apar încă 2. Câte ouă sunt?",
+        "🥚",
+        8,
+        [
+         4,
+         9
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ai 5 mere și mai primești 2. Câte ai?",
+     "o": [
+      "7",
+      "3",
+      "8"
+     ],
+     "c": 0,
+     "e": "Primești: adunăm. 5 + 2 = 7."
+    },
+    {
+     "q": "Ai 6 bomboane și mănânci 4. Câte rămân?",
+     "o": [
+      "2",
+      "10",
+      "4"
+     ],
+     "c": 0,
+     "e": "Mănânci: scădem. 6 − 4 = 2."
+    },
+    {
+     "q": "Cuvântul „în total” ne spune să:",
+     "o": [
+      "adunăm",
+      "scădem"
+     ],
+     "c": 0,
+     "e": "În total = punem împreună."
+    },
+    {
+     "q": "Cuvântul „rămân” ne spune de obicei să:",
+     "o": [
+      "scădem",
+      "adunăm"
+     ],
+     "c": 0,
+     "e": "Ce rămâne după ce iei."
+    },
+    {
+     "q": "3 pisici și 3 pisici. Câte pisici sunt?",
+     "o": [
+      "6",
+      "0",
+      "3"
+     ],
+     "c": 0,
+     "e": "3 + 3 = 6."
     }
    ]
   },
@@ -3551,6 +4509,359 @@ const LESSONS = {
    ]
   },
   {
+   "id": "m4-l1",
+   "unit": 4,
+   "n": 4,
+   "pages": "46",
+   "subj": "Matematică",
+   "title": "Căderea liberă a corpurilor",
+   "intro": "De ce cade mărul din pom în jos și nu zboară în sus? Pământul trage toate lucrurile spre el.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Căderea corpurilor",
+     "html": "<p>Când scapi ceva din mână, cade <b>în jos</b>, spre Pământ. Pământul atrage toate corpurile.</p>",
+     "key": "Prin aer, o pană cade încet: aerul o frânează."
+    },
+    {
+     "t": "sim",
+     "sim": "cadere",
+     "h": "Mingea și pana",
+     "html": "<p>Scapă-le prin aer, apoi fără aer.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "În ce parte cade un măr din pom?",
+     "o": [
+      "în jos",
+      "în sus",
+      "într-o parte"
+     ],
+     "c": 0,
+     "e": "Pământul îl trage în jos."
+    },
+    {
+     "q": "Prin aer, ce cade mai încet?",
+     "o": [
+      "pana",
+      "mingea",
+      "piatra"
+     ],
+     "c": 0,
+     "e": "Aerul frânează pana."
+    },
+    {
+     "q": "Ce frânează pana când cade?",
+     "o": [
+      "aerul",
+      "apa",
+      "lumina"
+     ],
+     "c": 0,
+     "e": "Aerul o încetinește."
+    },
+    {
+     "q": "Fără aer, pana și mingea cad:",
+     "o": [
+      "la fel de repede",
+      "pana mai repede",
+      "deloc"
+     ],
+     "c": 0,
+     "e": "Fără aer, cad împreună."
+    },
+    {
+     "q": "Cine atrage corpurile în jos?",
+     "o": [
+      "Pământul",
+      "Luna",
+      "vântul"
+     ],
+     "c": 0,
+     "e": "Pământul atrage tot ce e lângă el."
+    }
+   ]
+  },
+  {
+   "id": "m4-l2",
+   "unit": 4,
+   "n": 5,
+   "pages": "47–48",
+   "subj": "Matematică",
+   "title": "Adunarea până la 31, fără trecere peste ordin",
+   "intro": "Adunăm numere mai mari, până la 31. Adunăm <b>unitățile cu unitățile</b>, iar zecile rămân la locul lor.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Unități cu unități",
+     "html": "<p>23 + 4: 2 zeci rămân, iar unitățile 3 + 4 = 7. Deci 23 + 4 = <b>27</b>.</p>",
+     "key": "Zecile stau cu zecile, unitățile cu unitățile."
+    },
+    {
+     "t": "sim",
+     "sim": "zeci",
+     "h": "Vezi zecile și unitățile",
+     "html": "",
+     "opt": {
+      "max": 31
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "add31"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "12 + 5 = ?",
+     "o": [
+      "17",
+      "62",
+      "15"
+     ],
+     "c": 0,
+     "e": "2 + 5 = 7, deci 17."
+    },
+    {
+     "q": "21 + 6 = ?",
+     "o": [
+      "27",
+      "81",
+      "26"
+     ],
+     "c": 0,
+     "e": "1 + 6 = 7, deci 27."
+    },
+    {
+     "q": "14 + 3 = ?",
+     "o": [
+      "17",
+      "44",
+      "13"
+     ],
+     "c": 0,
+     "e": "4 + 3 = 7, deci 17."
+    },
+    {
+     "q": "20 + 8 = ?",
+     "o": [
+      "28",
+      "10",
+      "82"
+     ],
+     "c": 0,
+     "e": "2 zeci și 8 unități."
+    },
+    {
+     "q": "25 + 2 = ?",
+     "o": [
+      "27",
+      "45",
+      "23"
+     ],
+     "c": 0,
+     "e": "5 + 2 = 7, deci 27."
+    }
+   ]
+  },
+  {
+   "id": "m4-l3",
+   "unit": 4,
+   "n": 6,
+   "pages": "49–50",
+   "subj": "Matematică",
+   "title": "Scăderea până la 31, fără trecere peste ordin",
+   "intro": "Scădem din numere până la 31: <b>unitățile din unități</b>, iar zecile rămân la locul lor.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Unități din unități",
+     "html": "<p>28 − 5: zecile (2) rămân, unitățile 8 − 5 = 3. Deci 28 − 5 = <b>23</b>.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "sub31"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "19 − 4 = ?",
+     "o": [
+      "15",
+      "23",
+      "14"
+     ],
+     "c": 0,
+     "e": "9 − 4 = 5, deci 15."
+    },
+    {
+     "q": "27 − 6 = ?",
+     "o": [
+      "21",
+      "33",
+      "22"
+     ],
+     "c": 0,
+     "e": "7 − 6 = 1, deci 21."
+    },
+    {
+     "q": "16 − 6 = ?",
+     "o": [
+      "10",
+      "22",
+      "6"
+     ],
+     "c": 0,
+     "e": "6 − 6 = 0, deci 10."
+    },
+    {
+     "q": "31 − 1 = ?",
+     "o": [
+      "30",
+      "32",
+      "21"
+     ],
+     "c": 0,
+     "e": "1 − 1 = 0, deci 30."
+    },
+    {
+     "q": "25 − 3 = ?",
+     "o": [
+      "22",
+      "28",
+      "23"
+     ],
+     "c": 0,
+     "e": "5 − 3 = 2, deci 22."
+    }
+   ]
+  },
+  {
+   "id": "m4-l4",
+   "unit": 4,
+   "n": 7,
+   "pages": "51",
+   "subj": "Matematică",
+   "title": "Proba adunării și a scăderii",
+   "intro": "Cum știm sigur că am socotit bine? Facem <b>proba</b>!",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Proba",
+     "html": "<p>Am calculat 5 + 3 = 8. Proba: 8 − 3 = 5. ✔ Am calculat 9 − 4 = 5. Proba: 5 + 4 = 9. ✔</p>",
+     "key": "Adunarea o verificăm cu scăderea, scăderea cu adunarea."
+    },
+    {
+     "t": "sim",
+     "sim": "intrebari",
+     "h": "Care este proba?",
+     "html": "",
+     "opt": {
+      "items": [
+       [
+        "6 + 2 = 8. Proba este:",
+        "🔍",
+        "8 − 2 = 6",
+        [
+         "8 + 2 = 10",
+         "6 − 2 = 4"
+        ]
+       ],
+       [
+        "7 − 3 = 4. Proba este:",
+        "🔍",
+        "4 + 3 = 7",
+        [
+         "7 + 3 = 10",
+         "4 − 3 = 1"
+        ]
+       ],
+       [
+        "4 + 5 = 9. Proba este:",
+        "🔍",
+        "9 − 5 = 4",
+        [
+         "9 + 5 = 14",
+         "5 − 4 = 1"
+        ]
+       ],
+       [
+        "10 − 6 = 4. Proba este:",
+        "🔍",
+        "4 + 6 = 10",
+        [
+         "10 + 6 = 16",
+         "6 − 4 = 2"
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Proba lui 3 + 4 = 7 este:",
+     "o": [
+      "7 − 4 = 3",
+      "7 + 4 = 11",
+      "4 − 3 = 1"
+     ],
+     "c": 0,
+     "e": "Scădem un termen din sumă."
+    },
+    {
+     "q": "Proba lui 9 − 2 = 7 este:",
+     "o": [
+      "7 + 2 = 9",
+      "9 + 2 = 11",
+      "7 − 2 = 5"
+     ],
+     "c": 0,
+     "e": "Adunăm diferența cu ce am scăzut."
+    },
+    {
+     "q": "Adunarea o verificăm cu:",
+     "o": [
+      "scăderea",
+      "adunarea",
+      "numărarea"
+     ],
+     "c": 0,
+     "e": "Proba adunării este scăderea."
+    },
+    {
+     "q": "Scăderea o verificăm cu:",
+     "o": [
+      "adunarea",
+      "scăderea",
+      "împărțirea"
+     ],
+     "c": 0,
+     "e": "Proba scăderii este adunarea."
+    },
+    {
+     "q": "Ana a scris 6 + 3 = 8. Proba 8 − 3 = 5 nu dă 6. Ana a greșit?",
+     "o": [
+      "da",
+      "nu"
+     ],
+     "c": 0,
+     "e": "6 + 3 = 9, nu 8."
+    }
+   ]
+  },
+  {
    "id": "r5-l1",
    "unit": 5,
    "n": 1,
@@ -4189,6 +5500,392 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "Numele de oameni încep cu literă mare."
+    }
+   ]
+  },
+  {
+   "id": "m5-l1",
+   "unit": 5,
+   "n": 4,
+   "pages": "56–57",
+   "subj": "Matematică",
+   "title": "Corpul omenesc: scheletul, creierul, inima, plămânii",
+   "intro": "Corpul nostru are un schelet din <b>oase</b> și <b>organe</b> care muncesc tot timpul: creierul, inima, plămânii.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Scheletul",
+     "html": "<p>Oasele ne țin drepți și ne apără organele. Craniul apără creierul, coastele apără inima și plămânii.</p>"
+    },
+    {
+     "t": "text",
+     "h": "Organele",
+     "html": "<p><b>Creierul</b> 🧠 gândește și dă comenzi. <b>Inima</b> ❤️ pompează sângele. <b>Plămânii</b> 🫁 ne ajută să respirăm aer.</p>",
+     "key": "Mișcarea și mâncarea sănătoasă îți fac organele puternice."
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Ce face fiecare organ?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "gândește",
+       "pompează sângele",
+       "respiră"
+      ],
+      "items": [
+       [
+        "creierul",
+        "🧠",
+        0
+       ],
+       [
+        "inima",
+        "❤️",
+        1
+       ],
+       [
+        "plămânii",
+        "🫁",
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce organ gândește?",
+     "o": [
+      "creierul",
+      "inima",
+      "stomacul"
+     ],
+     "c": 0,
+     "e": "Creierul este în cap."
+    },
+    {
+     "q": "Ce face inima?",
+     "o": [
+      "pompează sângele",
+      "respiră",
+      "digeră"
+     ],
+     "c": 0,
+     "e": "Inima bate tot timpul."
+    },
+    {
+     "q": "Cu ce respirăm?",
+     "o": [
+      "cu plămânii",
+      "cu inima",
+      "cu oasele"
+     ],
+     "c": 0,
+     "e": "Aerul intră în plămâni."
+    },
+    {
+     "q": "Ce apără creierul?",
+     "o": [
+      "craniul",
+      "coastele",
+      "genunchiul"
+     ],
+     "c": 0,
+     "e": "Craniul e ca o cască."
+    },
+    {
+     "q": "Ce ne ține corpul drept?",
+     "o": [
+      "scheletul",
+      "pielea",
+      "părul"
+     ],
+     "c": 0,
+     "e": "Oasele formează scheletul."
+    }
+   ]
+  },
+  {
+   "id": "m5-l2",
+   "unit": 5,
+   "n": 5,
+   "pages": "58–59",
+   "subj": "Matematică",
+   "title": "Numerele de la 0 la 100",
+   "intro": "Numerele cresc până la <b>100</b>! 100 înseamnă 10 zeci.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Până la 100",
+     "html": "<p>40 = 4 zeci. 47 = 4 zeci și 7 unități. 100 = 10 zeci, primul număr cu trei cifre.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "zeci",
+     "h": "Formează numărul",
+     "html": "",
+     "opt": {
+      "max": 100
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "lipsa",
+     "h": "Ce număr lipsește?",
+     "html": "",
+     "opt": {
+      "max": 100,
+      "step": 10
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce număr are 6 zeci și 3 unități?",
+     "o": [
+      "63",
+      "36",
+      "9"
+     ],
+     "c": 0,
+     "e": "6 zeci = 60, plus 3."
+    },
+    {
+     "q": "Câte zeci are 100?",
+     "o": [
+      "10",
+      "1",
+      "100"
+     ],
+     "c": 0,
+     "e": "100 = 10 zeci."
+    },
+    {
+     "q": "Ce număr vine după 99?",
+     "o": [
+      "100",
+      "98",
+      "90"
+     ],
+     "c": 0,
+     "e": "99, 100."
+    },
+    {
+     "q": "Cum citim 58?",
+     "o": [
+      "cincizeci și opt",
+      "optzeci și cinci",
+      "cinci și opt"
+     ],
+     "c": 0,
+     "e": "5 zeci și 8 unități."
+    },
+    {
+     "q": "Ce vine după 70 când numărăm din 10 în 10?",
+     "o": [
+      "80",
+      "71",
+      "60"
+     ],
+     "c": 0,
+     "e": "70, 80, 90."
+    }
+   ]
+  },
+  {
+   "id": "m5-l3",
+   "unit": 5,
+   "n": 6,
+   "pages": "60–63",
+   "subj": "Matematică",
+   "title": "Compararea și ordonarea numerelor până la 100",
+   "intro": "Comparăm și ordonăm numere până la 100. Mai întâi ne uităm la <b>zeci</b>, apoi la <b>unități</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Întâi zecile",
+     "html": "<p>45 și 52: 4 zeci &lt; 5 zeci, deci 45 &lt; 52. Dacă zecile sunt egale, comparăm unitățile: 63 &lt; 67.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "compara",
+     "h": "Pune semnul",
+     "html": "",
+     "opt": {
+      "max": 100
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care este mai mare: 38 sau 83?",
+     "o": [
+      "83",
+      "38",
+      "egale"
+     ],
+     "c": 0,
+     "e": "8 zeci &gt; 3 zeci."
+    },
+    {
+     "q": "Semnul între 56 și 59:",
+     "o": [
+      "&lt;",
+      "&gt;",
+      "="
+     ],
+     "c": 0,
+     "e": "6 &lt; 9 unități."
+    },
+    {
+     "q": "Care e cel mai mic: 70, 17, 71?",
+     "o": [
+      "17",
+      "70",
+      "71"
+     ],
+     "c": 0,
+     "e": "17 are doar o zece."
+    },
+    {
+     "q": "Ordonează crescător: 40, 14, 44",
+     "o": [
+      "14, 40, 44",
+      "44, 40, 14",
+      "40, 14, 44"
+     ],
+     "c": 0,
+     "e": "De la mic la mare."
+    },
+    {
+     "q": "90 ? 90",
+     "o": [
+      "=",
+      "&lt;",
+      "&gt;"
+     ],
+     "c": 0,
+     "e": "Sunt egale."
+    }
+   ]
+  },
+  {
+   "id": "m5-l4",
+   "unit": 5,
+   "n": 7,
+   "pages": "64–65",
+   "subj": "Matematică",
+   "title": "Stomacul și rinichii",
+   "intro": "Ce se întâmplă cu mâncarea după ce o înghițim? Ajunge în <b>stomac</b>. Iar <b>rinichii</b> curăță sângele.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Stomacul și rinichii",
+     "html": "<p><b>Stomacul</b> amestecă și digeră mâncarea. <b>Rinichii</b> (doi, ca două boabe de fasole) curăță sângele și fac urina.</p>",
+     "key": "Bea apă și mănâncă fructe și legume: îți ajuți organele."
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Sănătos sau nu prea?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "sănătos",
+       "mai rar"
+      ],
+      "items": [
+       [
+        "mere",
+        "🍎",
+        0
+       ],
+       [
+        "bomboane",
+        "🍬",
+        1
+       ],
+       [
+        "morcovi",
+        "🥕",
+        0
+       ],
+       [
+        "chipsuri",
+        "🍟",
+        1
+       ],
+       [
+        "apă",
+        "💧",
+        0
+       ],
+       [
+        "suc acidulat",
+        "🥤",
+        1
+       ],
+       [
+        "lapte",
+        "🥛",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Unde ajunge mâncarea după ce o înghițim?",
+     "o": [
+      "în stomac",
+      "în plămâni",
+      "în creier"
+     ],
+     "c": 0,
+     "e": "Stomacul o digeră."
+    },
+    {
+     "q": "Câți rinichi avem?",
+     "o": [
+      "2",
+      "1",
+      "4"
+     ],
+     "c": 0,
+     "e": "Avem doi rinichi."
+    },
+    {
+     "q": "Ce fac rinichii?",
+     "o": [
+      "curăță sângele",
+      "respiră",
+      "gândesc"
+     ],
+     "c": 0,
+     "e": "Ei filtrează sângele."
+    },
+    {
+     "q": "Ce e mai sănătos de băut?",
+     "o": [
+      "apa",
+      "sucul acidulat",
+      "nimic"
+     ],
+     "c": 0,
+     "e": "Apa e cea mai bună."
+    },
+    {
+     "q": "Ce gustare e sănătoasă?",
+     "o": [
+      "un măr",
+      "chipsurile",
+      "bomboanele"
+     ],
+     "c": 0,
+     "e": "Fructele ne dau vitamine."
     }
    ]
   },
@@ -5142,6 +6839,393 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "bu-bu-ru-ză: 4 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "m6-l1",
+   "unit": 6,
+   "n": 6,
+   "pages": "70–71",
+   "subj": "Matematică",
+   "title": "Părțile plantei",
+   "intro": "O plantă are <b>rădăcină</b>, <b>tulpină</b>, <b>frunze</b>, <b>flori</b> și <b>fructe</b> cu <b>semințe</b>. Fiecare parte are rolul ei.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Părțile plantei",
+     "html": "<p><b>Rădăcina</b> ține planta în pământ și bea apa. <b>Tulpina</b> duce apa în sus. <b>Frunzele</b> fac hrana plantei cu ajutorul luminii. Din <b>flori</b> apar <b>fructele</b>, iar din <b>semințe</b> cresc plante noi.</p>",
+     "key": "Planta are nevoie de apă, lumină și aer."
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Ce parte mâncăm?",
+     "html": "<p>Din ce parte a plantei vine fiecare aliment?</p>",
+     "opt": {
+      "groups": [
+       "rădăcină",
+       "frunză",
+       "fruct"
+      ],
+      "items": [
+       [
+        "morcovul",
+        "🥕",
+        0
+       ],
+       [
+        "salata",
+        "🥬",
+        1
+       ],
+       [
+        "mărul",
+        "🍎",
+        2
+       ],
+       [
+        "ridichea",
+        "🌶️",
+        0
+       ],
+       [
+        "spanacul",
+        "🥬",
+        1
+       ],
+       [
+        "roșia",
+        "🍅",
+        2
+       ],
+       [
+        "cireașa",
+        "🍒",
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce parte ține planta în pământ?",
+     "o": [
+      "rădăcina",
+      "floarea",
+      "frunza"
+     ],
+     "c": 0,
+     "e": "Rădăcina o ancorează și bea apă."
+    },
+    {
+     "q": "Ce parte duce apa în sus?",
+     "o": [
+      "tulpina",
+      "fructul",
+      "sămânța"
+     ],
+     "c": 0,
+     "e": "Tulpina e ca un pai."
+    },
+    {
+     "q": "Din ce cresc plante noi?",
+     "o": [
+      "din semințe",
+      "din frunze uscate",
+      "din pietre"
+     ],
+     "c": 0,
+     "e": "Sămânța încolțește."
+    },
+    {
+     "q": "De ce au nevoie plantele?",
+     "o": [
+      "apă, lumină și aer",
+      "doar întuneric",
+      "doar zăpadă"
+     ],
+     "c": 0,
+     "e": "Toate trei."
+    },
+    {
+     "q": "Morcovul este:",
+     "o": [
+      "o rădăcină",
+      "o floare",
+      "un fruct"
+     ],
+     "c": 0,
+     "e": "Mâncăm rădăcina morcovului."
+    }
+   ]
+  },
+  {
+   "id": "m6-l2",
+   "unit": 6,
+   "n": 7,
+   "pages": "72–73",
+   "subj": "Matematică",
+   "title": "Adunarea până la 100, fără trecere peste ordin",
+   "intro": "Adunăm numere până la 100 fără să trecem peste zece: <b>zeci cu zeci, unități cu unități</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Pas cu pas",
+     "html": "<p>32 + 25: zecile 3 + 2 = 5, unitățile 2 + 5 = 7. Deci <b>57</b>. Iar 40 + 30 = 70, ca 4 + 3 = 7 zeci.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "add100"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "40 + 30 = ?",
+     "o": [
+      "70",
+      "43",
+      "7"
+     ],
+     "c": 0,
+     "e": "4 zeci + 3 zeci = 7 zeci."
+    },
+    {
+     "q": "32 + 25 = ?",
+     "o": [
+      "57",
+      "75",
+      "52"
+     ],
+     "c": 0,
+     "e": "5 zeci și 7 unități."
+    },
+    {
+     "q": "61 + 8 = ?",
+     "o": [
+      "69",
+      "141",
+      "68"
+     ],
+     "c": 0,
+     "e": "1 + 8 = 9."
+    },
+    {
+     "q": "24 + 13 = ?",
+     "o": [
+      "37",
+      "73",
+      "38"
+     ],
+     "c": 0,
+     "e": "3 zeci și 7 unități."
+    },
+    {
+     "q": "50 + 50 = ?",
+     "o": [
+      "100",
+      "55",
+      "10"
+     ],
+     "c": 0,
+     "e": "10 zeci."
+    }
+   ]
+  },
+  {
+   "id": "m6-l3",
+   "unit": 6,
+   "n": 8,
+   "pages": "74–75",
+   "subj": "Matematică",
+   "title": "Scăderea până la 100, fără trecere peste ordin",
+   "intro": "Scădem numere până la 100 fără să ne împrumutăm: <b>zeci din zeci, unități din unități</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Pas cu pas",
+     "html": "<p>68 − 25: zecile 6 − 2 = 4, unitățile 8 − 5 = 3. Deci <b>43</b>.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "sub100"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "90 − 40 = ?",
+     "o": [
+      "50",
+      "13",
+      "5"
+     ],
+     "c": 0,
+     "e": "9 zeci − 4 zeci = 5 zeci."
+    },
+    {
+     "q": "68 − 25 = ?",
+     "o": [
+      "43",
+      "93",
+      "34"
+     ],
+     "c": 0,
+     "e": "4 zeci și 3 unități."
+    },
+    {
+     "q": "57 − 7 = ?",
+     "o": [
+      "50",
+      "64",
+      "5"
+     ],
+     "c": 0,
+     "e": "7 − 7 = 0."
+    },
+    {
+     "q": "99 − 11 = ?",
+     "o": [
+      "88",
+      "100",
+      "98"
+     ],
+     "c": 0,
+     "e": "8 zeci și 8 unități."
+    },
+    {
+     "q": "46 − 3 = ?",
+     "o": [
+      "43",
+      "49",
+      "16"
+     ],
+     "c": 0,
+     "e": "6 − 3 = 3."
+    }
+   ]
+  },
+  {
+   "id": "m6-l4",
+   "unit": 6,
+   "n": 9,
+   "pages": "80–81",
+   "subj": "Matematică",
+   "title": "Probleme cu două operații",
+   "intro": "Unele probleme au <b>două pași</b>: mai întâi facem o socoteală, apoi încă una.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Doi pași",
+     "html": "<p>Ana are 5 mere. Primește 4, apoi mănâncă 2. Pasul 1: 5 + 4 = 9. Pasul 2: 9 − 2 = <b>7</b> mere.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "intrebari",
+     "h": "Probleme cu doi pași",
+     "html": "",
+     "opt": {
+      "items": [
+       [
+        "Radu are 3 cărți, primește 4 și dă 2. Câte are?",
+        "📚",
+        5,
+        [
+         9,
+         7
+        ]
+       ],
+       [
+        "În autobuz sunt 10 copii. Coboară 3, urcă 2. Câți sunt?",
+        "🚌",
+        9,
+        [
+         15,
+         5
+        ]
+       ],
+       [
+        "Bunica coace 6 plăcinte, apoi încă 6. Mâncăm 5. Câte rămân?",
+        "🥧",
+        7,
+        [
+         12,
+         17
+        ]
+       ],
+       [
+        "Pe creangă sunt 8 vrăbii. Zboară 4, vin 5. Câte sunt?",
+        "🐦",
+        9,
+        [
+         17,
+         7
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "5 + 4 − 2 = ?",
+     "o": [
+      "7",
+      "11",
+      "3"
+     ],
+     "c": 0,
+     "e": "5 + 4 = 9, 9 − 2 = 7."
+    },
+    {
+     "q": "10 − 3 + 2 = ?",
+     "o": [
+      "9",
+      "5",
+      "15"
+     ],
+     "c": 0,
+     "e": "10 − 3 = 7, 7 + 2 = 9."
+    },
+    {
+     "q": "Câți pași are problema „primește, apoi dă”?",
+     "o": [
+      "doi",
+      "unul",
+      "trei"
+     ],
+     "c": 0,
+     "e": "Două socoteli."
+    },
+    {
+     "q": "6 + 6 − 5 = ?",
+     "o": [
+      "7",
+      "17",
+      "1"
+     ],
+     "c": 0,
+     "e": "12 − 5 = 7."
+    },
+    {
+     "q": "8 − 4 + 5 = ?",
+     "o": [
+      "9",
+      "17",
+      "1"
+     ],
+     "c": 0,
+     "e": "4 + 5 = 9."
     }
    ]
   },
@@ -6556,6 +8640,560 @@ const LESSONS = {
    ]
   },
   {
+   "id": "m7-l1",
+   "unit": 7,
+   "n": 8,
+   "pages": "86–87",
+   "subj": "Matematică",
+   "title": "Scheletul animalelor",
+   "intro": "Și animalele au <b>schelet</b>. La pești, păsări, mamifere, oasele țin corpul și apără organele.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Scheletul animalelor",
+     "html": "<p>Câinele, pisica, calul au schelet din oase, ca noi. Peștii au oase subțiri. Melcul nu are oase: are o cochilie. Insectele au o „armură” pe dinafară.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Are oase sau nu?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "are oase",
+       "nu are oase"
+      ],
+      "items": [
+       [
+        "câinele",
+        "🐕",
+        0
+       ],
+       [
+        "melcul",
+        "🐌",
+        1
+       ],
+       [
+        "peștele",
+        "🐟",
+        0
+       ],
+       [
+        "râma",
+        "🪱",
+        1
+       ],
+       [
+        "calul",
+        "🐎",
+        0
+       ],
+       [
+        "fluturele",
+        "🦋",
+        1
+       ],
+       [
+        "vulturul",
+        "🦅",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Care animal are schelet din oase?",
+     "o": [
+      "câinele",
+      "melcul",
+      "râma"
+     ],
+     "c": 0,
+     "e": "Câinele are oase ca noi."
+    },
+    {
+     "q": "Ce are melcul în loc de oase?",
+     "o": [
+      "o cochilie",
+      "pene",
+      "solzi"
+     ],
+     "c": 0,
+     "e": "Cochilia îl apără."
+    },
+    {
+     "q": "Peștii au oase?",
+     "o": [
+      "da",
+      "nu"
+     ],
+     "c": 0,
+     "e": "Au oase subțiri."
+    },
+    {
+     "q": "La ce folosește scheletul?",
+     "o": [
+      "ține corpul și apără organele",
+      "la respirat",
+      "la mâncat"
+     ],
+     "c": 0,
+     "e": "Oasele sunt sprijinul corpului."
+    },
+    {
+     "q": "Care animal nu are oase?",
+     "o": [
+      "râma",
+      "pisica",
+      "calul"
+     ],
+     "c": 0,
+     "e": "Râma e moale."
+    }
+   ]
+  },
+  {
+   "id": "m7-l2",
+   "unit": 7,
+   "n": 9,
+   "pages": "88–89",
+   "subj": "Matematică",
+   "title": "Adunarea până la 20, cu trecere peste ordin",
+   "intro": "Când adunăm și trecem peste 10, facem întâi <b>10</b>, apoi adunăm ce a rămas.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Trecem prin 10",
+     "html": "<p>8 + 5: din 5 îi dăm lui 8 doi, ca să facă 10. Rămân 3. Deci 10 + 3 = <b>13</b>.</p>",
+     "key": "Prietenii lui 10: 9+1, 8+2, 7+3, 6+4, 5+5."
+    },
+    {
+     "t": "sim",
+     "sim": "adunare",
+     "h": "Cu mere",
+     "html": "",
+     "opt": {
+      "max": 18
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "addc20"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "8 + 5 = ?",
+     "o": [
+      "13",
+      "12",
+      "3"
+     ],
+     "c": 0,
+     "e": "8 + 2 = 10, plus 3 = 13."
+    },
+    {
+     "q": "9 + 4 = ?",
+     "o": [
+      "13",
+      "5",
+      "14"
+     ],
+     "c": 0,
+     "e": "9 + 1 = 10, plus 3."
+    },
+    {
+     "q": "7 + 6 = ?",
+     "o": [
+      "13",
+      "1",
+      "14"
+     ],
+     "c": 0,
+     "e": "7 + 3 = 10, plus 3."
+    },
+    {
+     "q": "Cât îi trebuie lui 6 ca să facă 10?",
+     "o": [
+      "4",
+      "6",
+      "3"
+     ],
+     "c": 0,
+     "e": "6 + 4 = 10."
+    },
+    {
+     "q": "5 + 7 = ?",
+     "o": [
+      "12",
+      "2",
+      "11"
+     ],
+     "c": 0,
+     "e": "5 + 5 = 10, plus 2."
+    }
+   ]
+  },
+  {
+   "id": "m7-l3",
+   "unit": 7,
+   "n": 10,
+   "pages": "90–91",
+   "subj": "Matematică",
+   "title": "Scăderea până la 20, cu trecere peste ordin",
+   "intro": "Când scădem și trecem sub 10, coborâm întâi la <b>10</b>, apoi mai scădem.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Coborâm la 10",
+     "html": "<p>13 − 5: scădem 3 ca să ajungem la 10. Mai avem de scăzut 2. Deci 10 − 2 = <b>8</b>.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "subc20"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "13 − 5 = ?",
+     "o": [
+      "8",
+      "18",
+      "7"
+     ],
+     "c": 0,
+     "e": "13 − 3 = 10, 10 − 2 = 8."
+    },
+    {
+     "q": "12 − 4 = ?",
+     "o": [
+      "8",
+      "16",
+      "9"
+     ],
+     "c": 0,
+     "e": "12 − 2 = 10, 10 − 2 = 8."
+    },
+    {
+     "q": "15 − 7 = ?",
+     "o": [
+      "8",
+      "22",
+      "9"
+     ],
+     "c": 0,
+     "e": "15 − 5 = 10, 10 − 2 = 8."
+    },
+    {
+     "q": "11 − 3 = ?",
+     "o": [
+      "8",
+      "14",
+      "9"
+     ],
+     "c": 0,
+     "e": "11 − 1 = 10, 10 − 2 = 8."
+    },
+    {
+     "q": "14 − 6 = ?",
+     "o": [
+      "8",
+      "20",
+      "9"
+     ],
+     "c": 0,
+     "e": "14 − 4 = 10, 10 − 2 = 8."
+    }
+   ]
+  },
+  {
+   "id": "m7-l4",
+   "unit": 7,
+   "n": 11,
+   "pages": "94–95",
+   "subj": "Matematică",
+   "title": "Organele animalelor",
+   "intro": "Ca și noi, animalele au <b>creier, inimă, plămâni, stomac</b> și <b>rinichi</b>. Peștii au <b>branhii</b> în loc de plămâni.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Organele animalelor",
+     "html": "<p>Câinele respiră cu plămânii, ca noi. Peștele ia aerul din apă cu <b>branhiile</b>. Vaca are un stomac mare, cu mai multe camere, ca să digere iarba.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Cum respiră?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "cu plămâni",
+       "cu branhii"
+      ],
+      "items": [
+       [
+        "peștele",
+        "🐟",
+        1
+       ],
+       [
+        "câinele",
+        "🐕",
+        0
+       ],
+       [
+        "delfinul",
+        "🐬",
+        0
+       ],
+       [
+        "rechinul",
+        "🦈",
+        1
+       ],
+       [
+        "pisica",
+        "🐈",
+        0
+       ],
+       [
+        "calul",
+        "🐎",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cu ce respiră peștele?",
+     "o": [
+      "cu branhiile",
+      "cu plămânii",
+      "cu nasul"
+     ],
+     "c": 0,
+     "e": "Branhiile iau aerul din apă."
+    },
+    {
+     "q": "Cu ce respiră câinele?",
+     "o": [
+      "cu plămânii",
+      "cu branhiile",
+      "cu coada"
+     ],
+     "c": 0,
+     "e": "Ca noi."
+    },
+    {
+     "q": "Delfinul respiră cu:",
+     "o": [
+      "plămânii",
+      "branhiile"
+     ],
+     "c": 0,
+     "e": "Delfinul iese la suprafață să ia aer."
+    },
+    {
+     "q": "Ce organ pompează sângele la pisică?",
+     "o": [
+      "inima",
+      "stomacul",
+      "creierul"
+     ],
+     "c": 0,
+     "e": "Inima."
+    },
+    {
+     "q": "Unde digeră vaca iarba?",
+     "o": [
+      "în stomac",
+      "în plămâni",
+      "în inimă"
+     ],
+     "c": 0,
+     "e": "Vaca are un stomac mare."
+    }
+   ]
+  },
+  {
+   "id": "m7-l5",
+   "unit": 7,
+   "n": 12,
+   "pages": "96–99",
+   "subj": "Matematică",
+   "title": "Adunarea până la 100, cu trecere peste ordin",
+   "intro": "Adunăm până la 100 și trecem peste zece: unitățile fac o zece nouă!",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "O zece nouă",
+     "html": "<p>28 + 5: unitățile 8 + 5 = 13, adică <b>1 zece și 3 unități</b>. Zecile: 2 + 1 = 3. Deci 28 + 5 = <b>33</b>.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "zeci",
+     "h": "Zeci și unități",
+     "html": "",
+     "opt": {
+      "max": 100
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "addc100"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "28 + 5 = ?",
+     "o": [
+      "33",
+      "23",
+      "78"
+     ],
+     "c": 0,
+     "e": "8 + 5 = 13: încă o zece."
+    },
+    {
+     "q": "37 + 6 = ?",
+     "o": [
+      "43",
+      "33",
+      "97"
+     ],
+     "c": 0,
+     "e": "7 + 6 = 13."
+    },
+    {
+     "q": "45 + 18 = ?",
+     "o": [
+      "63",
+      "53",
+      "627"
+     ],
+     "c": 0,
+     "e": "5 + 8 = 13, 4 + 1 + 1 = 6 zeci."
+    },
+    {
+     "q": "19 + 9 = ?",
+     "o": [
+      "28",
+      "18",
+      "27"
+     ],
+     "c": 0,
+     "e": "9 + 9 = 18."
+    },
+    {
+     "q": "56 + 7 = ?",
+     "o": [
+      "63",
+      "53",
+      "126"
+     ],
+     "c": 0,
+     "e": "6 + 7 = 13."
+    }
+   ]
+  },
+  {
+   "id": "m7-l6",
+   "unit": 7,
+   "n": 13,
+   "pages": "100–103",
+   "subj": "Matematică",
+   "title": "Scăderea până la 100, cu trecere peste ordin",
+   "intro": "Scădem până la 100 și trecem peste zece: <b>împrumutăm</b> o zece de la vecin.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Împrumutăm o zece",
+     "html": "<p>42 − 7: 2 − 7 nu se poate. Luăm o zece: 12 − 7 = 5, iar zecile scad: 4 − 1 = 3. Deci 42 − 7 = <b>35</b>.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Antrenament",
+     "html": "",
+     "opt": {
+      "mode": "subc100"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "42 − 7 = ?",
+     "o": [
+      "35",
+      "45",
+      "49"
+     ],
+     "c": 0,
+     "e": "12 − 7 = 5, 3 zeci."
+    },
+    {
+     "q": "30 − 4 = ?",
+     "o": [
+      "26",
+      "34",
+      "24"
+     ],
+     "c": 0,
+     "e": "10 − 4 = 6, 2 zeci."
+    },
+    {
+     "q": "51 − 3 = ?",
+     "o": [
+      "48",
+      "52",
+      "58"
+     ],
+     "c": 0,
+     "e": "11 − 3 = 8, 4 zeci."
+    },
+    {
+     "q": "63 − 25 = ?",
+     "o": [
+      "38",
+      "42",
+      "48"
+     ],
+     "c": 0,
+     "e": "13 − 5 = 8, 6 − 1 − 2 = 3 zeci."
+    },
+    {
+     "q": "70 − 15 = ?",
+     "o": [
+      "55",
+      "65",
+      "45"
+     ],
+     "c": 0,
+     "e": "10 − 5 = 5, 7 − 1 − 1 = 5 zeci."
+    }
+   ]
+  },
+  {
    "id": "r8-l1",
    "unit": 8,
    "n": 1,
@@ -7191,6 +9829,580 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "chi-ta-ră: 3 silabe. Bate din palme!"
+    }
+   ]
+  },
+  {
+   "id": "m8-l1",
+   "unit": 8,
+   "n": 4,
+   "pages": "110–111",
+   "subj": "Matematică",
+   "title": "Transformările apei",
+   "intro": "Apa se poate schimba: <b>gheață</b> când e frig, <b>apă</b> lichidă, sau <b>abur</b> când e foarte cald.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Transformările apei",
+     "html": "<p><b>Solidificare</b>: apa îngheață și devine gheață. <b>Topire</b>: gheața se topește. <b>Evaporare</b>: apa din băltoacă dispare încet în aer. <b>Fierbere</b>: apa face bule la 100 de grade. <b>Condensare</b>: aburul devine picături pe geam.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "stari",
+     "h": "Ce fac picăturile de apă?",
+     "html": "<p>Alege gheață (solid), apă (lichid) sau abur (gaz).</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Cald sau frig?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "îngheață",
+       "se topește",
+       "se evaporă"
+      ],
+      "items": [
+       [
+        "apa pusă în congelator",
+        "🧊",
+        0
+       ],
+       [
+        "omul de zăpadă la soare",
+        "⛄",
+        1
+       ],
+       [
+        "băltoaca vara",
+        "☀️",
+        2
+       ],
+       [
+        "înghețata uitată pe masă",
+        "🍦",
+        1
+       ],
+       [
+        "rufele ude la uscat",
+        "👕",
+        2
+       ],
+       [
+        "lacul iarna",
+        "❄️",
+        0
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce se întâmplă cu apa în congelator?",
+     "o": [
+      "îngheață",
+      "fierbe",
+      "se evaporă"
+     ],
+     "c": 0,
+     "e": "Devine gheață."
+    },
+    {
+     "q": "Ce se întâmplă cu omul de zăpadă la soare?",
+     "o": [
+      "se topește",
+      "îngheață",
+      "crește"
+     ],
+     "c": 0,
+     "e": "Zăpada devine apă."
+    },
+    {
+     "q": "Unde dispare băltoaca vara?",
+     "o": [
+      "se evaporă în aer",
+      "intră în nori pe loc",
+      "îngheață"
+     ],
+     "c": 0,
+     "e": "Apa se evaporă încet."
+    },
+    {
+     "q": "Picăturile de pe geamul din baie apar prin:",
+     "o": [
+      "condensare",
+      "topire",
+      "solidificare"
+     ],
+     "c": 0,
+     "e": "Aburul devine picături."
+    },
+    {
+     "q": "La câte grade fierbe apa?",
+     "o": [
+      "100",
+      "10",
+      "0"
+     ],
+     "c": 0,
+     "e": "Apa fierbe la 100 de grade."
+    }
+   ]
+  },
+  {
+   "id": "m8-l2",
+   "unit": 8,
+   "n": 5,
+   "pages": "112–113",
+   "subj": "Matematică",
+   "title": "Centimetrul și rigla",
+   "intro": "Cât de lung este creionul? Îl măsurăm cu <b>rigla</b>, în <b>centimetri</b> (cm).",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Centimetrul",
+     "html": "<p>Pe riglă, de la un număr la următorul este <b>1 centimetru</b>. Așezăm obiectul cu un capăt la <b>0</b> și citim unde se termină.</p>",
+     "key": "Măsurăm mereu de la 0."
+    },
+    {
+     "t": "sim",
+     "sim": "rigla1",
+     "h": "Măsoară bara",
+     "html": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cu ce măsurăm lungimea unui creion?",
+     "o": [
+      "cu rigla",
+      "cu ceasul",
+      "cu cântarul"
+     ],
+     "c": 0,
+     "e": "Rigla are centimetri."
+    },
+    {
+     "q": "De la ce număr începem să măsurăm?",
+     "o": [
+      "0",
+      "1",
+      "10"
+     ],
+     "c": 0,
+     "e": "Capătul obiectului la 0."
+    },
+    {
+     "q": "Ce înseamnă „cm”?",
+     "o": [
+      "centimetru",
+      "ceas mic",
+      "cântar"
+     ],
+     "c": 0,
+     "e": "cm = centimetru."
+    },
+    {
+     "q": "O bară începe la 0 și se termină la 7. Cât e de lungă?",
+     "o": [
+      "7 cm",
+      "8 cm",
+      "0 cm"
+     ],
+     "c": 0,
+     "e": "7 centimetri."
+    },
+    {
+     "q": "Ce e mai lung?",
+     "o": [
+      "15 cm",
+      "9 cm",
+      "5 cm"
+     ],
+     "c": 0,
+     "e": "15 &gt; 9 &gt; 5."
+    }
+   ]
+  },
+  {
+   "id": "m8-l3",
+   "unit": 8,
+   "n": 6,
+   "pages": "114",
+   "subj": "Matematică",
+   "title": "Capacitatea",
+   "intro": "Câtă apă încape într-o sticlă? Putem măsura cu un pahar sau cu o cană: <b>capacitatea</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Măsurăm cu paharul",
+     "html": "<p>Umplem sticla cu pahare de apă și numărăm paharele. O găleată mare are nevoie de mai multe pahare decât o cană.</p>",
+     "key": "Cu cât vasul e mai mare, cu atât încape mai multă apă."
+    },
+    {
+     "t": "sim",
+     "sim": "intrebari",
+     "h": "Unde încape mai mult?",
+     "html": "",
+     "opt": {
+      "items": [
+       [
+        "Unde încape mai multă apă?",
+        "🪣",
+        "găleata",
+        [
+         "cana",
+         "lingurița"
+        ]
+       ],
+       [
+        "Unde încape mai puțină apă?",
+        "🥄",
+        "lingurița",
+        [
+         "cada",
+         "găleata"
+        ]
+       ],
+       [
+        "Ce ține mai multă apă?",
+        "🛁",
+        "cada",
+        [
+         "paharul",
+         "sticluța"
+        ]
+       ],
+       [
+        "Unde încape mai puțin suc?",
+        "🧃",
+        "cutiuța de suc",
+        [
+         "sticla mare",
+         "găleata"
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Unde încape mai multă apă?",
+     "o": [
+      "în găleată",
+      "în pahar",
+      "în linguriță"
+     ],
+     "c": 0,
+     "e": "Găleata e cel mai mare vas."
+    },
+    {
+     "q": "Cu ce putem măsura apa dintr-o sticlă?",
+     "o": [
+      "cu un pahar",
+      "cu rigla",
+      "cu ceasul"
+     ],
+     "c": 0,
+     "e": "Numărăm paharele."
+    },
+    {
+     "q": "O sticlă are 4 pahare, alta 6. Care e mai încăpătoare?",
+     "o": [
+      "cea cu 6",
+      "cea cu 4"
+     ],
+     "c": 0,
+     "e": "6 &gt; 4."
+    },
+    {
+     "q": "Capacitatea arată:",
+     "o": [
+      "câtă apă încape",
+      "cât de lung e vasul",
+      "cât de greu e"
+     ],
+     "c": 0,
+     "e": "Cât lichid încape."
+    },
+    {
+     "q": "Ce încape în linguriță?",
+     "o": [
+      "foarte puțină apă",
+      "o găleată",
+      "o cadă"
+     ],
+     "c": 0,
+     "e": "Lingurița e mică."
+    }
+   ]
+  },
+  {
+   "id": "m8-l4",
+   "unit": 8,
+   "n": 7,
+   "pages": "115",
+   "subj": "Matematică",
+   "title": "Litrul",
+   "intro": "Laptele, apa și sucul se măsoară în <b>litri</b>. Scriem pe scurt <b>l</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Litrul",
+     "html": "<p>O sticlă mare de apă are adesea 1 litru sau 2 litri. O cutie de lapte are de obicei 1 litru. Litrul este unitatea de măsură pentru lichide.</p>",
+     "key": "1 litru = cât încape într-o sticlă obișnuită de 1 l."
+    },
+    {
+     "t": "sim",
+     "sim": "intrebari",
+     "h": "Câți litri?",
+     "html": "",
+     "opt": {
+      "items": [
+       [
+        "2 sticle de câte 1 litru. Câți litri?",
+        "🍼",
+        "2 litri",
+        [
+         "1 litru",
+         "3 litri"
+        ]
+       ],
+       [
+        "O găleată de 5 litri și una de 3 litri. Câți litri în total?",
+        "🪣",
+        "8 litri",
+        [
+         "2 litri",
+         "5 litri"
+        ]
+       ],
+       [
+        "Ai 10 litri și folosești 4. Câți rămân?",
+        "💧",
+        "6 litri",
+        [
+         "14 litri",
+         "4 litri"
+        ]
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "În ce măsurăm laptele?",
+     "o": [
+      "în litri",
+      "în centimetri",
+      "în ore"
+     ],
+     "c": 0,
+     "e": "Lichidele în litri."
+    },
+    {
+     "q": "Cum scriem pe scurt „litru”?",
+     "o": [
+      "l",
+      "cm",
+      "lt"
+     ],
+     "c": 0,
+     "e": "l."
+    },
+    {
+     "q": "3 sticle de 1 litru fac:",
+     "o": [
+      "3 litri",
+      "1 litru",
+      "13 litri"
+     ],
+     "c": 0,
+     "e": "1 + 1 + 1 = 3."
+    },
+    {
+     "q": "Ce măsurăm în litri?",
+     "o": [
+      "apa",
+      "lungimea mesei",
+      "timpul"
+     ],
+     "c": 0,
+     "e": "Doar lichidele."
+    },
+    {
+     "q": "5 l + 2 l = ?",
+     "o": [
+      "7 l",
+      "3 l",
+      "52 l"
+     ],
+     "c": 0,
+     "e": "5 + 2 = 7."
+    }
+   ]
+  },
+  {
+   "id": "m8-l5",
+   "unit": 8,
+   "n": 8,
+   "pages": "116–117",
+   "subj": "Matematică",
+   "title": "Timpul: ora, ziua, săptămâna, luna, anul",
+   "intro": "Ce oră este? Câte zile are săptămâna? Măsurăm <b>timpul</b> cu ceasul și cu calendarul.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Ceasul",
+     "html": "<p>Limba mică arată <b>ora</b>, limba mare arată <b>minutele</b>. Când limba mare e sus, la 12, ceasul arată o oră fixă.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "ceas",
+     "h": "Cât arată ceasul?",
+     "html": "",
+     "opt": {
+      "half": true
+     }
+    },
+    {
+     "t": "text",
+     "h": "Calendarul",
+     "html": "<p>O zi are 24 de ore. Săptămâna are <b>7 zile</b>: luni, marți, miercuri, joi, vineri, sâmbătă, duminică. Anul are <b>12 luni</b> și <b>4 anotimpuri</b>: primăvara, vara, toamna, iarna.</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Câte zile are o săptămână?",
+     "o": [
+      "7",
+      "5",
+      "12"
+     ],
+     "c": 0,
+     "e": "Luni până duminică."
+    },
+    {
+     "q": "Câte luni are un an?",
+     "o": [
+      "12",
+      "7",
+      "4"
+     ],
+     "c": 0,
+     "e": "Ianuarie până decembrie."
+    },
+    {
+     "q": "Ce zi vine după marți?",
+     "o": [
+      "miercuri",
+      "luni",
+      "joi"
+     ],
+     "c": 0,
+     "e": "Luni, marți, miercuri."
+    },
+    {
+     "q": "Câte anotimpuri are anul?",
+     "o": [
+      "4",
+      "2",
+      "12"
+     ],
+     "c": 0,
+     "e": "Primăvară, vară, toamnă, iarnă."
+    },
+    {
+     "q": "Ce arată limba mică a ceasului?",
+     "o": [
+      "ora",
+      "minutele",
+      "ziua"
+     ],
+     "c": 0,
+     "e": "Limba mică: ora."
+    }
+   ]
+  },
+  {
+   "id": "m8-l6",
+   "unit": 8,
+   "n": 9,
+   "pages": "118–119",
+   "subj": "Matematică",
+   "title": "Leul. Monede și bancnote",
+   "intro": "La magazin plătim cu <b>lei</b>: avem <b>monede</b> (bani de metal) și <b>bancnote</b> (bani de hârtie).",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Banii noștri",
+     "html": "<p>Leul este banul României. Un leu are 100 de bani. Avem bancnote de 1, 5, 10, 50 și 100 de lei și monede de bani (1, 5, 10, 50 de bani).</p>",
+     "key": "5 lei = 5 bancnote de 1 leu."
+    },
+    {
+     "t": "sim",
+     "sim": "bani",
+     "h": "Câți lei sunt?",
+     "html": "",
+     "opt": {
+      "max": 100
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cum se numesc banii României?",
+     "o": [
+      "lei",
+      "euro",
+      "dolari"
+     ],
+     "c": 0,
+     "e": "Leul."
+    },
+    {
+     "q": "O bancnotă de 10 lei și una de 5 lei fac:",
+     "o": [
+      "15 lei",
+      "105 lei",
+      "5 lei"
+     ],
+     "c": 0,
+     "e": "10 + 5 = 15."
+    },
+    {
+     "q": "Câți bani are un leu?",
+     "o": [
+      "100",
+      "10",
+      "1000"
+     ],
+     "c": 0,
+     "e": "1 leu = 100 de bani."
+    },
+    {
+     "q": "Ai 20 de lei și cumperi ceva de 5 lei. Câți îți rămân?",
+     "o": [
+      "15 lei",
+      "25 lei",
+      "5 lei"
+     ],
+     "c": 0,
+     "e": "20 − 5 = 15."
+    },
+    {
+     "q": "Cum se numesc banii de hârtie?",
+     "o": [
+      "bancnote",
+      "monede",
+      "cărți"
+     ],
+     "c": 0,
+     "e": "Bancnote."
     }
    ]
   },
@@ -7977,6 +11189,346 @@ const LESSONS = {
    ]
   },
   {
+   "id": "m9-l1",
+   "unit": 9,
+   "n": 6,
+   "pages": "124–125",
+   "subj": "Matematică",
+   "title": "Sunetele. Figuri geometrice",
+   "intro": "Sunetele se fac atunci când ceva <b>vibrează</b>. Și formele din jur au nume: <b>pătrat, dreptunghi, triunghi, cerc</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Sunetele",
+     "html": "<p>Pune mâna pe gât și vorbește: simți cum vibrează. Coarda chitarei și pielea tobei vibrează și fac sunete. Sunetul călătorește prin aer până la ureche.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Ce formă are?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "cerc",
+       "pătrat",
+       "triunghi",
+       "dreptunghi"
+      ],
+      "items": [
+       [
+        "roata",
+        "🛞",
+        0
+       ],
+       [
+        "felia de pizza",
+        "🍕",
+        2
+       ],
+       [
+        "ușa",
+        "🚪",
+        3
+       ],
+       [
+        "fereastra pătrată",
+        "🔲",
+        1
+       ],
+       [
+        "moneda",
+        "🪙",
+        0
+       ],
+       [
+        "semnul de atenție",
+        "⚠️",
+        2
+       ],
+       [
+        "tabla",
+        "🟩",
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "t": "text",
+     "h": "Poziții",
+     "html": "<p>Un creion poate sta <b>vertical</b> (drept în sus), <b>orizontal</b> (culcat) sau <b>oblic</b> (înclinat). Un obiect poate fi <b>în interior</b> (în cutie) sau <b>în exterior</b> (afară).</p>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cum se face sunetul?",
+     "o": [
+      "ceva vibrează",
+      "se aprinde lumina",
+      "îngheață apa"
+     ],
+     "c": 0,
+     "e": "Vibrațiile fac sunetul."
+    },
+    {
+     "q": "Ce formă are roata?",
+     "o": [
+      "cerc",
+      "pătrat",
+      "triunghi"
+     ],
+     "c": 0,
+     "e": "Roata e rotundă."
+    },
+    {
+     "q": "Câte laturi are triunghiul?",
+     "o": [
+      "3",
+      "4",
+      "0"
+     ],
+     "c": 0,
+     "e": "Tri înseamnă trei."
+    },
+    {
+     "q": "Pătratul are laturile:",
+     "o": [
+      "egale",
+      "toate diferite"
+     ],
+     "c": 0,
+     "e": "Toate 4 laturile sunt egale."
+    },
+    {
+     "q": "Un stâlp drept stă:",
+     "o": [
+      "vertical",
+      "orizontal",
+      "oblic"
+     ],
+     "c": 0,
+     "e": "Drept în sus."
+    }
+   ]
+  },
+  {
+   "id": "m9-l2",
+   "unit": 9,
+   "n": 7,
+   "pages": "126",
+   "subj": "Matematică",
+   "title": "Corpuri geometrice",
+   "intro": "Unele obiecte au <b>volum</b>: le poți ține în mână. Ele se numesc <b>corpuri geometrice</b>: <b>cub, cuboid, cilindru, sferă</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Corpurile",
+     "html": "<p><b>Cubul</b> are 6 fețe pătrate (zarul). <b>Cuboidul</b> are fețe dreptunghiulare (cutia). <b>Cilindrul</b> e ca o conservă. <b>Sfera</b> e rotundă peste tot (mingea).</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "sortare",
+     "h": "Ce corp seamănă?",
+     "html": "",
+     "opt": {
+      "groups": [
+       "cub",
+       "cuboid",
+       "cilindru",
+       "sferă"
+      ],
+      "items": [
+       [
+        "zarul",
+        "🎲",
+        0
+       ],
+       [
+        "mingea",
+        "⚽",
+        3
+       ],
+       [
+        "cutia de pantofi",
+        "📦",
+        1
+       ],
+       [
+        "conserva",
+        "🥫",
+        2
+       ],
+       [
+        "portocala",
+        "🍊",
+        3
+       ],
+       [
+        "cuburile de gheață",
+        "🧊",
+        0
+       ],
+       [
+        "bateria",
+        "🔋",
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ce corp seamănă cu mingea?",
+     "o": [
+      "sfera",
+      "cubul",
+      "cilindrul"
+     ],
+     "c": 0,
+     "e": "Sfera e rotundă."
+    },
+    {
+     "q": "Câte fețe are cubul?",
+     "o": [
+      "6",
+      "4",
+      "8"
+     ],
+     "c": 0,
+     "e": "Zarul are 6 fețe."
+    },
+    {
+     "q": "Conserva seamănă cu:",
+     "o": [
+      "cilindrul",
+      "sfera",
+      "cubul"
+     ],
+     "c": 0,
+     "e": "Are două cercuri și e rotundă pe margine."
+    },
+    {
+     "q": "Ce formă au fețele cubului?",
+     "o": [
+      "pătrate",
+      "cercuri",
+      "triunghiuri"
+     ],
+     "c": 0,
+     "e": "Toate sunt pătrate."
+    },
+    {
+     "q": "Cutia de pantofi seamănă cu:",
+     "o": [
+      "cuboidul",
+      "sfera",
+      "cilindrul"
+     ],
+     "c": 0,
+     "e": "Are fețe dreptunghiulare."
+    }
+   ]
+  },
+  {
+   "id": "m9-l3",
+   "unit": 9,
+   "n": 8,
+   "pages": "127",
+   "subj": "Matematică",
+   "title": "Colectarea datelor",
+   "intro": "Cum aflăm ce fruct preferă colegii? Îi întrebăm și <b>notăm</b> răspunsurile, apoi facem un <b>grafic</b>.",
+   "blocks": [
+    {
+     "t": "text",
+     "h": "Strângem date",
+     "html": "<p>Întrebăm fiecare coleg și facem o liniuță lângă fructul ales. Apoi numărăm liniuțele. Graficul ne arată repede ce a ales cea mai mare parte.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "grafic1",
+     "h": "Fructele preferate ale clasei",
+     "html": "<p>Fiecare pătrățel este un copil.</p>",
+     "opt": {
+      "data": [
+       [
+        "mere",
+        "🍎",
+        6
+       ],
+       [
+        "banane",
+        "🍌",
+        9
+       ],
+       [
+        "portocale",
+        "🍊",
+        4
+       ],
+       [
+        "căpșuni",
+        "🍓",
+        7
+       ]
+      ]
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "În grafic, ce fruct preferă cei mai mulți?",
+     "o": [
+      "bananele",
+      "portocalele",
+      "merele"
+     ],
+     "c": 0,
+     "e": "9 copii au ales bananele."
+    },
+    {
+     "q": "Câți copii au ales căpșuni?",
+     "o": [
+      "7",
+      "6",
+      "4"
+     ],
+     "c": 0,
+     "e": "7 pătrățele."
+    },
+    {
+     "q": "Câți au ales mere și portocale împreună?",
+     "o": [
+      "10",
+      "2",
+      "64"
+     ],
+     "c": 0,
+     "e": "6 + 4 = 10."
+    },
+    {
+     "q": "Ce fruct a ales cei mai puțini?",
+     "o": [
+      "portocalele",
+      "bananele",
+      "căpșunile"
+     ],
+     "c": 0,
+     "e": "Doar 4."
+    },
+    {
+     "q": "Cu câți copii mai mulți au ales banane decât mere?",
+     "o": [
+      "3",
+      "15",
+      "9"
+     ],
+     "c": 0,
+     "e": "9 − 6 = 3."
+    }
+   ]
+  },
+  {
    "id": "r10-l1",
    "unit": 10,
    "n": 1,
@@ -8047,6 +11599,105 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "S, Ș, T, Ț..."
+    }
+   ]
+  },
+  {
+   "id": "m10-l1",
+   "unit": 10,
+   "n": 2,
+   "pages": "129–135",
+   "subj": "Matematică",
+   "title": "Recapitulare finală",
+   "intro": "Recapitulăm tot anul: numere, adunări, scăderi și lumea din jur. Ești gata de clasa a II-a!",
+   "blocks": [
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Adunări cu trecere",
+     "html": "",
+     "opt": {
+      "mode": "addc100"
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "exercitii",
+     "h": "Scăderi cu trecere",
+     "html": "",
+     "opt": {
+      "mode": "subc100"
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "compara",
+     "h": "Comparăm numere",
+     "html": "",
+     "opt": {
+      "max": 100
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ceas",
+     "h": "Ceasul",
+     "html": "",
+     "opt": {
+      "half": true
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "47 + 6 = ?",
+     "o": [
+      "53",
+      "43",
+      "107"
+     ],
+     "c": 0,
+     "e": "7 + 6 = 13."
+    },
+    {
+     "q": "80 − 25 = ?",
+     "o": [
+      "55",
+      "65",
+      "45"
+     ],
+     "c": 0,
+     "e": "Împrumutăm o zece."
+    },
+    {
+     "q": "Ce organ pompează sângele?",
+     "o": [
+      "inima",
+      "plămânii",
+      "stomacul"
+     ],
+     "c": 0,
+     "e": "Inima."
+    },
+    {
+     "q": "Câte zile are săptămâna?",
+     "o": [
+      "7",
+      "12",
+      "30"
+     ],
+     "c": 0,
+     "e": "7 zile."
+    },
+    {
+     "q": "Ce formă are moneda?",
+     "o": [
+      "cerc",
+      "pătrat",
+      "triunghi"
+     ],
+     "c": 0,
+     "e": "Moneda e rotundă."
     }
    ]
   }

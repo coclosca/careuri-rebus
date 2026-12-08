@@ -111,6 +111,107 @@
     next();
   };
 
+  /* generic multi-round quiz game. opt: {items:[[question, pic, answer, [wrong...]]], label} */
+  const rounds = (box, items, render) => {
+    const ask = el("div", "k-ask", null, box); const row = el("div", "k-choices", null, box); const out = div(box, "lx-out");
+    let list = shuffle(items), i = 0, score = 0;
+    const show = () => { ask.innerHTML = ""; row.innerHTML = "";
+      if (i >= list.length) { out.textContent = "Gata! " + score + " din " + list.length + " corecte."; say(out.textContent); const b = button(row, "Joacă din nou", true); b.addEventListener("click", () => { list = shuffle(items); i = 0; score = 0; show(); }); return; }
+      const it = list[i]; const r = render(ask, it, out); const opts = shuffle([r.answer].concat(r.wrong));
+      opts.forEach((x) => { const b = el("button", "k-tile k-btn", String(x), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = String(x) === String(r.answer); if (good) score++; b.classList.add(good ? "ok" : "no"); if (!good) [...row.children].forEach((c) => { if (c.textContent === String(r.answer)) c.classList.add("ok"); }); say(good ? "Bravo!" : (r.explain || ("Răspunsul corect: " + r.answer))); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); });
+      if (r.speak) say(r.speak); };
+    show();
+  };
+  const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  const near = (x, lo, hi) => { const s = new Set(); while (s.size < 2) { const y = x + rnd(-3, 3); if (y !== x && y >= lo && y <= hi) s.add(y); } return [...s]; };
+
+  SIMS.intrebari = (box, o) => rounds(box, o.items, (ask, [q, pic, ans, wrong, ex]) => { if (pic) el("span", "k-pic big", pic, ask); el("p", "k-q", q, ask); return { answer: ans, wrong, speak: q, explain: ex }; });
+
+  /* Count objects. opt: {max, pics} */
+  SIMS.numara = (box, o) => { const P = o.pics || ["🍎", "⭐", "🐟", "🌸", "🎈"]; const items = []; for (let k = 0; k < 8; k++) items.push(rnd(o.min || 1, o.max || 10));
+    rounds(box, items, (ask, n) => { const pic = P[rnd(0, P.length - 1)]; const g = el("div", "k-objs", null, ask); for (let k = 0; k < n; k++) el("span", null, pic, g); el("p", "k-q", "Câte sunt?", ask); return { answer: n, wrong: near(n, 0, (o.max || 10) + 3), speak: "Câte sunt?" }; }); };
+
+  /* Compare two numbers. opt: {max} */
+  SIMS.compara = (box, o) => { const items = []; for (let k = 0; k < 8; k++) { const a = rnd(0, o.max || 31); items.push([a, k % 4 === 3 ? a : rnd(0, o.max || 31)]); }
+    rounds(box, items, (ask, [a, b]) => { el("div", "k-eq", a + "  ?  " + b, ask); el("p", "k-q", "Alege semnul: mai mic <, mai mare > sau egal =", ask); return { answer: a < b ? "<" : a > b ? ">" : "=", wrong: ["<", ">", "="].filter((x) => x !== (a < b ? "<" : a > b ? ">" : "=")), speak: a + " și " + b, explain: a + (a < b ? " este mai mic decât " : a > b ? " este mai mare decât " : " este egal cu ") + b }; }); };
+
+  /* Tens and units with sticks. opt: {max} */
+  SIMS.zeci = (box, o) => {
+    const sc = el("div", "k-tens", null, box); const eq = el("div", "k-eq", null, box);
+    const Z = SIMS._h.slider(box, "Zeci (pachete de 10)", 0, Math.floor((o.max || 100) / 10), 1, 2, (v) => v), U = SIMS._h.slider(box, "Unități (bețișoare)", 0, 9, 1, 3, (v) => v);
+    const draw = () => { const z = +Z.value, u = +U.value, n = 10 * z + u; sc.innerHTML = ""; for (let k = 0; k < z; k++) { const b = el("span", "k-bundle", null, sc); for (let j = 0; j < 10; j++) el("i", null, null, b); } for (let k = 0; k < u; k++) el("i", "k-stick", null, sc);
+      eq.textContent = z + " zeci și " + u + " unități = " + n; };
+    const speak = () => say(Z.value + " zeci și " + U.value + " unități fac " + (10 * +Z.value + +U.value));
+    Z.addEventListener("input", draw); U.addEventListener("input", draw); Z.addEventListener("change", speak); U.addEventListener("change", speak); draw();
+  };
+
+  /* Missing number in a row. opt: {max, step} */
+  SIMS.lipsa = (box, o) => { const items = []; for (let k = 0; k < 8; k++) { const st = o.step || (k % 3 === 2 ? -1 : 1); const a = st > 0 ? rnd(0, (o.max || 31) - 4 * st) : rnd(4, o.max || 31); items.push([a, st, rnd(1, 3)]); }
+    rounds(box, items, (ask, [a, st, hole]) => { const seq = [0, 1, 2, 3, 4].map((k) => a + k * st); const ans = seq[hole]; el("div", "k-eq", seq.map((x, k) => (k === hole ? "?" : x)).join("  "), ask); el("p", "k-q", "Ce număr lipsește?", ask); return { answer: ans, wrong: near(ans, 0, (o.max || 31) + 2), speak: "Ce număr lipsește?" }; }); };
+
+  /* Even or odd with pairs. opt: {max} */
+  SIMS.paritate = (box, o) => { const items = []; for (let k = 0; k < 8; k++) items.push(rnd(2, o.max || 12));
+    rounds(box, items, (ask, n) => { const g = el("div", "k-pairs", null, ask); for (let k = 0; k < n; k += 2) { const p = el("span", "k-pair", null, g); el("i", null, null, p); if (k + 1 < n) el("i", null, null, p); else p.classList.add("alone"); }
+      el("p", "k-q", n + " este număr par sau impar?", ask); return { answer: n % 2 ? "impar" : "par", wrong: [n % 2 ? "par" : "impar"], speak: n + " este număr par sau impar?", explain: n % 2 ? "Unul rămâne fără pereche: " + n + " este impar." : "Toate au pereche: " + n + " este par." }; }); };
+
+  /* Subtraction with apples that get eaten. opt: {max} */
+  SIMS.scadere = (box, o) => { const max = o.max || 10, pic = o.pic || "🍎";
+    const B = el("div", "k-basket k-wide", null, box); const eq = el("div", "k-eq", null, box); const row = el("div", "lx-row", null, box); let a = 7, b = 3;
+    const draw = () => { B.innerHTML = ""; for (let i = 0; i < a; i++) el("span", "k-item", pic, B); eq.textContent = a + " − " + b + " = ?"; };
+    button(row, "Mănâncă " + "merele", true).addEventListener("click", () => { const it = [...B.querySelectorAll(".k-item")]; it.slice(a - b).forEach((x, k) => setTimeout(() => x.classList.add("k-gone"), reduce ? 0 : 300 * (k + 1)));
+      setTimeout(() => { eq.textContent = a + " − " + b + " = " + (a - b); say(a + " minus " + b + " fac " + (a - b)); }, reduce ? 0 : 300 * (b + 1)); });
+    button(row, "Alte mere").addEventListener("click", () => { a = rnd(1, max); b = rnd(0, a); draw(); }); draw(); };
+
+  /* Arithmetic practice with modes. opt: {mode:"add10"|"sub10"|"add31"|"sub31"|"add100"|"sub100"|"addc20"|"subc20"|"addc100"|"subc100"|"unk"} */
+  SIMS.exercitii = (box, o) => { const items = []; const m = o.mode;
+    for (let k = 0; k < 10; k++) { let a, b, op = m.indexOf("sub") === 0 || (m === "unk" && k % 2) ? "−" : "+";
+      if (m === "add10" || m === "sub10" || m === "unk") { a = rnd(0, 10); b = op === "+" ? rnd(0, 10 - a) : rnd(0, a); }
+      else if (m === "add31") { a = rnd(10, 25); b = rnd(0, 9 - (a % 10)); }
+      else if (m === "sub31") { a = rnd(11, 31); b = rnd(0, a % 10); }
+      else if (m === "add100") { a = rnd(10, 89); b = k % 2 ? rnd(0, 9 - (a % 10)) : 10 * rnd(0, 9 - Math.floor(a / 10)) + rnd(0, 9 - (a % 10)); }
+      else if (m === "sub100") { a = rnd(20, 99); b = k % 2 ? rnd(0, a % 10) : 10 * rnd(0, Math.floor(a / 10) - 1) + rnd(0, a % 10); }
+      else if (m === "addc20") { a = rnd(2, 9); b = rnd(11 - a, 9); }
+      else if (m === "subc20") { a = rnd(11, 18); b = rnd(a - 9, 9); if (b <= a % 10) b = a % 10 + 1; }
+      else if (m === "addc100") { a = rnd(11, 88); b = rnd(10 - (a % 10), 9) + (k % 2 ? 10 * rnd(0, 8 - Math.floor(a / 10)) : 0); if (a + b > 100) b = 100 - a; }
+      else { a = rnd(21, 99); b = rnd((a % 10) + 1, 9) + (k % 2 ? 10 * rnd(0, Math.floor(a / 10) - 2) : 0); if (b > a) b = a; }
+      const r = op === "+" ? a + b : a - b; items.push(m === "unk" ? [a, op, b, r, true] : [a, op, b, r, false]); }
+    rounds(box, items, (ask, [a, op, b, r, unk]) => { if (unk) { el("div", "k-eq", a + " " + op + " ? = " + r, ask); el("p", "k-q", "Ce număr lipsește?", ask); return { answer: b, wrong: near(b, 0, 12), speak: a + (op === "+" ? " plus cât fac " : " minus cât fac ") + r + "?", explain: a + " " + (op === "+" ? "plus " : "minus ") + b + " fac " + r }; }
+      el("div", "k-eq", a + " " + op + " " + b + " = ?", ask); return { answer: r, wrong: near(r, 0, 102), speak: a + (op === "+" ? " plus " : " minus ") + b, explain: a + (op === "+" ? " plus " : " minus ") + b + " fac " + r }; }); };
+
+  /* Sort items into groups. opt: {groups:[name...], items:[[name, pic, groupIndex]]} */
+  SIMS.sortare = (box, o) => rounds(box, o.items, (ask, [n, pic, g]) => { el("span", "k-pic big", pic, ask); el("p", "k-q", n, ask); return { answer: o.groups[g], wrong: o.groups.filter((x, k) => k !== g), speak: n + "?" }; });
+
+  /* Clock: full and half hours. */
+  SIMS.ceas = (box, o) => { const NS = SIMS._h.NS; const items = []; for (let k = 0; k < 8; k++) items.push([rnd(1, 12), o.half && k % 2 ? 30 : 0]);
+    rounds(box, items, (ask, [h, m]) => { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 200 200"); s.setAttribute("class", "k-clock"); ask.append(s);
+      const c = (tag, at, cls) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (cls) e.setAttribute("class", cls); s.append(e); return e; };
+      c("circle", { cx: 100, cy: 100, r: 92, "stroke-width": 6 }, "s-glass"); for (let k = 1; k <= 12; k++) { const t = c("text", { x: 100 + 72 * Math.sin(k * Math.PI / 6), y: 107 - 72 * Math.cos(k * Math.PI / 6), "text-anchor": "middle", "font-size": 20 }, "s-ink"); t.textContent = k; }
+      const ah = (h % 12 + m / 60) * Math.PI / 6, am = m * Math.PI / 30; c("line", { x1: 100, y1: 100, x2: 100 + 45 * Math.sin(ah), y2: 100 - 45 * Math.cos(ah), "stroke-width": 8, "stroke-linecap": "round" }, "s-stroke"); c("line", { x1: 100, y1: 100, x2: 100 + 70 * Math.sin(am), y2: 100 - 70 * Math.cos(am), "stroke-width": 5, "stroke-linecap": "round" }, "s-d-st"); c("circle", { cx: 100, cy: 100, r: 6 }, "s-ink");
+      const f = (H, M) => H + (M ? " și jumătate" : ""); el("p", "k-q", "Cât arată ceasul?", ask); const ans = f(h, m); const w = [f(h % 12 + 1, m), f(h, m ? 0 : 30)]; return { answer: ans, wrong: w.filter((x) => x !== ans).slice(0, 2), speak: "Cât arată ceasul?", explain: "Ceasul arată ora " + ans }; }); };
+
+  /* Money: how much is there? opt: {max} */
+  SIMS.bani = (box, o) => { const V = [1, 5, 10, 50]; const items = []; for (let k = 0; k < 8; k++) { const parts = []; let t = 0; const n = rnd(2, 4); for (let j = 0; j < n; j++) { const v = V[rnd(0, k < 4 ? 2 : 3)]; if (t + v <= (o.max || 100)) { parts.push(v); t += v; } } items.push(parts); }
+    rounds(box, items, (ask, parts) => { const g = el("div", "k-money", null, ask); parts.forEach((v) => el("span", v >= 10 ? "k-note" : "k-coin", v + (v === 1 ? " leu" : " lei"), g)); const t = parts.reduce((a, b) => a + b, 0); el("p", "k-q", "Câți lei sunt în total?", ask); return { answer: t + " lei", wrong: near(t, 1, 110).map((x) => x + " lei"), speak: "Câți lei sunt în total?", explain: parts.join(" plus ") + " fac " + t + " lei" }; }); };
+
+  /* Measure with a ruler in cm. */
+  SIMS.rigla1 = (box) => { const NS = SIMS._h.NS; const P = ["✏️", "🖍️", "🔑", "🥕", "🪥"]; const items = []; for (let k = 0; k < 8; k++) items.push(rnd(2, 12));
+    rounds(box, items, (ask, n) => { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 340 120"); s.setAttribute("class", "k-ruler"); ask.append(s); const c = (tag, at, cls) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (cls) e.setAttribute("class", cls); s.append(e); return e; };
+      c("rect", { x: 10, y: 60, width: 320, height: 50, rx: 4 }, "s-wood"); for (let k = 0; k <= 13; k++) { c("line", { x1: 20 + k * 22, y1: 60, x2: 20 + k * 22, y2: 78, "stroke-width": 2 }, "s-stroke"); const t = c("text", { x: 20 + k * 22, y: 100, "text-anchor": "middle", "font-size": 13 }, "s-ink"); t.textContent = k; }
+      c("rect", { x: 20, y: 30, width: n * 22, height: 22, rx: 8 }, "s-b"); el("p", "k-q", "Cât de lungă este bara albastră?", ask); return { answer: n + " cm", wrong: near(n, 1, 13).map((x) => x + " cm"), speak: "Cât de lungă este bara?", explain: "Începe de la 0 și se termină la " + n + ": " + n + " centimetri" }; }); };
+
+  /* Falling bodies: feather vs ball, with and without air. */
+  SIMS.cadere = (box) => { const s = SIMS._h.stage(box, 400, 260, "O minge și o pană care cad"); const NS = SIMS._h.NS;
+    const t = (x, pic) => { const e = document.createElementNS(NS, "text"); e.setAttribute("x", x); e.setAttribute("font-size", 40); e.setAttribute("text-anchor", "middle"); e.textContent = pic; s.append(e); return e; };
+    const ball = t(130, "⚽"), fe = t(270, "🪶"); const out = div(box, "lx-out"); const row = el("div", "lx-row", null, box); const L = SIMS._h.loop();
+    const drop = (air) => { L.run((tt) => { const T = tt * (reduce ? 10 : 1); const yb = Math.min(40 + 250 * T * T, 240), yf = air ? Math.min(40 + 45 * T, 240) : yb; ball.setAttribute("y", yb); fe.setAttribute("y", yf); fe.setAttribute("x", air ? 270 + 15 * Math.sin(T * 5) : 270); if (yb >= 240 && yf >= 240) return false; });
+      out.textContent = air ? "Prin aer, pana cade încet: aerul o frânează. Mingea cade repede." : "Fără aer (ca pe Lună), pana și mingea cad la fel de repede!"; say(out.textContent); };
+    button(row, "Le scap prin aer", true).addEventListener("click", () => drop(true)); button(row, "Le scap fără aer", true).addEventListener("click", () => drop(false)); ball.setAttribute("y", 40); fe.setAttribute("y", 40); return () => L.stop(); };
+
+  /* Simple bar chart from counts. opt: {data:[[label, pic, n]]} */
+  SIMS.grafic1 = (box, o) => { const g = el("div", "k-bars", null, box); const out = div(box, "lx-out");
+    o.data.forEach(([l, pic, n]) => { const r = el("button", "k-bar", null, g); r.type = "button"; el("span", "k-pic", pic, r); const bar = el("span", "k-barfill", null, r); for (let k = 0; k < n; k++) el("i", null, null, bar); el("b", null, String(n), r); r.addEventListener("click", () => { out.textContent = l + ": " + n; say(l + ", " + n); }); });
+    const max = o.data.reduce((a, b) => (b[2] > a[2] ? b : a)); out.textContent = "Atinge un rând. Cele mai multe: " + max[0] + "."; };
+
   /* Addition with apples: two groups join into one. opt: {max} */
   SIMS.adunare = (box, o) => {
     const max = o.max || 10, pic = o.pic || "🍎";

@@ -13,7 +13,7 @@ function setIconText(el,id,text){el.innerHTML=icon(id)+" ";el.appendChild(docume
 function roman(n){return ["","I","II","III","IV","V"][n]||n;}
 
 // ---- clase (taburi) -> materii -> module ----
-const EXTRA=[{"clasa": "I", "subject": "Limba engleză · Integrame", "info": "7 integrame cu imagini", "manual": "Culori, numere, animale, fructe, jucării, familia, corpul", "href": "integrame.html?d=%F0%9F%87%AC%F0%9F%87%A7%20Englez%C4%83%20%C2%B7%20clasa%20I"},{"clasa": "a VI-a", "subject": "Fizică · Lecții animate", "info": "Explicații, animații și întrebări", "manual": "După manualul Art Klett · Toate cele 5 unități, 42 de lecții", "href": "fizica-6.html"}];
+const EXTRA=[{"clasa": "I", "subject": "Comunicare și Matematică · Lecții cu sunet", "info": "79 de lecții cu poze, jocuri și sunet", "manual": "După manualele EDU (Corina Istrate) · ca setul de caiete „O călătorie distractivă spre cunoaștere”", "href": "clasa-1.html"},{"clasa": "I", "subject": "Limba engleză · Integrame", "info": "7 integrame cu imagini", "manual": "Culori, numere, animale, fructe, jucării, familia, corpul", "href": "integrame.html?d=%F0%9F%87%AC%F0%9F%87%A7%20Englez%C4%83%20%C2%B7%20clasa%20I"},{"clasa": "a VI-a", "subject": "Fizică · Lecții animate", "info": "Explicații, animații și întrebări", "manual": "După manualul Art Klett · Toate cele 5 unități, 42 de lecții", "href": "fizica-6.html"}];
 let classes=[], curClass=0;
 const CLASS_ORDER=["I","a II-a","a III-a","a IV-a","a V-a","a VI-a","a VII-a","a VIII-a"];
 function distinctClasses(){var s={},a=[];EXTRA.concat(COURSES).forEach(c=>{if(!s[c.clasa]){s[c.clasa]=1;a.push(c.clasa);}});return a.sort((x,y)=>CLASS_ORDER.indexOf(x)-CLASS_ORDER.indexOf(y));}
