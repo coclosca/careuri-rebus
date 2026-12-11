@@ -127,6 +127,36 @@
 
   SIMS.intrebari = (box, o) => rounds(box, o.items, (ask, [q, pic, ans, wrong, ex]) => { if (pic) el("span", "k-pic big", pic, ask); el("p", "k-q", q, ask); return { answer: ans, wrong, speak: q, explain: ex }; });
 
+  /* Read the word (no picture help), then pick its picture. opt: {items:[[word, pic]]} */
+  SIMS.citeste = (box, o) => { const pics = o.items.map((x) => x[1]);
+    rounds(box, o.items.slice(0, o.n || 8), (ask, [w, pic]) => { el("div", "k-read", w, ask); el("p", "k-q", "Citește cuvântul. Ce poză se potrivește?", ask);
+      const wrong = shuffle(pics.filter((p) => p !== pic)).slice(0, 2); return { answer: pic, wrong, explain: "Scrie " + w }; }); };
+
+  /* Put the syllables in order. opt: {items:[["ca-să", pic]]} */
+  SIMS.ordine = (box, o) => {
+    const ask = el("div", "k-ask", null, box); const built = el("div", "k-sent", null, box); const row = el("div", "k-choices", null, box); const out = div(box, "lx-out");
+    let list = shuffle(o.items), i = 0, score = 0;
+    const show = () => { ask.innerHTML = ""; built.innerHTML = ""; row.innerHTML = "";
+      if (i >= list.length) { out.textContent = "Gata! " + score + " din " + list.length + " din prima încercare."; say(out.textContent); const b = button(row, "Joacă din nou", true); b.addEventListener("click", () => { list = shuffle(o.items); i = 0; score = 0; show(); }); return; }
+      const [syl, pic] = list[i]; const parts = syl.split("-"); let k = 0, miss = false; out.textContent = "Atinge silabele în ordine, ca să faci un cuvânt.";
+      let order = shuffle(parts.map((p, j) => j)); if (parts.length > 1 && order.every((j, n) => j === n)) order = order.reverse();
+      order.forEach((j) => { const b = el("button", "k-wtile", parts[j], row); b.type = "button"; b.addEventListener("click", () => { if (b.disabled) return;
+        if (parts[j] === parts[k]) { b.disabled = true; b.classList.add("on"); el("span", "k-wtile on", parts[j], built); k++; if (k === parts.length) { if (!miss) score++; el("span", "k-pic big", pic, ask); out.textContent = "Bravo: " + parts.join(""); say(parts.join("")); setTimeout(() => { i++; show(); }, reduce ? 300 : 1500); } }
+        else { miss = true; b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 500); } }); }); };
+    show();
+  };
+
+  /* Harder sums without pictures: 3 numbers, hidden numbers, comparing two sums. opt: {max, carry} */
+  SIMS.provocare = (box, o) => { const max = o.max || 10, items = [];
+    const pair = () => { for (let t = 0; t < 200; t++) { const a = rnd(0, max), b = rnd(0, max); const ok = o.carry ? true : (max <= 10 || ((a % 10) + (b % 10) < 10)); if (a + b <= max && ok) return [a, b]; } return [1, 1]; };
+    for (let k = 0; k < 10; k++) items.push(k % 3);
+    rounds(box, items, (ask, kind) => {
+      if (kind === 0) { const [a, b] = pair(); const c = rnd(0, a + b); const r = a + b - c; el("div", "k-eq", a + " + " + b + " − " + c + " = ?", ask); return { answer: r, wrong: near(r, 0, max + 3), speak: a + " plus " + b + " minus " + c, explain: a + " + " + b + " = " + (a + b) + ", apoi minus " + c + " fac " + r }; }
+      if (kind === 1) { const [a, b] = pair(); const s = a + b; const minus = Math.random() < 0.5; if (minus) { el("div", "k-eq", "? − " + b + " = " + a, ask); el("p", "k-q", "Ce număr s-a ascuns?", ask); return { answer: s, wrong: near(s, 0, max + 3), speak: "Ce număr minus " + b + " fac " + a + "?", explain: a + " + " + b + " = " + s }; }
+        el("div", "k-eq", "? + " + b + " = " + s, ask); el("p", "k-q", "Ce număr s-a ascuns?", ask); return { answer: a, wrong: near(a, 0, max), speak: "Ce număr plus " + b + " fac " + s + "?", explain: s + " − " + b + " = " + a }; }
+      const [a, b] = pair(), [c, d] = pair(); const L = a + b, R = c + d; const sg = L < R ? "<" : L > R ? ">" : "=";
+      el("div", "k-eq", a + " + " + b + "  ?  " + c + " + " + d, ask); el("p", "k-q", "Unde e mai mult?", ask); return { answer: sg, wrong: ["<", ">", "="].filter((x) => x !== sg), speak: "Compară", explain: L + " și " + R }; }); };
+
   /* Count objects. opt: {max, pics} */
   SIMS.numara = (box, o) => { const P = o.pics || ["🍎", "⭐", "🐟", "🌸", "🎈"]; const items = []; for (let k = 0; k < 8; k++) items.push(rnd(o.min || 1, o.max || 10));
     rounds(box, items, (ask, n) => { const pic = P[rnd(0, P.length - 1)]; const g = el("div", "k-objs", null, ask); for (let k = 0; k < n; k++) el("span", null, pic, g); el("p", "k-q", "Câte sunt?", ask); return { answer: n, wrong: near(n, 0, (o.max || 10) + 3), speak: "Câte sunt?" }; }); };

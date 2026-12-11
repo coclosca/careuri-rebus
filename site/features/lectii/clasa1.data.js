@@ -858,6 +858,73 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "albină",
+        "🐝"
+       ],
+       [
+        "arici",
+        "🦔"
+       ],
+       [
+        "ananas",
+        "🍍"
+       ],
+       [
+        "ac",
+        "🪡"
+       ],
+       [
+        "apă",
+        "💧"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "lupă",
+        "🔍"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "A-na",
+        "👧"
+       ],
+       [
+        "a-vi-on",
+        "✈️"
+       ],
+       [
+        "a-ri-ci",
+        "🦔"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>A</b> și <b>a</b>.</p>",
@@ -871,9 +938,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul a?",
      "o": [
-      "✈️ avion",
-      "🧺 coș",
-      "💇 păr"
+      "avion",
+      "coș",
+      "păr"
      ],
      "c": 0,
      "e": "<b>avion</b> are a."
@@ -901,15 +968,15 @@ const LESSONS = {
      "e": "lupa: a se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Ana</b>?",
-     "say": "Cum scriem numele Ana? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ci · ri · a</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ci, ri, a?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "arici",
+      "ciria",
+      "ricia"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "a-ri-ci: arici."
     },
     {
      "q": "Câte silabe are cuvântul „avion”?",
@@ -1074,6 +1141,76 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "mama",
+        "👩"
+       ],
+       [
+        "măr",
+        "🍎"
+       ],
+       [
+        "melc",
+        "🐌"
+       ],
+       [
+        "morcov",
+        "🥕"
+       ],
+       [
+        "minge",
+        "⚽"
+       ],
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "ac",
+        "🪡"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Atinge silabele în ordine ca să faci cuvântul.</p>",
+     "opt": {
+      "items": [
+       [
+        "ma-ma",
+        "👩"
+       ],
+       [
+        "mor-cov",
+        "🥕"
+       ],
+       [
+        "mă-mă-li-gă",
+        "🌽"
+       ],
+       [
+        "lu-mi-nă",
+        "💡"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>M</b> și <b>m</b>.</p>",
@@ -1087,11 +1224,10 @@ const LESSONS = {
    "quiz": [
     {
      "q": "Care cuvânt începe cu sunetul m?",
-     "say": "Care cuvânt începe cu sunetul m? măr, câine sau soare?",
      "o": [
-      "🍎 măr",
-      "🐶 câine",
-      "🌞 soare"
+      "măr",
+      "nas",
+      "ac"
      ],
      "c": 0,
      "e": "<b>m</b>ăr începe cu m."
@@ -1119,15 +1255,15 @@ const LESSONS = {
      "e": "po<b>m</b>: m este ultimul sunet."
     },
     {
-     "q": "Cum scriem numele <b>Mara</b>?",
-     "say": "Cum scriem numele Mara? Cu M mare sau cu m mic?",
+     "q": "Pune silabele în ordine: <b>gă · li · mă · mă</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele gă, li, mă, mă?",
      "o": [
-      "cu M mare",
-      "cu m mic",
-      "cu A mare"
+      "mămăligă",
+      "gălimămă",
+      "mămăgăli"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "mă-mă-li-gă: mămăligă."
     },
     {
      "q": "Câte silabe are cuvântul „ma-ma”?",
@@ -1281,6 +1417,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "urs",
+        "🐻"
+       ],
+       [
+        "ou",
+        "🥚"
+       ],
+       [
+        "unu",
+        "1️⃣"
+       ],
+       [
+        "umbrelă",
+        "☂️"
+       ],
+       [
+        "ureche",
+        "👂"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "struguri",
+        "🍇"
+       ],
+       [
+        "fum",
+        "💨"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "albină",
+        "🐝"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "u-nu",
+        "1️⃣"
+       ],
+       [
+        "um-bre-lă",
+        "☂️"
+       ],
+       [
+        "u-re-che",
+        "👂"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>U</b> și <b>u</b>.</p>",
@@ -1294,9 +1505,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul u?",
      "o": [
-      "🐻 urs",
-      "👇 aici",
-      "🧀 brânză"
+      "urs",
+      "aici",
+      "brânză"
      ],
      "c": 0,
      "e": "<b>urs</b> are u."
@@ -1324,15 +1535,15 @@ const LESSONS = {
      "e": "tablou: u se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Ursu</b>?",
-     "say": "Cum scriem numele Ursu? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>che · re · u</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele che, re, u?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "ureche",
+      "chereu",
+      "recheu"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "u-re-che: ureche."
     },
     {
      "q": "Câte silabe are cuvântul „umbrelă”?",
@@ -1486,6 +1697,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "nas",
+        "👃"
+       ],
+       [
+        "nor",
+        "☁️"
+       ],
+       [
+        "nucă",
+        "🌰"
+       ],
+       [
+        "nod",
+        "🪢"
+       ],
+       [
+        "banană",
+        "🍌"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "pian",
+        "🎹"
+       ],
+       [
+        "ban",
+        "🪙"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "albină",
+        "🐝"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "nu-că",
+        "🌰"
+       ],
+       [
+        "lu-nă",
+        "🌙"
+       ],
+       [
+        "ba-na-nă",
+        "🍌"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>N</b> și <b>n</b>.</p>",
@@ -1499,9 +1785,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul n?",
      "o": [
-      "👃 nas",
-      "🍇 struguri",
-      "🚕 taxi"
+      "nas",
+      "struguri",
+      "taxi"
      ],
      "c": 0,
      "e": "<b>nas</b> are n."
@@ -1529,15 +1815,15 @@ const LESSONS = {
      "e": "pian: n se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Nora</b>?",
-     "say": "Cum scriem numele Nora? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>nă · na · ba</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele nă, na, ba?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "banană",
+      "nănaba",
+      "nanăba"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ba-na-nă: banană."
     },
     {
      "q": "Câte silabe are cuvântul „banană”?",
@@ -1691,6 +1977,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "iepure",
+        "🐇"
+       ],
+       [
+        "insulă",
+        "🏝️"
+       ],
+       [
+        "inimă",
+        "❤️"
+       ],
+       [
+        "iaurt",
+        "🥛"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "pin",
+        "🌲"
+       ],
+       [
+        "pui",
+        "🐥"
+       ],
+       [
+        "taxi",
+        "🚕"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "albină",
+        "🐝"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "i-ni-mă",
+        "❤️"
+       ],
+       [
+        "ie-pu-re",
+        "🐇"
+       ],
+       [
+        "pi-si-că",
+        "🐱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>I</b> și <b>i</b>.</p>",
@@ -1704,9 +2065,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul i?",
      "o": [
-      "🐇 iepure",
-      "🍬 jeleu",
-      "🐌 melc"
+      "iepure",
+      "jeleu",
+      "melc"
      ],
      "c": 0,
      "e": "<b>iepure</b> are i."
@@ -1734,15 +2095,15 @@ const LESSONS = {
      "e": "taxi: i se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Ioana</b>?",
-     "say": "Cum scriem numele Ioana? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>că · si · pi</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele că, si, pi?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "pisică",
+      "căsipi",
+      "sicăpi"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "pi-si-că: pisică."
     },
     {
      "q": "Câte silabe are cuvântul „iepure”?",
@@ -2260,6 +2621,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "elefant",
+        "🐘"
+       ],
+       [
+        "elicopter",
+        "🚁"
+       ],
+       [
+        "ecran",
+        "🖥️"
+       ],
+       [
+        "mere",
+        "🍎"
+       ],
+       [
+        "melc",
+        "🐌"
+       ],
+       [
+        "leu",
+        "🦁"
+       ],
+       [
+        "carte",
+        "📕"
+       ],
+       [
+        "lapte",
+        "🥛"
+       ],
+       [
+        "urs",
+        "🐻"
+       ],
+       [
+        "ou",
+        "🥚"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "e-le-fant",
+        "🐘"
+       ],
+       [
+        "car-te",
+        "📕"
+       ],
+       [
+        "lap-te",
+        "🥛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>E</b> și <b>e</b>.</p>",
@@ -2273,9 +2709,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul e?",
      "o": [
-      "🐘 elefant",
-      "✈️ avion",
-      "🪿 gâscă"
+      "elefant",
+      "avion",
+      "gâscă"
      ],
      "c": 0,
      "e": "<b>elefant</b> are e."
@@ -2303,15 +2739,15 @@ const LESSONS = {
      "e": "lapte: e se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Elena</b>?",
-     "say": "Cum scriem numele Elena? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>te · lap</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele te, lap?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "lapte",
+      "telap",
+      "telapp"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "lap-te: lapte."
     },
     {
      "q": "Câte silabe are cuvântul „elefant”?",
@@ -2465,6 +2901,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "roșie",
+        "🍅"
+       ],
+       [
+        "rac",
+        "🦀"
+       ],
+       [
+        "rachetă",
+        "🚀"
+       ],
+       [
+        "tren",
+        "🚂"
+       ],
+       [
+        "morcov",
+        "🥕"
+       ],
+       [
+        "zar",
+        "🎲"
+       ],
+       [
+        "nor",
+        "☁️"
+       ],
+       [
+        "nas",
+        "👃"
+       ],
+       [
+        "nucă",
+        "🌰"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "Ra-du",
+        "👦"
+       ],
+       [
+        "ra-ță",
+        "🦆"
+       ],
+       [
+        "ra-che-tă",
+        "🚀"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>R</b> și <b>r</b>.</p>",
@@ -2478,9 +2989,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul r?",
      "o": [
-      "🦆 rață",
-      "🪢 nod",
-      "🛌 pijama"
+      "rață",
+      "nod",
+      "pijama"
      ],
      "c": 0,
      "e": "<b>rață</b> are r."
@@ -2508,15 +3019,15 @@ const LESSONS = {
      "e": "nor: r se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Radu</b>?",
-     "say": "Cum scriem numele Radu? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>tă · che · ra</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele tă, che, ra?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "rachetă",
+      "tăchera",
+      "chetăra"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ra-che-tă: rachetă."
     },
     {
      "q": "Câte silabe are cuvântul „rachetă”?",
@@ -2670,6 +3181,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "ou",
+        "🥚"
+       ],
+       [
+        "oaie",
+        "🐑"
+       ],
+       [
+        "ochelari",
+        "👓"
+       ],
+       [
+        "om",
+        "🧍"
+       ],
+       [
+        "os",
+        "🦴"
+       ],
+       [
+        "nor",
+        "☁️"
+       ],
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "radio",
+        "📻"
+       ],
+       [
+        "iepure",
+        "🐇"
+       ],
+       [
+        "insulă",
+        "🏝️"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "o-chi",
+        "👁️"
+       ],
+       [
+        "oa-ie",
+        "🐑"
+       ],
+       [
+        "o-che-la-ri",
+        "👓"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>O</b> și <b>o</b>.</p>",
@@ -2683,9 +3269,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul o?",
      "o": [
-      "🥚 ou",
-      "🧅 ceapă",
-      "1️⃣ unu"
+      "ou",
+      "ceapă",
+      "unu"
      ],
      "c": 0,
      "e": "<b>ou</b> are o."
@@ -2713,15 +3299,15 @@ const LESSONS = {
      "e": "zero: o se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Oana</b>?",
-     "say": "Cum scriem numele Oana? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ri · la · che · o</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ri, la, che, o?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "ochelari",
+      "rilacheo",
+      "chelario"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "o-che-la-ri: ochelari."
     },
     {
      "q": "Câte silabe are cuvântul „ochelari”?",
@@ -2878,6 +3464,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "casă",
+        "🏠"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "cană",
+        "☕"
+       ],
+       [
+        "carte",
+        "📕"
+       ],
+       [
+        "cub",
+        "🧊"
+       ],
+       [
+        "vacă",
+        "🐄"
+       ],
+       [
+        "rac",
+        "🦀"
+       ],
+       [
+        "ac",
+        "🪡"
+       ],
+       [
+        "elefant",
+        "🐘"
+       ],
+       [
+        "elicopter",
+        "🚁"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ca-să",
+        "🏠"
+       ],
+       [
+        "va-că",
+        "🐄"
+       ],
+       [
+        "cu-lori",
+        "🎨"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>C</b> și <b>c</b>.</p>",
@@ -2891,9 +3552,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul c?",
      "o": [
-      "🏠 casă",
-      "🏝️ insulă",
-      "⬅️ stânga"
+      "casă",
+      "insulă",
+      "stânga"
      ],
      "c": 0,
      "e": "<b>casă</b> are c."
@@ -2921,15 +3582,15 @@ const LESSONS = {
      "e": "lac: c se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Carmen</b>?",
-     "say": "Cum scriem numele Carmen? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>lori · cu</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele lori, cu?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "culori",
+      "loricu",
+      "loricuu"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "cu-lori: culori."
     },
     {
      "q": "Câte silabe are cuvântul „casă”?",
@@ -3072,6 +3733,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "mână",
+        "✋"
+       ],
+       [
+        "casă",
+        "🏠"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "apă",
+        "💧"
+       ],
+       [
+        "măr",
+        "🍎"
+       ],
+       [
+        "păr",
+        "💇"
+       ],
+       [
+        "roșie",
+        "🍅"
+       ],
+       [
+        "rac",
+        "🦀"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ca-să",
+        "🏠"
+       ],
+       [
+        "lu-nă",
+        "🌙"
+       ],
+       [
+        "a-pă",
+        "💧"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Ă</b> și <b>ă</b>.</p>",
@@ -3085,9 +3821,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt are sunetul ă?",
      "o": [
-      "🦆 rață",
-      "🌋 lavă",
-      "🌰 nucă"
+      "rață",
+      "lavă",
+      "nucă"
      ],
      "c": 0,
      "e": "<b>rață</b> are ă."
@@ -3115,6 +3851,17 @@ const LESSONS = {
      "e": "apă: ă se aude la sfârșit."
     },
     {
+     "q": "Pune silabele în ordine: <b>pă · a</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele pă, a?",
+     "o": [
+      "apă",
+      "păa",
+      "păaa"
+     ],
+     "c": 0,
+     "e": "a-pă: apă."
+    },
+    {
      "q": "Câte silabe are cuvântul „casă”?",
      "say": "Câte silabe are cuvântul casă?",
      "o": [
@@ -3124,17 +3871,6 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "ca-să: 2 silabe. Bate din palme!"
-    },
-    {
-     "q": "Care este litera mare pentru <b>ă</b>?",
-     "say": "Care este litera mare pentru ă?",
-     "o": [
-      "Ă",
-      "A",
-      "M"
-     ],
-     "c": 0,
-     "e": "ă mic, Ă mare."
     }
    ]
   },
@@ -3277,6 +4013,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "lună",
+        "🌙"
+       ],
+       [
+        "lămâie",
+        "🍋"
+       ],
+       [
+        "lalea",
+        "🌷"
+       ],
+       [
+        "leu",
+        "🦁"
+       ],
+       [
+        "cal",
+        "🐎"
+       ],
+       [
+        "melc",
+        "🐌"
+       ],
+       [
+        "fluture",
+        "🦋"
+       ],
+       [
+        "ou",
+        "🥚"
+       ],
+       [
+        "oaie",
+        "🐑"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "la-lea",
+        "🌷"
+       ],
+       [
+        "lu-nă",
+        "🌙"
+       ],
+       [
+        "lă-mâ-ie",
+        "🍋"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>L</b> și <b>l</b>.</p>",
@@ -3290,9 +4101,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul l?",
      "o": [
-      "🐺 lup",
-      "🧅 ceapă",
-      "🐱 pisică"
+      "lup",
+      "ceapă",
+      "pisică"
      ],
      "c": 0,
      "e": "<b>lup</b> are l."
@@ -3320,15 +4131,15 @@ const LESSONS = {
      "e": "fotbal: l se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Luca</b>?",
-     "say": "Cum scriem numele Luca? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ie · mâ · lă</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ie, mâ, lă?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "lămâie",
+      "iemâlă",
+      "mâielă"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "lă-mâ-ie: lămâie."
     },
     {
      "q": "Câte silabe are cuvântul „lămâie”?",
@@ -3509,6 +4320,17 @@ const LESSONS = {
       "op": "+",
       "n": 10
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -3546,26 +4368,26 @@ const LESSONS = {
      "e": "Când aduni 0, numărul rămâne același."
     },
     {
-     "q": "Care adunare are același rezultat ca <b>3 + 5</b>?",
-     "say": "Care adunare are același rezultat ca 3 plus 5?",
+     "q": "2 + 8 − 2 = ?",
      "o": [
-      "5 + 3",
-      "3 + 3",
-      "5 + 5"
+      "8",
+      "9",
+      "11"
      ],
      "c": 0,
-     "e": "Schimbăm locul termenilor: suma rămâne 8."
+     "e": "2 + 8 = 10, apoi 10 − 2 = 8.",
+     "say": "2 plus 8 minus 2 fac?"
     },
     {
-     "q": "Mihai vede un tren cu 2 vagoane de clasa întâi și 8 de clasa a doua. Câte vagoane are trenul?",
-     "say": "Mihai vede un tren cu 2 vagoane de clasa întâi și 8 vagoane de clasa a doua. Câte vagoane are trenul?",
+     "q": "? − 2 = 6",
      "o": [
-      "10",
-      "6",
-      "8"
+      "8",
+      "18",
+      "10"
      ],
      "c": 0,
-     "e": "2 + 8 = 10 vagoane."
+     "e": "Numărul ascuns: 6 + 2 = 8.",
+     "say": "Ce număr minus 2 fac 6?"
     }
    ]
   },
@@ -3606,6 +4428,28 @@ const LESSONS = {
      "opt": {
       "mode": "sub10"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -3640,24 +4484,26 @@ const LESSONS = {
      "e": "Scazi nimic: rămâne 5."
     },
     {
-     "q": "8 − 8 = ?",
+     "q": "0 + 3 − 1 = ?",
      "o": [
-      "0",
-      "8",
-      "16"
+      "2",
+      "1",
+      "3"
      ],
      "c": 0,
-     "e": "Iei tot: rămâne 0."
+     "e": "0 + 3 = 3, apoi 3 − 1 = 2.",
+     "say": "0 plus 3 minus 1 fac?"
     },
     {
-     "q": "Ana are 9 creioane și dă 2. Câte îi rămân?",
+     "q": "? − 0 = 10",
      "o": [
-      "7",
-      "11",
-      "6"
+      "10",
+      "0",
+      "11"
      ],
      "c": 0,
-     "e": "9 − 2 = 7."
+     "e": "Numărul ascuns: 10 + 0 = 10.",
+     "say": "Ce număr minus 0 fac 10?"
     }
    ]
   },
@@ -3684,6 +4530,28 @@ const LESSONS = {
      "opt": {
       "mode": "unk"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -3718,24 +4586,26 @@ const LESSONS = {
      "e": "8 − 3 = 5."
     },
     {
-     "q": "? + 0 = 7",
+     "q": "2 + 0 − 0 = ?",
      "o": [
-      "7",
+      "2",
       "0",
-      "70"
+      "5"
      ],
      "c": 0,
-     "e": "7 + 0 = 7."
+     "e": "2 + 0 = 2, apoi 2 − 0 = 2.",
+     "say": "2 plus 0 minus 0 fac?"
     },
     {
-     "q": "10 − ? = 10",
+     "q": "? − 7 = 2",
      "o": [
-      "0",
+      "9",
       "10",
-      "1"
+      "6"
      ],
      "c": 0,
-     "e": "Scazi 0, rămâne 10."
+     "e": "Numărul ascuns: 2 + 7 = 9.",
+     "say": "Ce număr minus 7 fac 2?"
     }
    ]
   },
@@ -3808,6 +4678,28 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 10,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -3841,23 +4733,26 @@ const LESSONS = {
      "e": "În total = punem împreună."
     },
     {
-     "q": "Cuvântul „rămân” ne spune de obicei să:",
+     "q": "1 + 9 − 3 = ?",
      "o": [
-      "scădem",
-      "adunăm"
+      "7",
+      "8",
+      "10"
      ],
      "c": 0,
-     "e": "Ce rămâne după ce iei."
+     "e": "1 + 9 = 10, apoi 10 − 3 = 7.",
+     "say": "1 plus 9 minus 3 fac?"
     },
     {
-     "q": "3 pisici și 3 pisici. Câte pisici sunt?",
+     "q": "? − 5 = 0",
      "o": [
-      "6",
-      "0",
-      "3"
+      "5",
+      "7",
+      "15"
      ],
      "c": 0,
-     "e": "3 + 3 = 6."
+     "e": "Numărul ascuns: 0 + 5 = 5.",
+     "say": "Ce număr minus 5 fac 0?"
     }
    ]
   },
@@ -4040,15 +4935,86 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "ceas",
+        "⌚"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "cerb",
+        "🦌"
+       ],
+       [
+        "cerc",
+        "⭕"
+       ],
+       [
+        "ceașcă",
+        "☕"
+       ],
+       [
+        "dulce",
+        "🍬"
+       ],
+       [
+        "rece",
+        "🧊"
+       ],
+       [
+        "pace",
+        "🕊️"
+       ],
+       [
+        "casă",
+        "🏠"
+       ],
+       [
+        "cal",
+        "🐎"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "cea-pă",
+        "🧅"
+       ],
+       [
+        "dul-ce",
+        "🍬"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul ce?",
      "o": [
-      "⌚ ceas",
-      "🐕 câine",
-      "🌋 lavă"
+      "ceas",
+      "câine",
+      "lavă"
      ],
      "c": 0,
      "e": "<b>ceas</b> are ce."
@@ -4086,15 +5052,15 @@ const LESSONS = {
      "e": "Se scrie <b>ceas</b>."
     },
     {
-     "q": "Cum scriem numele <b>Cezar</b>?",
-     "say": "Cum scriem numele Cezar? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ce · dul</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ce, dul?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "dulce",
+      "cedul",
+      "cedull"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "dul-ce: dulce."
     }
    ]
   },
@@ -4237,6 +5203,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "tren",
+        "🚂"
+       ],
+       [
+        "tobă",
+        "🥁"
+       ],
+       [
+        "telefon",
+        "📱"
+       ],
+       [
+        "tigru",
+        "🐯"
+       ],
+       [
+        "tort",
+        "🎂"
+       ],
+       [
+        "pat",
+        "🛏️"
+       ],
+       [
+        "cort",
+        "⛺"
+       ],
+       [
+        "cartof",
+        "🥔"
+       ],
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "mână",
+        "✋"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "to-bă",
+        "🥁"
+       ],
+       [
+        "ti-gru",
+        "🐯"
+       ],
+       [
+        "te-le-fon",
+        "📱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>T</b> și <b>t</b>.</p>",
@@ -4250,9 +5291,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul t?",
      "o": [
-      "🚂 tren",
-      "👃 nas",
-      "🎷 saxofon"
+      "tren",
+      "nas",
+      "saxofon"
      ],
      "c": 0,
      "e": "<b>tren</b> are t."
@@ -4280,15 +5321,15 @@ const LESSONS = {
      "e": "cort: t se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Tudor</b>?",
-     "say": "Cum scriem numele Tudor? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>fon · le · te</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele fon, le, te?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "telefon",
+      "fonlete",
+      "lefonte"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "te-le-fon: telefon."
     },
     {
      "q": "Câte silabe are cuvântul „telefon”?",
@@ -4442,6 +5483,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "soare",
+        "☀️"
+       ],
+       [
+        "sanie",
+        "🛷"
+       ],
+       [
+        "sare",
+        "🧂"
+       ],
+       [
+        "suc",
+        "🧃"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "castel",
+        "🏰"
+       ],
+       [
+        "nas",
+        "👃"
+       ],
+       [
+        "os",
+        "🦴"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "lună",
+        "🌙"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "soa-re",
+        "☀️"
+       ],
+       [
+        "sa-ni-e",
+        "🛷"
+       ],
+       [
+        "pi-si-că",
+        "🐱"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>S</b> și <b>s</b>.</p>",
@@ -4455,9 +5571,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul s?",
      "o": [
-      "☀️ soare",
-      "🌽 porumb",
-      "🐌 melc"
+      "soare",
+      "porumb",
+      "melc"
      ],
      "c": 0,
      "e": "<b>soare</b> are s."
@@ -4485,15 +5601,15 @@ const LESSONS = {
      "e": "os: s se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Sara</b>?",
-     "say": "Cum scriem numele Sara? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>că · si · pi</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele că, si, pi?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "pisică",
+      "căsipi",
+      "sicăpi"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "pi-si-că: pisică."
     },
     {
      "q": "Câte silabe are cuvântul „pisică”?",
@@ -4615,6 +5731,28 @@ const LESSONS = {
      "opt": {
       "mode": "add31"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -4649,24 +5787,26 @@ const LESSONS = {
      "e": "4 + 3 = 7, deci 17."
     },
     {
-     "q": "20 + 8 = ?",
+     "q": "23 + 2 − 17 = ?",
      "o": [
-      "28",
+      "8",
       "10",
-      "82"
+      "6"
      ],
      "c": 0,
-     "e": "2 zeci și 8 unități."
+     "e": "23 + 2 = 25, apoi 25 − 17 = 8.",
+     "say": "23 plus 2 minus 17 fac?"
     },
     {
-     "q": "25 + 2 = ?",
+     "q": "? − 0 = 22",
      "o": [
-      "27",
-      "45",
-      "23"
+      "22",
+      "32",
+      "20"
      ],
      "c": 0,
-     "e": "5 + 2 = 7, deci 27."
+     "e": "Numărul ascuns: 22 + 0 = 22.",
+     "say": "Ce număr minus 0 fac 22?"
     }
    ]
   },
@@ -4692,6 +5832,28 @@ const LESSONS = {
      "opt": {
       "mode": "sub31"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -4726,24 +5888,26 @@ const LESSONS = {
      "e": "6 − 6 = 0, deci 10."
     },
     {
-     "q": "31 − 1 = ?",
+     "q": "20 + 9 − 10 = ?",
      "o": [
-      "30",
-      "32",
-      "21"
+      "19",
+      "20",
+      "29"
      ],
      "c": 0,
-     "e": "1 − 1 = 0, deci 30."
+     "e": "20 + 9 = 29, apoi 29 − 10 = 19.",
+     "say": "20 plus 9 minus 10 fac?"
     },
     {
-     "q": "25 − 3 = ?",
+     "q": "? − 1 = 26",
      "o": [
-      "22",
-      "28",
-      "23"
+      "27",
+      "29",
+      "30"
      ],
      "c": 0,
-     "e": "5 − 3 = 2, deci 22."
+     "e": "Numărul ascuns: 26 + 1 = 27.",
+     "say": "Ce număr minus 1 fac 26?"
     }
    ]
   },
@@ -4807,6 +5971,28 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 31,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -4841,23 +6027,26 @@ const LESSONS = {
      "e": "Proba adunării este scăderea."
     },
     {
-     "q": "Scăderea o verificăm cu:",
+     "q": "1 + 7 − 7 = ?",
      "o": [
-      "adunarea",
-      "scăderea",
-      "împărțirea"
+      "1",
+      "2",
+      "3"
      ],
      "c": 0,
-     "e": "Proba scăderii este adunarea."
+     "e": "1 + 7 = 8, apoi 8 − 7 = 1.",
+     "say": "1 plus 7 minus 7 fac?"
     },
     {
-     "q": "Ana a scris 6 + 3 = 8. Proba 8 − 3 = 5 nu dă 6. Ana a greșit?",
+     "q": "? − 0 = 25",
      "o": [
-      "da",
-      "nu"
+      "25",
+      "27",
+      "15"
      ],
      "c": 0,
-     "e": "6 + 3 = 9, nu 8."
+     "e": "Numărul ascuns: 25 + 0 = 25.",
+     "say": "Ce număr minus 0 fac 25?"
     }
    ]
   },
@@ -5000,6 +6189,77 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ],
+       [
+        "pește",
+        "🐟"
+       ],
+       [
+        "pantof",
+        "👞"
+       ],
+       [
+        "păpușă",
+        "🪆"
+       ],
+       [
+        "ceapă",
+        "🧅"
+       ],
+       [
+        "lup",
+        "🐺"
+       ],
+       [
+        "țap",
+        "🐐"
+       ],
+       [
+        "ceas",
+        "⌚"
+       ],
+       [
+        "cerb",
+        "🦌"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "pan-tof",
+        "👞"
+       ],
+       [
+        "pă-pu-șă",
+        "🪆"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>P</b> și <b>p</b>.</p>",
@@ -5013,9 +6273,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul p?",
      "o": [
-      "🌳 pom",
-      "🌙 lună",
-      "🦓 zebră"
+      "pom",
+      "lună",
+      "zebră"
      ],
      "c": 0,
      "e": "<b>pom</b> are p."
@@ -5043,15 +6303,15 @@ const LESSONS = {
      "e": "țap: p se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Paul</b>?",
-     "say": "Cum scriem numele Paul? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>șă · pu · pă</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele șă, pu, pă?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "păpușă",
+      "șăpupă",
+      "pușăpă"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "pă-pu-șă: păpușă."
     },
     {
      "q": "Câte silabe are cuvântul „păpușă”?",
@@ -5200,6 +6460,85 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "vapor",
+        "🛳️"
+       ],
+       [
+        "vacă",
+        "🐄"
+       ],
+       [
+        "vulpe",
+        "🦊"
+       ],
+       [
+        "vioară",
+        "🎻"
+       ],
+       [
+        "val",
+        "🌊"
+       ],
+       [
+        "avion",
+        "✈️"
+       ],
+       [
+        "lavă",
+        "🌋"
+       ],
+       [
+        "morcov",
+        "🥕"
+       ],
+       [
+        "tren",
+        "🚂"
+       ],
+       [
+        "tobă",
+        "🥁"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "va-că",
+        "🐄"
+       ],
+       [
+        "vul-pe",
+        "🦊"
+       ],
+       [
+        "va-por",
+        "🛳️"
+       ],
+       [
+        "vi-oa-ră",
+        "🎻"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>V</b> și <b>v</b>.</p>",
@@ -5213,9 +6552,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul v?",
      "o": [
-      "🛳️ vapor",
-      "🐹 hamster",
-      "🚲 bicicletă"
+      "vapor",
+      "hamster",
+      "bicicletă"
      ],
      "c": 0,
      "e": "<b>vapor</b> are v."
@@ -5243,15 +6582,15 @@ const LESSONS = {
      "e": "morcov: v se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Vlad</b>?",
-     "say": "Cum scriem numele Vlad? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ră · oa · vi</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ră, oa, vi?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "vioară",
+      "răoavi",
+      "oarăvi"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "vi-oa-ră: vioară."
     },
     {
      "q": "Câte silabe are cuvântul „vioară”?",
@@ -5445,15 +6784,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "cireșe",
+        "🍒"
+       ],
+       [
+        "ciupercă",
+        "🍄"
+       ],
+       [
+        "ciocan",
+        "🔨"
+       ],
+       [
+        "ciorap",
+        "🧦"
+       ],
+       [
+        "ciocolată",
+        "🍫"
+       ],
+       [
+        "cinci",
+        "5️⃣"
+       ],
+       [
+        "arici",
+        "🦔"
+       ],
+       [
+        "aici",
+        "👇"
+       ],
+       [
+        "soare",
+        "☀️"
+       ],
+       [
+        "sanie",
+        "🛷"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ci-re-șe",
+        "🍒"
+       ],
+       [
+        "a-ri-ci",
+        "🦔"
+       ],
+       [
+        "cin-ci",
+        "5️⃣"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul ci?",
      "o": [
-      "🍒 cireșe",
-      "📶 Wi-Fi",
-      "💨 fum"
+      "cireșe",
+      "Wi-Fi",
+      "fum"
      ],
      "c": 0,
      "e": "<b>cireșe</b> are ci."
@@ -5491,15 +6905,15 @@ const LESSONS = {
      "e": "Se scrie <b>cireșe</b>."
     },
     {
-     "q": "Cum scriem numele <b>Ciprian</b>?",
-     "say": "Cum scriem numele Ciprian? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ci · cin</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ci, cin?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "cinci",
+      "cicin",
+      "cicinn"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "cin-ci: cinci."
     }
    ]
   },
@@ -6028,6 +7442,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "delfin",
+        "🐬"
+       ],
+       [
+        "dovleac",
+        "🎃"
+       ],
+       [
+        "dinte",
+        "🦷"
+       ],
+       [
+        "dulap",
+        "🗄️"
+       ],
+       [
+        "radio",
+        "📻"
+       ],
+       [
+        "cadou",
+        "🎁"
+       ],
+       [
+        "pod",
+        "🌉"
+       ],
+       [
+        "nod",
+        "🪢"
+       ],
+       [
+        "pom",
+        "🌳"
+       ],
+       [
+        "pisică",
+        "🐱"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "del-fin",
+        "🐬"
+       ],
+       [
+        "ca-dou",
+        "🎁"
+       ],
+       [
+        "dov-leac",
+        "🎃"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>D</b> și <b>d</b>.</p>",
@@ -6041,9 +7530,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul d?",
      "o": [
-      "🐬 delfin",
-      "🐸 broască",
-      "🚲 bicicletă"
+      "delfin",
+      "broască",
+      "bicicletă"
      ],
      "c": 0,
      "e": "<b>delfin</b> are d."
@@ -6071,15 +7560,15 @@ const LESSONS = {
      "e": "nod: d se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Dan</b>?",
-     "say": "Cum scriem numele Dan? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>leac · dov</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele leac, dov?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "dovleac",
+      "leacdov",
+      "leacdovv"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "dov-leac: dovleac."
     },
     {
      "q": "Câte silabe are cuvântul „cadou”?",
@@ -6233,6 +7722,85 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "șarpe",
+        "🐍"
+       ],
+       [
+        "șoarece",
+        "🐭"
+       ],
+       [
+        "șosete",
+        "🧦"
+       ],
+       [
+        "șurub",
+        "🔩"
+       ],
+       [
+        "pește",
+        "🐟"
+       ],
+       [
+        "ușă",
+        "🚪"
+       ],
+       [
+        "coș",
+        "🧺"
+       ],
+       [
+        "cocoș",
+        "🐓"
+       ],
+       [
+        "vapor",
+        "🛳️"
+       ],
+       [
+        "vacă",
+        "🐄"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "șar-pe",
+        "🐍"
+       ],
+       [
+        "u-șă",
+        "🚪"
+       ],
+       [
+        "co-coș",
+        "🐓"
+       ],
+       [
+        "șoa-re-ce",
+        "🐭"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Ș</b> și <b>ș</b>.</p>",
@@ -6246,9 +7814,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul ș?",
      "o": [
-      "🐍 șarpe",
-      "👃 nas",
-      "👂 ureche"
+      "șarpe",
+      "nas",
+      "ureche"
      ],
      "c": 0,
      "e": "<b>șarpe</b> are ș."
@@ -6276,15 +7844,15 @@ const LESSONS = {
      "e": "cocoș: ș se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Șerban</b>?",
-     "say": "Cum scriem numele Șerban? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ce · re · șoa</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ce, re, șoa?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "șoarece",
+      "cereșoa",
+      "receșoa"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "șoa-re-ce: șoarece."
     },
     {
      "q": "Câte silabe are cuvântul „șoarece”?",
@@ -6404,6 +7972,58 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "înghețată",
+        "🍦"
+       ],
+       [
+        "înger",
+        "👼"
+       ],
+       [
+        "înot",
+        "🏊"
+       ],
+       [
+        "împărat",
+        "🤴"
+       ],
+       [
+        "închis",
+        "🔒"
+       ],
+       [
+        "întuneric",
+        "🌑"
+       ],
+       [
+        "cireșe",
+        "🍒"
+       ],
+       [
+        "ciupercă",
+        "🍄"
+       ],
+       [
+        "ciocan",
+        "🔨"
+       ],
+       [
+        "ciorap",
+        "🧦"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Î</b> și <b>î</b>.</p>",
@@ -6427,9 +8047,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul î?",
      "o": [
-      "🍦 înghețată",
-      "🏠 casă",
-      "☂️ umbrelă"
+      "înghețată",
+      "casă",
+      "umbrelă"
      ],
      "c": 0,
      "e": "<b>înghețată</b> are î."
@@ -6445,6 +8065,17 @@ const LESSONS = {
      "e": "Se scrie <b>înger</b>."
     },
     {
+     "q": "Pune silabele în ordine: <b>tă · ța · ghe · în</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele tă, ța, ghe, în?",
+     "o": [
+      "înghețată",
+      "tățagheîn",
+      "ghețatăîn"
+     ],
+     "c": 0,
+     "e": "în-ghe-ța-tă: înghețată."
+    },
+    {
      "q": "Câte silabe are cuvântul „înghețată”?",
      "say": "Câte silabe are cuvântul înghețată?",
      "o": [
@@ -6454,17 +8085,6 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "în-ghe-ța-tă: 4 silabe. Bate din palme!"
-    },
-    {
-     "q": "Care este litera mare pentru <b>î</b>?",
-     "say": "Care este litera mare pentru î?",
-     "o": [
-      "Î",
-      "A",
-      "M"
-     ],
-     "c": 0,
-     "e": "î mic, Î mare."
     }
    ]
   },
@@ -6573,6 +8193,58 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "mână",
+        "✋"
+       ],
+       [
+        "câine",
+        "🐕"
+       ],
+       [
+        "pâine",
+        "🍞"
+       ],
+       [
+        "lână",
+        "🧶"
+       ],
+       [
+        "fântână",
+        "⛲"
+       ],
+       [
+        "stânga",
+        "⬅️"
+       ],
+       [
+        "delfin",
+        "🐬"
+       ],
+       [
+        "dovleac",
+        "🎃"
+       ],
+       [
+        "dinte",
+        "🦷"
+       ],
+       [
+        "dulap",
+        "🗄️"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Â</b> și <b>â</b>.</p>",
@@ -6596,9 +8268,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt are sunetul â?",
      "o": [
-      "✋ mână",
-      "🐓 cocoș",
-      "🥊 box"
+      "mână",
+      "cocoș",
+      "box"
      ],
      "c": 0,
      "e": "<b>mână</b> are â."
@@ -6614,6 +8286,17 @@ const LESSONS = {
      "e": "Se scrie <b>lână</b>."
     },
     {
+     "q": "Pune silabele în ordine: <b>nă · tâ · fân</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele nă, tâ, fân?",
+     "o": [
+      "fântână",
+      "nătâfân",
+      "tânăfân"
+     ],
+     "c": 0,
+     "e": "fân-tâ-nă: fântână."
+    },
+    {
      "q": "Câte silabe are cuvântul „fântână”?",
      "say": "Câte silabe are cuvântul fântână?",
      "o": [
@@ -6623,17 +8306,6 @@ const LESSONS = {
      ],
      "c": 0,
      "e": "fân-tâ-nă: 3 silabe. Bate din palme!"
-    },
-    {
-     "q": "Care este litera mare pentru <b>â</b>?",
-     "say": "Care este litera mare pentru â?",
-     "o": [
-      "Â",
-      "A",
-      "M"
-     ],
-     "c": 0,
-     "e": "â mic, Â mare."
     }
    ]
   },
@@ -6776,6 +8448,85 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "balon",
+        "🎈"
+       ],
+       [
+        "banană",
+        "🍌"
+       ],
+       [
+        "broască",
+        "🐸"
+       ],
+       [
+        "buburuză",
+        "🐞"
+       ],
+       [
+        "bicicletă",
+        "🚲"
+       ],
+       [
+        "zebră",
+        "🦓"
+       ],
+       [
+        "albină",
+        "🐝"
+       ],
+       [
+        "porumb",
+        "🌽"
+       ],
+       [
+        "șarpe",
+        "🐍"
+       ],
+       [
+        "șoarece",
+        "🐭"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ba-lon",
+        "🎈"
+       ],
+       [
+        "al-bi-nă",
+        "🐝"
+       ],
+       [
+        "ba-na-nă",
+        "🍌"
+       ],
+       [
+        "bu-bu-ru-ză",
+        "🐞"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>B</b> și <b>b</b>.</p>",
@@ -6789,9 +8540,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul b?",
      "o": [
-      "🎈 balon",
-      "📕 carte",
-      "🦋 fluture"
+      "balon",
+      "carte",
+      "fluture"
      ],
      "c": 0,
      "e": "<b>balon</b> are b."
@@ -6819,15 +8570,15 @@ const LESSONS = {
      "e": "cub: b se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Bianca</b>?",
-     "say": "Cum scriem numele Bianca? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ză · ru · bu · bu</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ză, ru, bu, bu?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "buburuză",
+      "zărububu",
+      "buruzăbu"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "bu-bu-ru-ză: buburuză."
     },
     {
      "q": "Câte silabe are cuvântul „buburuză”?",
@@ -6983,6 +8734,28 @@ const LESSONS = {
      "opt": {
       "mode": "add100"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -7017,24 +8790,26 @@ const LESSONS = {
      "e": "1 + 8 = 9."
     },
     {
-     "q": "24 + 13 = ?",
+     "q": "31 + 60 − 4 = ?",
      "o": [
-      "37",
-      "73",
-      "38"
+      "87",
+      "88",
+      "77"
      ],
      "c": 0,
-     "e": "3 zeci și 7 unități."
+     "e": "31 + 60 = 91, apoi 91 − 4 = 87.",
+     "say": "31 plus 60 minus 4 fac?"
     },
     {
-     "q": "50 + 50 = ?",
+     "q": "? − 2 = 15",
      "o": [
-      "100",
-      "55",
-      "10"
+      "17",
+      "16",
+      "19"
      ],
      "c": 0,
-     "e": "10 zeci."
+     "e": "Numărul ascuns: 15 + 2 = 17.",
+     "say": "Ce număr minus 2 fac 15?"
     }
    ]
   },
@@ -7060,6 +8835,28 @@ const LESSONS = {
      "opt": {
       "mode": "sub100"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -7094,24 +8891,26 @@ const LESSONS = {
      "e": "7 − 7 = 0."
     },
     {
-     "q": "99 − 11 = ?",
+     "q": "4 + 0 − 2 = ?",
      "o": [
-      "88",
-      "100",
-      "98"
+      "2",
+      "0",
+      "3"
      ],
      "c": 0,
-     "e": "8 zeci și 8 unități."
+     "e": "4 + 0 = 4, apoi 4 − 2 = 2.",
+     "say": "4 plus 0 minus 2 fac?"
     },
     {
-     "q": "46 − 3 = ?",
+     "q": "? − 54 = 1",
      "o": [
-      "43",
-      "49",
-      "16"
+      "55",
+      "65",
+      "45"
      ],
      "c": 0,
-     "e": "6 − 3 = 3."
+     "e": "Numărul ascuns: 1 + 54 = 55.",
+     "say": "Ce număr minus 54 fac 1?"
     }
    ]
   },
@@ -7174,6 +8973,28 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": false
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -7208,24 +9029,26 @@ const LESSONS = {
      "e": "Două socoteli."
     },
     {
-     "q": "6 + 6 − 5 = ?",
+     "q": "38 + 0 − 27 = ?",
      "o": [
-      "7",
-      "17",
-      "1"
+      "11",
+      "1",
+      "13"
      ],
      "c": 0,
-     "e": "12 − 5 = 7."
+     "e": "38 + 0 = 38, apoi 38 − 27 = 11.",
+     "say": "38 plus 0 minus 27 fac?"
     },
     {
-     "q": "8 − 4 + 5 = ?",
+     "q": "? − 61 = 21",
      "o": [
-      "9",
-      "17",
-      "1"
+      "82",
+      "72",
+      "85"
      ],
      "c": 0,
-     "e": "4 + 5 = 9."
+     "e": "Numărul ascuns: 21 + 61 = 82.",
+     "say": "Ce număr minus 61 fac 21?"
     }
    ]
   },
@@ -7364,6 +9187,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "jucărie",
+        "🧸"
+       ],
+       [
+        "joc",
+        "🎮"
+       ],
+       [
+        "jaguar",
+        "🐆"
+       ],
+       [
+        "jeleu",
+        "🍬"
+       ],
+       [
+        "pijama",
+        "🛌"
+       ],
+       [
+        "ruj",
+        "💄"
+       ],
+       [
+        "vârtej",
+        "🌀"
+       ],
+       [
+        "înghețată",
+        "🍦"
+       ],
+       [
+        "înger",
+        "👼"
+       ],
+       [
+        "înot",
+        "🏊"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ja-guar",
+        "🐆"
+       ],
+       [
+        "pi-ja-ma",
+        "🛌"
+       ],
+       [
+        "ju-că-ri-e",
+        "🧸"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>J</b> și <b>j</b>.</p>",
@@ -7377,9 +9275,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul j?",
      "o": [
-      "🧸 jucărie",
-      "👞 pantof",
-      "🐌 melc"
+      "jucărie",
+      "pantof",
+      "melc"
      ],
      "c": 0,
      "e": "<b>jucărie</b> are j."
@@ -7407,15 +9305,15 @@ const LESSONS = {
      "e": "vârtej: j se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Jana</b>?",
-     "say": "Cum scriem numele Jana? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>e · ri · că · ju</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele e, ri, că, ju?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "jucărie",
+      "ericăju",
+      "cărieju"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ju-că-ri-e: jucărie."
     },
     {
      "q": "Câte silabe are cuvântul „jucărie”?",
@@ -7551,6 +9449,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "hartă",
+        "🗺️"
+       ],
+       [
+        "hamster",
+        "🐹"
+       ],
+       [
+        "hipopotam",
+        "🦛"
+       ],
+       [
+        "haină",
+        "🧥"
+       ],
+       [
+        "hotel",
+        "🏨"
+       ],
+       [
+        "pahar",
+        "🥛"
+       ],
+       [
+        "mână",
+        "✋"
+       ],
+       [
+        "câine",
+        "🐕"
+       ],
+       [
+        "pâine",
+        "🍞"
+       ],
+       [
+        "lână",
+        "🧶"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "har-tă",
+        "🗺️"
+       ],
+       [
+        "pa-har",
+        "🥛"
+       ],
+       [
+        "hi-po-po-tam",
+        "🦛"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>H</b> și <b>h</b>.</p>",
@@ -7564,9 +9537,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul h?",
      "o": [
-      "🗺️ hartă",
-      "🔩 șurub",
-      "🐥 pui"
+      "hartă",
+      "șurub",
+      "pui"
      ],
      "c": 0,
      "e": "<b>hartă</b> are h."
@@ -7594,15 +9567,15 @@ const LESSONS = {
      "e": "pahar: h se aude la mijloc."
     },
     {
-     "q": "Cum scriem numele <b>Horia</b>?",
-     "say": "Cum scriem numele Horia? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>tam · po · po · hi</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele tam, po, po, hi?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "hipopotam",
+      "tampopohi",
+      "popotamhi"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "hi-po-po-tam: hipopotam."
     },
     {
      "q": "Câte silabe are cuvântul „hipopotam”?",
@@ -7759,6 +9732,85 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "gâscă",
+        "🪿"
+       ],
+       [
+        "gură",
+        "👄"
+       ],
+       [
+        "gol",
+        "⚽"
+       ],
+       [
+        "grădină",
+        "🌻"
+       ],
+       [
+        "tigru",
+        "🐯"
+       ],
+       [
+        "pungă",
+        "🛍️"
+       ],
+       [
+        "steag",
+        "🚩"
+       ],
+       [
+        "fulg",
+        "❄️"
+       ],
+       [
+        "balon",
+        "🎈"
+       ],
+       [
+        "banană",
+        "🍌"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "gâs-că",
+        "🪿"
+       ],
+       [
+        "ti-gru",
+        "🐯"
+       ],
+       [
+        "pun-gă",
+        "🛍️"
+       ],
+       [
+        "gră-di-nă",
+        "🌻"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>G</b> și <b>g</b>.</p>",
@@ -7772,9 +9824,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul g?",
      "o": [
-      "🪿 gâscă",
-      "🌑 întuneric",
-      "🐌 melc"
+      "gâscă",
+      "întuneric",
+      "melc"
      ],
      "c": 0,
      "e": "<b>gâscă</b> are g."
@@ -7802,15 +9854,15 @@ const LESSONS = {
      "e": "fulg: g se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Gabi</b>?",
-     "say": "Cum scriem numele Gabi? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>nă · di · gră</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele nă, di, gră?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "grădină",
+      "nădigră",
+      "dinăgră"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "gră-di-nă: grădină."
     },
     {
      "q": "Câte silabe are cuvântul „grădină”?",
@@ -7979,15 +10031,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "geantă",
+        "👜"
+       ],
+       [
+        "geam",
+        "🪟"
+       ],
+       [
+        "ger",
+        "🥶"
+       ],
+       [
+        "gem",
+        "🍓"
+       ],
+       [
+        "legume",
+        "🥕"
+       ],
+       [
+        "mărgele",
+        "📿"
+       ],
+       [
+        "jucărie",
+        "🧸"
+       ],
+       [
+        "joc",
+        "🎮"
+       ],
+       [
+        "jaguar",
+        "🐆"
+       ],
+       [
+        "jeleu",
+        "🍬"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "gean-tă",
+        "👜"
+       ],
+       [
+        "le-gu-me",
+        "🥕"
+       ],
+       [
+        "măr-ge-le",
+        "📿"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul ge?",
      "o": [
-      "👜 geantă",
-      "🐓 cocoș",
-      "🦒 girafă"
+      "geantă",
+      "cocoș",
+      "girafă"
      ],
      "c": 0,
      "e": "<b>geantă</b> are ge."
@@ -8025,15 +10152,15 @@ const LESSONS = {
      "e": "Se scrie <b>geantă</b>."
     },
     {
-     "q": "Cum scriem numele <b>George</b>?",
-     "say": "Cum scriem numele George? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>le · ge · măr</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele le, ge, măr?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "mărgele",
+      "legemăr",
+      "gelemăr"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "măr-ge-le: mărgele."
     }
    ]
   },
@@ -8158,6 +10285,81 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "țestoasă",
+        "🐢"
+       ],
+       [
+        "țânțar",
+        "🦟"
+       ],
+       [
+        "țap",
+        "🐐"
+       ],
+       [
+        "ață",
+        "🧵"
+       ],
+       [
+        "rață",
+        "🦆"
+       ],
+       [
+        "pițigoi",
+        "🐦"
+       ],
+       [
+        "hartă",
+        "🗺️"
+       ],
+       [
+        "hamster",
+        "🐹"
+       ],
+       [
+        "hipopotam",
+        "🦛"
+       ],
+       [
+        "haină",
+        "🧥"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ra-ță",
+        "🦆"
+       ],
+       [
+        "a-ță",
+        "🧵"
+       ],
+       [
+        "țes-toa-să",
+        "🐢"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Ț</b> și <b>ț</b>.</p>",
@@ -8171,9 +10373,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul ț?",
      "o": [
-      "🐢 țestoasă",
-      "🪿 gâscă",
-      "☁️ nor"
+      "țestoasă",
+      "gâscă",
+      "nor"
      ],
      "c": 0,
      "e": "<b>țestoasă</b> are ț."
@@ -8201,15 +10403,15 @@ const LESSONS = {
      "e": "rață: ț se aude la mijloc."
     },
     {
-     "q": "Cum scriem numele <b>Țicu</b>?",
-     "say": "Cum scriem numele Țicu? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>să · toa · țes</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele să, toa, țes?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "țestoasă",
+      "sătoațes",
+      "toasățes"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "țes-toa-să: țestoasă."
     },
     {
      "q": "Câte silabe are cuvântul „țestoasă”?",
@@ -8354,6 +10556,77 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "zebră",
+        "🦓"
+       ],
+       [
+        "zar",
+        "🎲"
+       ],
+       [
+        "zmeu",
+        "🪁"
+       ],
+       [
+        "zăpadă",
+        "❄️"
+       ],
+       [
+        "buză",
+        "👄"
+       ],
+       [
+        "brânză",
+        "🧀"
+       ],
+       [
+        "orez",
+        "🍚"
+       ],
+       [
+        "gâscă",
+        "🪿"
+       ],
+       [
+        "gol",
+        "⚽"
+       ],
+       [
+        "grădină",
+        "🌻"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ze-bră",
+        "🦓"
+       ],
+       [
+        "ză-pa-dă",
+        "❄️"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>Z</b> și <b>z</b>.</p>",
@@ -8367,9 +10640,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul z?",
      "o": [
-      "🦓 zebră",
-      "❤️ inimă",
-      "🌑 întuneric"
+      "zebră",
+      "inimă",
+      "întuneric"
      ],
      "c": 0,
      "e": "<b>zebră</b> are z."
@@ -8397,15 +10670,15 @@ const LESSONS = {
      "e": "orez: z se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Zoe</b>?",
-     "say": "Cum scriem numele Zoe? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>dă · pa · ză</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele dă, pa, ză?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "zăpadă",
+      "dăpază",
+      "padăză"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ză-pa-dă: zăpadă."
     },
     {
      "q": "Câte silabe are cuvântul „zăpadă”?",
@@ -8581,15 +10854,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "girafă",
+        "🦒"
+       ],
+       [
+        "gimnastică",
+        "🤸"
+       ],
+       [
+        "regină",
+        "👸"
+       ],
+       [
+        "magician",
+        "🎩"
+       ],
+       [
+        "fragi",
+        "🍓"
+       ],
+       [
+        "geantă",
+        "👜"
+       ],
+       [
+        "geam",
+        "🪟"
+       ],
+       [
+        "ger",
+        "🥶"
+       ],
+       [
+        "legume",
+        "🥕"
+       ],
+       [
+        "mărgele",
+        "📿"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "gi-ra-fă",
+        "🦒"
+       ],
+       [
+        "re-gi-nă",
+        "👸"
+       ],
+       [
+        "fra-gi",
+        "🍓"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul gi?",
      "o": [
-      "🦒 girafă",
-      "🏊 înot",
-      "🌽 porumb"
+      "girafă",
+      "înot",
+      "porumb"
      ],
      "c": 0,
      "e": "<b>girafă</b> are gi."
@@ -8627,15 +10975,15 @@ const LESSONS = {
      "e": "Se scrie <b>girafă</b>."
     },
     {
-     "q": "Cum scriem numele <b>Gina</b>?",
-     "say": "Cum scriem numele Gina? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>gi · fra</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele gi, fra?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "fragi",
+      "gifra",
+      "gifraa"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "fra-gi: fragi."
     }
    ]
   },
@@ -8787,6 +11135,28 @@ const LESSONS = {
      "opt": {
       "mode": "addc20"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 20,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 20,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -8821,24 +11191,26 @@ const LESSONS = {
      "e": "7 + 3 = 10, plus 3."
     },
     {
-     "q": "Cât îi trebuie lui 6 ca să facă 10?",
+     "q": "17 + 1 − 2 = ?",
      "o": [
-      "4",
-      "6",
-      "3"
+      "16",
+      "17",
+      "18"
      ],
      "c": 0,
-     "e": "6 + 4 = 10."
+     "e": "17 + 1 = 18, apoi 18 − 2 = 16.",
+     "say": "17 plus 1 minus 2 fac?"
     },
     {
-     "q": "5 + 7 = ?",
+     "q": "? − 2 = 2",
      "o": [
-      "12",
-      "2",
-      "11"
+      "4",
+      "1",
+      "7"
      ],
      "c": 0,
-     "e": "5 + 5 = 10, plus 2."
+     "e": "Numărul ascuns: 2 + 2 = 4.",
+     "say": "Ce număr minus 2 fac 2?"
     }
    ]
   },
@@ -8864,6 +11236,28 @@ const LESSONS = {
      "opt": {
       "mode": "subc20"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 20,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 20,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -8898,24 +11292,26 @@ const LESSONS = {
      "e": "15 − 5 = 10, 10 − 2 = 8."
     },
     {
-     "q": "11 − 3 = ?",
+     "q": "13 + 2 − 12 = ?",
      "o": [
-      "8",
-      "14",
-      "9"
+      "3",
+      "0",
+      "1"
      ],
      "c": 0,
-     "e": "11 − 1 = 10, 10 − 2 = 8."
+     "e": "13 + 2 = 15, apoi 15 − 12 = 3.",
+     "say": "13 plus 2 minus 12 fac?"
     },
     {
-     "q": "14 − 6 = ?",
+     "q": "? − 7 = 3",
      "o": [
+      "10",
       "8",
-      "20",
       "9"
      ],
      "c": 0,
-     "e": "14 − 4 = 10, 10 − 2 = 8."
+     "e": "Numărul ascuns: 3 + 7 = 10.",
+     "say": "Ce număr minus 7 fac 3?"
     }
    ]
   },
@@ -9061,6 +11457,28 @@ const LESSONS = {
      "opt": {
       "mode": "addc100"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -9095,24 +11513,26 @@ const LESSONS = {
      "e": "5 + 8 = 13, 4 + 1 + 1 = 6 zeci."
     },
     {
-     "q": "19 + 9 = ?",
+     "q": "56 + 19 − 23 = ?",
      "o": [
-      "28",
-      "18",
-      "27"
+      "52",
+      "51",
+      "62"
      ],
      "c": 0,
-     "e": "9 + 9 = 18."
+     "e": "56 + 19 = 75, apoi 75 − 23 = 52.",
+     "say": "56 plus 19 minus 23 fac?"
     },
     {
-     "q": "56 + 7 = ?",
+     "q": "? − 8 = 20",
      "o": [
-      "63",
-      "53",
-      "126"
+      "28",
+      "25",
+      "29"
      ],
      "c": 0,
-     "e": "6 + 7 = 13."
+     "e": "Numărul ascuns: 20 + 8 = 28.",
+     "say": "Ce număr minus 8 fac 20?"
     }
    ]
   },
@@ -9138,6 +11558,28 @@ const LESSONS = {
      "opt": {
       "mode": "subc100"
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -9172,24 +11614,26 @@ const LESSONS = {
      "e": "11 − 3 = 8, 4 zeci."
     },
     {
-     "q": "63 − 25 = ?",
+     "q": "71 + 13 − 84 = ?",
      "o": [
-      "38",
-      "42",
-      "48"
+      "0",
+      "10",
+      "2"
      ],
      "c": 0,
-     "e": "13 − 5 = 8, 6 − 1 − 2 = 3 zeci."
+     "e": "71 + 13 = 84, apoi 84 − 84 = 0.",
+     "say": "71 plus 13 minus 84 fac?"
     },
     {
-     "q": "70 − 15 = ?",
+     "q": "? − 73 = 7",
      "o": [
-      "55",
-      "65",
-      "45"
+      "80",
+      "90",
+      "78"
      ],
      "c": 0,
-     "e": "10 − 5 = 5, 7 − 1 − 1 = 5 zeci."
+     "e": "Numărul ascuns: 7 + 73 = 80.",
+     "say": "Ce număr minus 73 fac 7?"
     }
    ]
   },
@@ -9332,6 +11776,85 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "fluture",
+        "🦋"
+       ],
+       [
+        "floare",
+        "🌸"
+       ],
+       [
+        "fular",
+        "🧣"
+       ],
+       [
+        "foc",
+        "🔥"
+       ],
+       [
+        "furculiță",
+        "🍴"
+       ],
+       [
+        "girafă",
+        "🦒"
+       ],
+       [
+        "cafea",
+        "☕"
+       ],
+       [
+        "cartof",
+        "🥔"
+       ],
+       [
+        "țestoasă",
+        "🐢"
+       ],
+       [
+        "țânțar",
+        "🦟"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "flu-tu-re",
+        "🦋"
+       ],
+       [
+        "ca-fe-a",
+        "☕"
+       ],
+       [
+        "car-tof",
+        "🥔"
+       ],
+       [
+        "fur-cu-li-ță",
+        "🍴"
+       ]
+      ]
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>F</b> și <b>f</b>.</p>",
@@ -9345,9 +11868,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul f?",
      "o": [
-      "🦋 fluture",
-      "🐑 oaie",
-      "🛷 sanie"
+      "fluture",
+      "oaie",
+      "sanie"
      ],
      "c": 0,
      "e": "<b>fluture</b> are f."
@@ -9375,15 +11898,15 @@ const LESSONS = {
      "e": "pantof: f se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Filip</b>?",
-     "say": "Cum scriem numele Filip? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>ță · li · cu · fur</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ță, li, cu, fur?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "furculiță",
+      "țălicufur",
+      "culițăfur"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "fur-cu-li-ță: furculiță."
     },
     {
      "q": "Câte silabe are cuvântul „furculiță”?",
@@ -9557,15 +12080,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "cheie",
+        "🔑"
+       ],
+       [
+        "chec",
+        "🍰"
+       ],
+       [
+        "ochelari",
+        "👓"
+       ],
+       [
+        "ureche",
+        "👂"
+       ],
+       [
+        "pereche",
+        "🧦"
+       ],
+       [
+        "zebră",
+        "🦓"
+       ],
+       [
+        "zar",
+        "🎲"
+       ],
+       [
+        "zmeu",
+        "🪁"
+       ],
+       [
+        "zăpadă",
+        "❄️"
+       ],
+       [
+        "buză",
+        "👄"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "che-ie",
+        "🔑"
+       ],
+       [
+        "u-re-che",
+        "👂"
+       ],
+       [
+        "o-che-la-ri",
+        "👓"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul che?",
      "o": [
-      "🔑 cheie",
-      "🐇 iepure",
-      "🐟 pește"
+      "cheie",
+      "iepure",
+      "pește"
      ],
      "c": 0,
      "e": "<b>cheie</b> are che."
@@ -9603,15 +12201,15 @@ const LESSONS = {
      "e": "Se scrie <b>cheie</b>."
     },
     {
-     "q": "Câte silabe are cuvântul „ochelari”?",
-     "say": "Câte silabe are cuvântul ochelari?",
+     "q": "Pune silabele în ordine: <b>ri · la · che · o</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele ri, la, che, o?",
      "o": [
-      "4",
-      "5",
-      "3"
+      "ochelari",
+      "rilacheo",
+      "chelario"
      ],
      "c": 0,
-     "e": "o-che-la-ri: 4 silabe. Bate din palme!"
+     "e": "o-che-la-ri: ochelari."
     }
    ]
   },
@@ -9774,15 +12372,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "chitară",
+        "🎸"
+       ],
+       [
+        "chiuvetă",
+        "🚰"
+       ],
+       [
+        "rechin",
+        "🦈"
+       ],
+       [
+        "ochi",
+        "👁️"
+       ],
+       [
+        "unchi",
+        "👨"
+       ],
+       [
+        "girafă",
+        "🦒"
+       ],
+       [
+        "gimnastică",
+        "🤸"
+       ],
+       [
+        "regină",
+        "👸"
+       ],
+       [
+        "magician",
+        "🎩"
+       ],
+       [
+        "fragi",
+        "🍓"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "chi-ta-ră",
+        "🎸"
+       ],
+       [
+        "re-chin",
+        "🦈"
+       ],
+       [
+        "o-chi",
+        "👁️"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul chi?",
      "o": [
-      "🎸 chitară",
-      "🛍️ pungă",
-      "👃 nas"
+      "chitară",
+      "pungă",
+      "nas"
      ],
      "c": 0,
      "e": "<b>chitară</b> are chi."
@@ -9820,15 +12493,15 @@ const LESSONS = {
      "e": "Se scrie <b>chitară</b>."
     },
     {
-     "q": "Câte silabe are cuvântul „chitară”?",
-     "say": "Câte silabe are cuvântul chitară?",
+     "q": "Pune silabele în ordine: <b>chi · o</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele chi, o?",
      "o": [
-      "3",
-      "4",
-      "2"
+      "ochi",
+      "chio",
+      "chioo"
      ],
      "c": 0,
-     "e": "chi-ta-ră: 3 silabe. Bate din palme!"
+     "e": "o-chi: ochi."
     }
    ]
   },
@@ -10498,6 +13171,58 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "taxi",
+        "🚕"
+       ],
+       [
+        "saxofon",
+        "🎷"
+       ],
+       [
+        "pix",
+        "🖊️"
+       ],
+       [
+        "box",
+        "🥊"
+       ],
+       [
+        "xilofon",
+        "🎶"
+       ],
+       [
+        "examen",
+        "📝"
+       ],
+       [
+        "fluture",
+        "🦋"
+       ],
+       [
+        "floare",
+        "🌸"
+       ],
+       [
+        "fular",
+        "🧣"
+       ],
+       [
+        "foc",
+        "🔥"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>X</b> și <b>x</b>.</p>",
@@ -10522,9 +13247,9 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul x?",
      "o": [
-      "🎶 xilofon",
-      "👼 înger",
-      "💨 fum"
+      "xilofon",
+      "înger",
+      "fum"
      ],
      "c": 0,
      "e": "<b>xilofon</b> are x."
@@ -10541,15 +13266,15 @@ const LESSONS = {
      "e": "box: x se aude la sfârșit."
     },
     {
-     "q": "Cum scriem numele <b>Xenia</b>?",
-     "say": "Cum scriem numele Xenia? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>fon · xo · sa</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele fon, xo, sa?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "saxofon",
+      "fonxosa",
+      "xofonsa"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "sa-xo-fon: saxofon."
     },
     {
      "q": "Câte silabe are cuvântul „saxofon”?",
@@ -10693,15 +13418,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "gheață",
+        "🧊"
+       ],
+       [
+        "ghete",
+        "🥾"
+       ],
+       [
+        "ghepard",
+        "🐆"
+       ],
+       [
+        "ghem",
+        "🧶"
+       ],
+       [
+        "veghe",
+        "🦉"
+       ],
+       [
+        "cheie",
+        "🔑"
+       ],
+       [
+        "chec",
+        "🍰"
+       ],
+       [
+        "ochelari",
+        "👓"
+       ],
+       [
+        "ureche",
+        "👂"
+       ],
+       [
+        "pereche",
+        "🧦"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ghea-ță",
+        "🧊"
+       ],
+       [
+        "ghe-te",
+        "🥾"
+       ],
+       [
+        "ghe-pard",
+        "🐆"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul ghe?",
      "o": [
-      "🧊 gheață",
-      "🐸 broască",
-      "🦴 os"
+      "gheață",
+      "broască",
+      "os"
      ],
      "c": 0,
      "e": "<b>gheață</b> are ghe."
@@ -10728,15 +13528,15 @@ const LESSONS = {
      "e": "Se scrie <b>gheață</b>."
     },
     {
-     "q": "Cum scriem numele <b>Gheorghe</b>?",
-     "say": "Cum scriem numele Gheorghe? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>pard · ghe</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele pard, ghe?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "ghepard",
+      "pardghe",
+      "pardghee"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ghe-pard: ghepard."
     },
     {
      "q": "Câte silabe are cuvântul „ghepard”?",
@@ -10905,15 +13705,90 @@ const LESSONS = {
        ]
       ]
      }
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "ghiozdan",
+        "🎒"
+       ],
+       [
+        "ghindă",
+        "🌰"
+       ],
+       [
+        "ghiocel",
+        "🌼"
+       ],
+       [
+        "unghie",
+        "💅"
+       ],
+       [
+        "ghidon",
+        "🚲"
+       ],
+       [
+        "chitară",
+        "🎸"
+       ],
+       [
+        "chiuvetă",
+        "🚰"
+       ],
+       [
+        "rechin",
+        "🦈"
+       ],
+       [
+        "ochi",
+        "👁️"
+       ],
+       [
+        "unchi",
+        "👨"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
+     "sim": "ordine",
+     "h": "Silabe amestecate",
+     "html": "<p>Silabele s-au amestecat. Atinge-le în ordine ca să faci cuvântul.</p>",
+     "say": "Atinge silabele în ordine ca să faci cuvântul.",
+     "opt": {
+      "items": [
+       [
+        "ghioz-dan",
+        "🎒"
+       ],
+       [
+        "ghi-o-cel",
+        "🌼"
+       ],
+       [
+        "un-ghi-e",
+        "💅"
+       ]
+      ]
+     }
     }
    ],
    "quiz": [
     {
      "q": "Care cuvânt conține grupul ghi?",
      "o": [
-      "🎒 ghiozdan",
-      "👇 aici",
-      "🧥 haină"
+      "ghiozdan",
+      "aici",
+      "haină"
      ],
      "c": 0,
      "e": "<b>ghiozdan</b> are ghi."
@@ -10951,15 +13826,15 @@ const LESSONS = {
      "e": "Se scrie <b>girafă</b>."
     },
     {
-     "q": "Câte silabe are cuvântul „ghiocel”?",
-     "say": "Câte silabe are cuvântul ghiocel?",
+     "q": "Pune silabele în ordine: <b>e · ghi · un</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele e, ghi, un?",
      "o": [
-      "3",
-      "4",
-      "2"
+      "unghie",
+      "eghiun",
+      "ghieun"
      ],
      "c": 0,
-     "e": "ghi-o-cel: 3 silabe. Bate din palme!"
+     "e": "un-ghi-e: unghie."
     }
    ]
   },
@@ -11015,6 +13890,58 @@ const LESSONS = {
     },
     {
      "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "kiwi",
+        "🥝"
+       ],
+       [
+        "karate",
+        "🥋"
+       ],
+       [
+        "koala",
+        "🐨"
+       ],
+       [
+        "kilogram",
+        "⚖️"
+       ],
+       [
+        "caiac",
+        "🛶"
+       ],
+       [
+        "taxi",
+        "🚕"
+       ],
+       [
+        "saxofon",
+        "🎷"
+       ],
+       [
+        "pix",
+        "🖊️"
+       ],
+       [
+        "box",
+        "🥊"
+       ],
+       [
+        "xilofon",
+        "🎶"
+       ]
+      ],
+      "n": 8
+     }
+    },
+    {
+     "t": "sim",
      "sim": "cauta",
      "h": "Vânătoarea de litere",
      "html": "<p>Găsește toate literele <b>K</b> și <b>k</b>.</p>",
@@ -11039,23 +13966,23 @@ const LESSONS = {
     {
      "q": "Care cuvânt începe cu sunetul k?",
      "o": [
-      "🥝 kiwi",
-      "🐍 șarpe",
-      "🧅 ceapă"
+      "kiwi",
+      "șarpe",
+      "ceapă"
      ],
      "c": 0,
      "e": "<b>kiwi</b> are k."
     },
     {
-     "q": "Cum scriem numele <b>Karina</b>?",
-     "say": "Cum scriem numele Karina? Cu literă mare sau cu literă mică?",
+     "q": "Pune silabele în ordine: <b>te · ra · ka</b>. Ce cuvânt iese?",
+     "say": "Ce cuvânt iese din silabele te, ra, ka?",
      "o": [
-      "cu literă mare la început",
-      "cu literă mică la început",
-      "numai cu litere mici"
+      "karate",
+      "teraka",
+      "rateka"
      ],
      "c": 0,
-     "e": "Numele de oameni încep cu literă mare."
+     "e": "ka-ra-te: karate."
     },
     {
      "q": "Câte silabe are cuvântul „karate”?",
@@ -11133,6 +14060,58 @@ const LESSONS = {
      "t": "text",
      "h": "Cum îl scriem?",
      "html": "<p><b>Q q</b> se citește „chiu”, <b>W w</b> se citește „dublu v”, <b>Y y</b> se citește „i grec”. Le întâlnim în nume și cuvinte din alte limbi: Wi-Fi, yo-yo, quiz.</p>"
+    },
+    {
+     "t": "sim",
+     "sim": "citeste",
+     "h": "Citește singur",
+     "html": "<p>Fără poze de ajutor: citește cuvântul, apoi alege poza. Unele cuvinte sunt din lecțiile trecute.</p>",
+     "say": "Citește singur cuvântul, apoi alege poza.",
+     "opt": {
+      "items": [
+       [
+        "yoga",
+        "🧘"
+       ],
+       [
+        "sandwich",
+        "🥪"
+       ],
+       [
+        "hockey",
+        "🏒"
+       ],
+       [
+        "quiz",
+        "❓"
+       ],
+       [
+        "gheață",
+        "🧊"
+       ],
+       [
+        "ghete",
+        "🥾"
+       ],
+       [
+        "ghepard",
+        "🐆"
+       ],
+       [
+        "ghem",
+        "🧶"
+       ],
+       [
+        "veghe",
+        "🦉"
+       ],
+       [
+        "ghiozdan",
+        "🎒"
+       ]
+      ],
+      "n": 8
+     }
     }
    ],
    "quiz": [
@@ -11646,6 +14625,28 @@ const LESSONS = {
      "opt": {
       "half": true
      }
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
+    },
+    {
+     "t": "sim",
+     "sim": "provocare",
+     "h": "Provocare: fără bulinele ajutătoare",
+     "html": "<p>Trei numere, numere ascunse și „unde e mai mult?”. Gândește în minte!</p>",
+     "opt": {
+      "max": 100,
+      "carry": true
+     },
+     "say": "Provocare. Gândește în minte."
     }
    ],
    "quiz": [
@@ -11680,24 +14681,26 @@ const LESSONS = {
      "e": "Inima."
     },
     {
-     "q": "Câte zile are săptămâna?",
+     "q": "79 + 17 − 1 = ?",
      "o": [
-      "7",
-      "12",
-      "30"
+      "95",
+      "105",
+      "93"
      ],
      "c": 0,
-     "e": "7 zile."
+     "e": "79 + 17 = 96, apoi 96 − 1 = 95.",
+     "say": "79 plus 17 minus 1 fac?"
     },
     {
-     "q": "Ce formă are moneda?",
+     "q": "? − 17 = 7",
      "o": [
-      "cerc",
-      "pătrat",
-      "triunghi"
+      "24",
+      "26",
+      "23"
      ],
      "c": 0,
-     "e": "Moneda e rotundă."
+     "e": "Numărul ascuns: 7 + 17 = 24.",
+     "say": "Ce număr minus 17 fac 7?"
     }
    ]
   }
