@@ -6,6 +6,8 @@
   if (typeof SIMS === "undefined" || !SIMS._h) return;
   const { reduce, div, button } = SIMS._h;
   const say = (t) => { if (window.LX_SAY) window.LX_SAY(t); };
+  const mascot = (g) => { if (window.LX_MASCOT) window.LX_MASCOT(g); };
+  const markRight = (row, val) => [...row.children].forEach((c) => { if (c.textContent === String(val)) c.classList.add("ok"); });
   const el = (tag, cls, text, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; };
   const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   /* word with the lesson letter highlighted */
@@ -32,7 +34,7 @@
       const [w, pic, pos] = list[i]; el("span", "k-pic big", pic, pics); const wb = el("button", "k-say-word", w, pics); wb.type = "button"; wb.addEventListener("click", () => say(w));
       out.textContent = "Unde auzi " + (o.L.length > 1 ? "grupul " : "sunetul ") + o.L + " în cuvântul „" + w + "”?";
       labels.forEach((l, k) => { const b = el("button", "k-pos", null, row); b.type = "button"; const dots = el("span", "k-dots", null, b); for (let d = 0; d < 3; d++) el("i", d === k ? "on" : null, null, dots); el("span", null, l, b);
-        b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = k === pos; if (good) score++; b.classList.add(good ? "ok" : "no"); if (!good) row.children[pos].classList.add("ok"); say(good ? "Bravo!" : o.L + " este " + labels[pos]); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1400); }); });
+        b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = k === pos; if (good) score++; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) row.children[pos].classList.add("ok"); say(good ? "Bravo!" : o.L + " este " + labels[pos]); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1400); }); });
       say(w); };
     show();
   };
@@ -56,7 +58,7 @@
       for (let i = 0; i < n; i++) cells.push(i < k ? (i % 2 ? o.U : o.L) : others[Math.floor(Math.random() * others.length)]);
       cells = shuffle(cells); let found = 0;
       cells.forEach((ch) => { const b = el("button", "k-cell", ch, g); b.type = "button"; b.addEventListener("click", () => { if (b.classList.contains("ok")) return;
-        if (ch.toLowerCase() === o.L) { b.classList.add("ok"); found++; out.textContent = "Ai găsit " + found + " din " + k + "."; if (found === k) { out.textContent = "Bravo! Le-ai găsit pe toate " + k + "!"; say(out.textContent); } }
+        if (ch.toLowerCase() === o.L) { b.classList.add("ok"); found++; out.textContent = "Ai găsit " + found + " din " + k + "."; if (found === k) { out.textContent = "Bravo! Le-ai găsit pe toate " + k + "!"; say(out.textContent); mascot(true); } }
         else { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 500); } }); });
       out.textContent = "Atinge toate literele " + o.U + " și " + o.L + ". Sunt " + k + "."; };
     button(row, "Alt joc", true).addEventListener("click", make); make();
@@ -70,7 +72,7 @@
       if (i >= list.length) { out.textContent = "Gata! " + score + " din " + list.length + " corecte."; say(out.textContent); const b = button(row, "Joacă din nou", true); b.addEventListener("click", () => { list = shuffle(o.items); i = 0; score = 0; show(); }); return; }
       const [a, z, ans, pic] = list[i]; el("span", "k-pic big", pic, ask); const w = el("span", "k-say-word", null, ask); w.append(document.createTextNode(a)); const gap = el("b", "k-gap", "_", w); w.append(document.createTextNode(z));
       out.textContent = "Ce lipsește?";
-      o.choices.forEach((c) => { const b = el("button", "k-tile k-btn", c, row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = c === ans; if (good) score++; gap.textContent = ans; b.classList.add(good ? "ok" : "no"); say((good ? "Bravo! " : "Se scrie cu " + ans + ". ") + a + ans + z); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); }); };
+      o.choices.forEach((c) => { const b = el("button", "k-tile k-btn", c, row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = c === ans; if (good) score++; gap.textContent = ans; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) markRight(row, ans); say((good ? "Bravo! " : "Se scrie cu " + ans + ". ") + a + ans + z); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); }); };
     show();
   };
 
@@ -83,7 +85,7 @@
       const [t, pic] = list[i]; const ws = t.replace(/[.!?]$/, "").split(" "); el("span", "k-pic big", pic, ask);
       ws.forEach((w, k) => { const b = el("button", "k-wtile", w + (k === ws.length - 1 ? t.slice(-1) : ""), words); b.type = "button"; b.addEventListener("click", () => { b.classList.add("on"); say(w); }); });
       out.textContent = "Câte cuvinte are propoziția? Atinge fiecare cuvânt."; say(t);
-      [ws.length - 1, ws.length, ws.length + 1].filter((n) => n > 0).forEach((n) => { const b = el("button", "k-tile k-btn", String(n), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = n === ws.length; b.classList.add(good ? "ok" : "no"); say(good ? "Bravo! " + ws.length + " cuvinte." : "Are " + ws.length + " cuvinte."); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); }); };
+      [ws.length - 1, ws.length, ws.length + 1].filter((n) => n > 0).forEach((n) => { const b = el("button", "k-tile k-btn", String(n), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = n === ws.length; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) markRight(row, ws.length); say(good ? "Bravo! " + ws.length + " cuvinte." : "Are " + ws.length + " cuvinte."); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); }); };
     show();
   };
 
@@ -95,7 +97,7 @@
       if (i >= list.length) { out.textContent = "Gata! " + score + " din " + list.length + "."; say(out.textContent); const b = button(row, "Joacă din nou", true); b.addEventListener("click", () => { list = shuffle(o.items); i = 0; score = 0; show(); }); return; }
       const [syl, pic] = list[i]; const parts = syl.split("-"); const word = parts.join(""); el("span", "k-pic big", pic, ask); const wb = el("button", "k-say-word", word, ask); wb.type = "button"; wb.addEventListener("click", () => say(word));
       out.textContent = "Bate din palme pentru fiecare silabă. Câte silabe are „" + word + "”?"; say(word);
-      [1, 2, 3, 4].forEach((n) => { const b = el("button", "k-tile k-btn", String(n), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = n === parts.length; if (good) score++; b.classList.add(good ? "ok" : "no");
+      [1, 2, 3, 4].forEach((n) => { const b = el("button", "k-tile k-btn", String(n), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = n === parts.length; if (good) score++; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) markRight(row, parts.length);
         parts.forEach((p, k) => setTimeout(() => { el("span", "k-wtile on", p, claps); }, reduce ? 0 : 450 * k)); say(parts.join(", ")); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 900 + 450 * parts.length); }); }); };
     show();
   };
@@ -107,7 +109,7 @@
     A.forEach((c) => { const b = el("button", "k-cell", c.toUpperCase() + " " + c, g); b.type = "button"; b.addEventListener("click", () => say(c)); });
     el("p", "k-hint", "Ce literă urmează?", box); const ask = el("div", "k-eq", null, box); const row = el("div", "k-choices", null, box); let score = 0, n = 0;
     const next = () => { row.innerHTML = ""; const k = Math.floor(Math.random() * (A.length - 1)); ask.textContent = A[k].toUpperCase() + "  →  ?"; const opts = shuffle([A[k + 1], A[(k + 5) % A.length], A[(k + 9) % A.length]]);
-      opts.forEach((c) => { const b = el("button", "k-tile k-btn", c, row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; n++; const good = c === A[k + 1]; if (good) score++; b.classList.add(good ? "ok" : "no"); say(good ? "Bravo!" : "După " + A[k] + " vine " + A[k + 1]); setTimeout(() => { delete row.dataset.done; next(); }, reduce ? 300 : 1100); }); }); };
+      opts.forEach((c) => { const b = el("button", "k-tile k-btn", c, row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; n++; const good = c === A[k + 1]; if (good) score++; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) markRight(row, A[k + 1]); say(good ? "Bravo!" : "După " + A[k] + " vine " + A[k + 1]); setTimeout(() => { delete row.dataset.done; next(); }, reduce ? 300 : 1100); }); }); };
     next();
   };
 
@@ -118,7 +120,7 @@
     const show = () => { ask.innerHTML = ""; row.innerHTML = "";
       if (i >= list.length) { out.textContent = "Gata! " + score + " din " + list.length + " corecte."; say(out.textContent); const b = button(row, "Joacă din nou", true); b.addEventListener("click", () => { list = shuffle(items); i = 0; score = 0; show(); }); return; }
       const it = list[i]; const r = render(ask, it, out); const opts = shuffle([r.answer].concat(r.wrong));
-      opts.forEach((x) => { const b = el("button", "k-tile k-btn", String(x), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = String(x) === String(r.answer); if (good) score++; b.classList.add(good ? "ok" : "no"); if (!good) [...row.children].forEach((c) => { if (c.textContent === String(r.answer)) c.classList.add("ok"); }); say(good ? "Bravo!" : (r.explain || ("Răspunsul corect: " + r.answer))); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); });
+      opts.forEach((x) => { const b = el("button", "k-tile k-btn", String(x), row); b.type = "button"; b.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = String(x) === String(r.answer); if (good) score++; b.classList.add(good ? "ok" : "no"); mascot(good); if (!good) [...row.children].forEach((c) => { if (c.textContent === String(r.answer)) c.classList.add("ok"); }); say(good ? "Bravo!" : (r.explain || ("Răspunsul corect: " + r.answer))); setTimeout(() => { delete row.dataset.done; i++; show(); }, reduce ? 300 : 1500); }); });
       if (r.speak) say(r.speak); };
     show();
   };
@@ -141,7 +143,7 @@
       const [syl, pic] = list[i]; const parts = syl.split("-"); let k = 0, miss = false; out.textContent = "Atinge silabele în ordine, ca să faci un cuvânt.";
       let order = shuffle(parts.map((p, j) => j)); if (parts.length > 1 && order.every((j, n) => j === n)) order = order.reverse();
       order.forEach((j) => { const b = el("button", "k-wtile", parts[j], row); b.type = "button"; b.addEventListener("click", () => { if (b.disabled) return;
-        if (parts[j] === parts[k]) { b.disabled = true; b.classList.add("on"); el("span", "k-wtile on", parts[j], built); k++; if (k === parts.length) { if (!miss) score++; el("span", "k-pic big", pic, ask); out.textContent = "Bravo: " + parts.join(""); say(parts.join("")); setTimeout(() => { i++; show(); }, reduce ? 300 : 1500); } }
+        if (parts[j] === parts[k]) { b.disabled = true; b.classList.add("on"); el("span", "k-wtile on", parts[j], built); k++; if (k === parts.length) { if (!miss) score++; mascot(true); el("span", "k-pic big", pic, ask); out.textContent = "Bravo: " + parts.join(""); say(parts.join("")); setTimeout(() => { i++; show(); }, reduce ? 300 : 1500); } }
         else { miss = true; b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 500); } }); }); };
     show();
   };
@@ -269,7 +271,7 @@
       q.textContent = a + " " + (op === "+" ? "+" : "−") + " " + b + " = ?"; out.textContent = "Întrebarea " + (i + 1) + " din " + N;
       for (let k = 0; k < a; k++) el("i", "k-dot", null, pics); if (op === "+") { for (let k = 0; k < b; k++) el("i", "k-dot k-b", null, pics); } else { [...pics.children].slice(a - b).forEach((d) => d.classList.add("k-gone")); }
       const opts = new Set([r]); while (opts.size < 3) { const x = r + Math.floor(Math.random() * 5) - 2; if (x >= 0 && x <= max + 2) opts.add(x); }
-      shuffle([...opts]).forEach((x) => { const btn = el("button", "k-tile k-btn", String(x), row); btn.type = "button"; btn.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = x === r; if (good) score++; btn.classList.add(good ? "ok" : "no"); say(good ? "Bravo!" : "Era " + r); setTimeout(() => { delete row.dataset.done; i++; next(); }, reduce ? 300 : 1100); }); });
+      shuffle([...opts]).forEach((x) => { const btn = el("button", "k-tile k-btn", String(x), row); btn.type = "button"; btn.addEventListener("click", () => { if (row.dataset.done) return; row.dataset.done = "1"; const good = x === r; if (good) score++; btn.classList.add(good ? "ok" : "no"); mascot(good); if (!good) markRight(row, r); say(good ? "Bravo!" : "Era " + r); setTimeout(() => { delete row.dataset.done; i++; next(); }, reduce ? 300 : 1100); }); });
       say(a + (op === "+" ? " plus " : " minus ") + b); };
     next();
   };

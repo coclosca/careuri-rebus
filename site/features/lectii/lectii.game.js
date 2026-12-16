@@ -28,6 +28,29 @@
   if (KID && synth) { findVoice(); try { synth.addEventListener("voiceschanged", findVoice); } catch (e) { /* old browsers */ } }
   function say(text) { if (!roVoice || !text) return; try { synth.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = roVoice.lang; u.voice = roVoice; u.rate = 0.85; synth.speak(u); } catch (e) { /* no speech */ } }
   window.LX_SAY = say;
+
+  /* Class I mascot: a small dog that wags its tail for a right answer and looks sad for a wrong one. */
+  let mascotEl = null, mascotTimer = 0;
+  const DOG = '<svg viewBox="0 0 160 120" aria-hidden="true">' +
+    '<g class="k-tail"><path d="M118 70 q22 -10 26 -34" stroke-width="10" stroke-linecap="round" fill="none" class="s-wood-st"/></g>' +
+    '<ellipse cx="92" cy="80" rx="34" ry="22" class="s-wood"/>' +
+    '<rect x="68" y="88" width="10" height="24" rx="5" class="s-wood"/><rect x="104" y="88" width="10" height="24" rx="5" class="s-wood"/>' +
+    '<g class="k-head"><circle cx="56" cy="52" r="26" class="s-wood"/>' +
+    '<g class="k-ear k-ear-l"><ellipse class="s-dark" cx="31" cy="50" rx="9" ry="19" transform="rotate(18 31 50)"/></g><g class="k-ear k-ear-r"><ellipse class="s-dark" cx="81" cy="50" rx="9" ry="19" transform="rotate(-18 81 50)"/></g><ellipse cx="56" cy="62" rx="13" ry="10" class="s-light"/>' +
+    '<circle cx="47" cy="47" r="4" class="s-ink"/><circle cx="65" cy="47" r="4" class="s-ink"/><ellipse cx="56" cy="58" rx="5" ry="4" class="s-ink"/>' +
+    '<path class="k-smile" d="M48 65 q8 8 16 0" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse class="k-smile k-tongue" cx="58" cy="71" rx="4" ry="5"/>' +
+    '<path class="k-frown" d="M48 70 q8 -7 16 0" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+    '<path class="k-tear s-water" d="M44 54 q-4 8 0 11 q4 -3 0 -11z"/></g></svg>';
+  function mascot(good) {
+    if (!KID) return;
+    if (!mascotEl || !mascotEl.isConnected) { mascotEl = h("div", "k-mascot"); mascotEl.setAttribute("aria-hidden", "true"); mascotEl.innerHTML = DOG + '<span class="k-mascot-txt"></span>'; root.appendChild(mascotEl); }
+    clearTimeout(mascotTimer);
+    mascotEl.classList.remove("happy", "sad", "show"); void mascotEl.offsetWidth;
+    mascotEl.classList.add(good ? "happy" : "sad", "show");
+    mascotEl.querySelector(".k-mascot-txt").textContent = good ? "Bravo!" : "Mai încearcă!";
+    mascotTimer = setTimeout(() => mascotEl.classList.remove("show"), 1700);
+  }
+  window.LX_MASCOT = mascot;
   const plain = (html) => { const d = document.createElement("div"); d.innerHTML = html || ""; return d.textContent.replace(/\s+/g, " ").trim(); };
   function sayBtn(getText, label) { const b = h("button", "lx-say"); b.type = "button"; b.innerHTML = icon("play") + " " + (label || "Ascultă"); b.hidden = !roVoice; b.addEventListener("click", () => say(getText())); return b; }
 
@@ -124,7 +147,7 @@
           [...box.children].forEach((x, k) => { if (order[k] === q.c) x.classList.add("ok"); });
           if (!good) b.classList.add("no");
           ex.innerHTML = (good ? "<b>Corect!</b> " : "<b>Nu chiar.</b> ") + q.e;
-          if (KID) say((good ? "Bravo! " : "Mai încearcă data viitoare. ") + plain(q.e));
+          if (KID) { say((good ? "Bravo! " : "Mai încearcă data viitoare. ") + plain(q.e)); mascot(good); }
           if (answered === L.quiz.length) {
             out.textContent = "Ai " + score + " din " + L.quiz.length + ". " + (score === L.quiz.length ? "Excelent!" : score >= L.quiz.length * 0.6 ? (KID ? "Bine! Mai joacă-te o dată sus." : "Bine! Mai citește o dată ce e pe galben.") : (KID ? "Mai încearcă: ascultă lecția de la început." : "Reia lecția de sus, pas cu pas."));
             progress = load(); progress[L.id] = { s: score, n: L.quiz.length }; save(progress);
