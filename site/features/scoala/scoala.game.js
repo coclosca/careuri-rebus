@@ -113,6 +113,7 @@ function pick(btn,i){
   if(answered)return;answered=true;const q=qs[idx];
   [...document.querySelectorAll(".opt")].forEach((b,j)=>{if(j===q.c)b.classList.add("correct");else if(b===btn)b.classList.add("wrong");else b.classList.add("dim");b.onclick=null;});
   if(i===q.c){score++;$("score").textContent=score;}
+  if(window.PL_MASCOT&&DATA&&DATA.clasa==="I")window.PL_MASCOT(i===q.c);
   $("explainText").textContent=q.e;$("explain").classList.remove("hidden");
   if(q.f){$("factText").textContent=q.f;$("fact").classList.remove("hidden");}
   $("next").classList.remove("hidden");

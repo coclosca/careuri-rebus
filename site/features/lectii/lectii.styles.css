@@ -174,30 +174,3 @@
 .game-root .k-barfill i { width: var(--space-4); height: var(--space-5); border-radius: var(--radius-sm); background: var(--color-accent); }
 .game-root .k-read { font: var(--weight-display) calc(var(--text-3xl) * 1.4) / 1.1 var(--font-display); color: var(--color-ink); text-align: center; }
 .game-root .k-wtile:disabled { opacity: 0.35; }
-
-/* Class I mascot: a dog that wags its tail (right) or looks sad (wrong) */
-.game-root .s-wood-st { stroke: var(--color-scene-wood); }
-.game-root .k-mascot { position: fixed; left: 50%; bottom: var(--space-4); z-index: 20; display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-2) var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface); border: calc(var(--border-width) * 2) solid var(--color-line); box-shadow: var(--shadow-raised); transform: translate(-50%, 150%); opacity: 0; pointer-events: none; transition: transform var(--duration-door) var(--ease-out), opacity var(--duration-door) var(--ease-out); }
-.game-root .k-mascot.show { transform: translate(-50%, 0); opacity: 1; }
-.game-root .k-mascot svg { width: calc(var(--space-8) * 2.4); height: auto; overflow: visible; }
-.game-root .k-mascot-txt { font: var(--weight-display) var(--text-xl) / 1 var(--font-display); }
-.game-root .k-mascot.happy { border-color: var(--color-correct); background: var(--color-correct-soft); }
-.game-root .k-mascot.sad { border-color: var(--color-wrong); background: var(--color-wrong-soft); }
-.game-root .k-mascot.happy .k-mascot-txt { color: var(--color-correct); }
-.game-root .k-mascot.sad .k-mascot-txt { color: var(--color-wrong); }
-.game-root .k-mascot .k-smile, .game-root .k-mascot .k-frown { stroke: var(--color-scene-ink); }
-.game-root .k-mascot.happy .k-frown, .game-root .k-mascot.happy .k-tear, .game-root .k-mascot.sad .k-smile { display: none; }
-.game-root .k-mascot .k-tail { transform-box: fill-box; transform-origin: 0 100%; }
-.game-root .k-mascot.happy .k-tail { animation: k-wag calc(var(--duration-door) / 2) ease-in-out infinite alternate; }
-.game-root .k-mascot.happy svg { animation: k-hop var(--duration-door) var(--ease-out) 2; }
-.game-root .k-mascot.sad .k-tail { transform: rotate(70deg); }
-.game-root .k-mascot .k-ear { transform-box: fill-box; transform-origin: 50% 0; }
-.game-root .k-mascot.happy .k-ear { animation: k-flop calc(var(--duration-door) / 2) ease-in-out infinite alternate; }
-.game-root .k-mascot.sad .k-ear-l { transform: rotate(12deg) translateY(12%); }
-.game-root .k-mascot.sad .k-ear-r { transform: rotate(-12deg) translateY(12%); }
-.game-root .k-mascot .k-tongue { fill: var(--color-wrong); stroke: none; }
-@keyframes k-flop { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
-.game-root .k-mascot.sad .k-head { transform: translateY(6%); }
-@keyframes k-wag { from { transform: rotate(-28deg); } to { transform: rotate(28deg); } }
-@keyframes k-hop { 50% { transform: translateY(-12%); } }
-@media (prefers-reduced-motion: reduce) { .game-root .k-mascot.happy .k-tail, .game-root .k-mascot.happy .k-ear, .game-root .k-mascot.happy svg { animation: none; } }

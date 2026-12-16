@@ -3,7 +3,7 @@
    (no "close the app to update"); the saved copy is used only offline.
    RULE: when you add, rename or delete a file in site/, update PRECACHE_FILES
    and raise CACHE_VERSION. tools/check-site.mjs fails if the list is wrong. */
-const CACHE_VERSION = "playludiq-v50";
+const CACHE_VERSION = "playludiq-v51";
 const OFFLINE_FALLBACK = "index.html";
 const PRECACHE_FILES = [
   "./",
@@ -15,7 +15,7 @@ const PRECACHE_FILES = [
   "septica.html", "popa.html", "macao.html",
   "manifest.json",
   "styles/tokens.css", "styles/base.css", "styles/components.css", "styles/legal.css", "styles/game.css",
-  "shared/theme/theme.js", "shared/page-loader/page-loader.js", "shared/consent/consent.js", "shared/consent/consent.css", "shared/pwa/register-service-worker.js",
+  "shared/theme/theme.js", "shared/page-loader/page-loader.js", "shared/consent/consent.js", "shared/mascot/mascot.js", "shared/mascot/mascot.css", "shared/consent/consent.css", "shared/pwa/register-service-worker.js",
   "assets/icons/icons.svg", "assets/icons/icon-192.png", "assets/icons/icon-512.png",
   "assets/fonts/bricolage-grotesque-latin.woff2", "assets/fonts/bricolage-grotesque-latin-ext.woff2",
   "assets/fonts/source-sans-3-latin.woff2", "assets/fonts/source-sans-3-latin-ext.woff2",

@@ -1,0 +1,32 @@
+/* PlayLudiq · shared mascot (dog). Tokens only. */
+.pl-mascot { position: fixed; left: 50%; bottom: var(--space-4); z-index: 50; display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding: var(--space-2) var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface); border: calc(var(--border-width) * 2) solid var(--color-line); box-shadow: var(--shadow-raised); transform: translate(-50%, 150%); opacity: 0; pointer-events: none; transition: transform var(--duration-door) var(--ease-out), opacity var(--duration-door) var(--ease-out); }
+.pl-mascot.show { transform: translate(-50%, 0); opacity: 1; }
+.pl-mascot svg { width: calc(var(--space-8) * 2.4); height: auto; overflow: visible; }
+.pl-mascot-txt { font: var(--weight-display) var(--text-xl) / 1 var(--font-display); }
+.pl-mascot.happy { border-color: var(--color-correct); background: var(--color-correct-soft); }
+.pl-mascot.sad { border-color: var(--color-wrong); background: var(--color-wrong-soft); }
+.pl-mascot.happy .pl-mascot-txt { color: var(--color-correct); }
+.pl-mascot.sad .pl-mascot-txt { color: var(--color-wrong); }
+.pl-dog-fur { fill: var(--color-scene-wood); }
+.pl-dog-fur-st { stroke: var(--color-scene-wood); }
+.pl-dog-dark { fill: var(--color-scene-dark); }
+.pl-dog-muzzle { fill: var(--color-scene-light); }
+.pl-dog-ink { fill: var(--color-scene-ink); }
+.pl-dog-line { stroke: var(--color-scene-ink); }
+.pl-dog-tongue { fill: var(--color-wrong); }
+.pl-dog-tear { fill: var(--color-scene-water); }
+.pl-mascot.happy .pl-dog-frown, .pl-mascot.happy .pl-dog-tear, .pl-mascot.sad .pl-dog-smile { display: none; }
+.pl-dog-tail, .pl-dog-ear { transform-box: fill-box; }
+.pl-dog-tail { transform-origin: 0 100%; }
+.pl-dog-ear { transform-origin: 50% 0; }
+.pl-mascot.happy .pl-dog-tail { animation: pl-wag calc(var(--duration-door) / 2) ease-in-out infinite alternate; }
+.pl-mascot.happy .pl-dog-ear { animation: pl-flop calc(var(--duration-door) / 2) ease-in-out infinite alternate; }
+.pl-mascot.happy svg { animation: pl-hop var(--duration-door) var(--ease-out) 2; }
+.pl-mascot.sad .pl-dog-tail { transform: rotate(70deg); }
+.pl-mascot.sad .pl-dog-ear-l { transform: rotate(12deg) translateY(12%); }
+.pl-mascot.sad .pl-dog-ear-r { transform: rotate(-12deg) translateY(12%); }
+.pl-mascot.sad .pl-dog-head { transform: translateY(6%); }
+@keyframes pl-wag { from { transform: rotate(-28deg); } to { transform: rotate(28deg); } }
+@keyframes pl-flop { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+@keyframes pl-hop { 50% { transform: translateY(-12%); } }
+@media (prefers-reduced-motion: reduce) { .pl-mascot.happy .pl-dog-tail, .pl-mascot.happy .pl-dog-ear, .pl-mascot.happy svg { animation: none; } }
