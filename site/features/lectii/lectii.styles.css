@@ -174,3 +174,32 @@
 .game-root .k-barfill i { width: var(--space-4); height: var(--space-5); border-radius: var(--radius-sm); background: var(--color-accent); }
 .game-root .k-read { font: var(--weight-display) calc(var(--text-3xl) * 1.4) / 1.1 var(--font-display); color: var(--color-ink); text-align: center; }
 .game-root .k-wtile:disabled { opacity: 0.35; }
+
+/* ===== Class I colours: every unit has its own bright colour (tokens --kid-*) ===== */
+.game-root [data-u="1"] { --k: var(--kid-1); --kt: var(--kid-1-text); --ks: var(--kid-1-soft); --kon: var(--kid-ink-on); }
+.game-root [data-u="2"] { --k: var(--kid-2); --kt: var(--kid-2-text); --ks: var(--kid-2-soft); --kon: var(--kid-ink-on); }
+.game-root [data-u="3"] { --k: var(--kid-3); --kt: var(--kid-3-text); --ks: var(--kid-3-soft); --kon: var(--kid-ink-on); }
+.game-root [data-u="4"] { --k: var(--kid-4); --kt: var(--kid-4-text); --ks: var(--kid-4-soft); --kon: var(--kid-ink-on); }
+.game-root [data-u="5"] { --k: var(--kid-5); --kt: var(--kid-5-text); --ks: var(--kid-5-soft); --kon: var(--kid-ink-on); }
+.game-root [data-u="6"] { --k: var(--kid-6); --kt: var(--kid-6-text); --ks: var(--kid-6-soft); --kon: var(--color-scene-ink); }
+.game-root .lx-kid .lx-unit[data-u] { padding: var(--space-3); border: calc(var(--border-width) * 3) solid var(--k); border-radius: var(--radius-lg); background: var(--ks); }
+.game-root .lx-kid .lx-unit[data-u] h2 { margin: calc(var(--space-3) * -1) calc(var(--space-3) * -1) var(--space-3); padding: var(--space-3); border-radius: var(--radius-md) var(--radius-md) 0 0; background: var(--k); color: var(--kon); }
+.game-root .lx-kid .lx-unit[data-u] p { color: var(--color-ink); }
+.game-root .lx-kid .lx-unit[data-u] .lx-item { border: calc(var(--border-width) * 2) solid var(--k); border-left-width: var(--space-2); font-weight: var(--weight-bold); }
+.game-root .lx-kid .lx-unit[data-u] .lx-item .lx-num { background: var(--k); color: var(--kon); }
+.game-root .lx-kid .lx-unit[data-u] .lx-item.done .lx-num { background: var(--color-correct); color: var(--color-on-correct); }
+.game-root .lx-kid[data-u] .lx-head h1 { color: var(--kt); }
+.game-root .lx-kid[data-u] .lx-card { border: calc(var(--border-width) * 3) solid var(--k); }
+.game-root .lx-kid[data-u] .lx-card h2 { color: var(--kt); }
+.game-root .lx-kid[data-u] .lx-tag { padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--k); color: var(--kon); }
+.game-root .lx-kid[data-u] .k-letter { border: calc(var(--border-width) * 4) solid var(--k); background: var(--ks); color: var(--kt); }
+.game-root .lx-kid[data-u] :is(.k-card, .k-tile, .k-pos, .k-cell, .k-wtile, .k-bar) { border: calc(var(--border-width) * 3) solid var(--k); background: var(--ks); color: var(--color-ink); font-weight: var(--weight-bold); }
+.game-root .lx-kid[data-u] .k-tile.k-res { background: var(--k); color: var(--kon); }
+.game-root .lx-kid[data-u] .k-word b { color: var(--kt); }
+.game-root .lx-kid[data-u] .k-dots i.on, .game-root .lx-kid[data-u] .k-dot, .game-root .lx-kid[data-u] .k-pair i, .game-root .lx-kid[data-u] .k-barfill i { background: var(--k); border-color: var(--k); }
+.game-root .lx-kid[data-u] .lx-opts button { border: calc(var(--border-width) * 3) solid var(--k); background: var(--ks); font-weight: var(--weight-bold); }
+.game-root .lx-kid[data-u] .lx-opts button.ok { background: var(--color-correct-soft); border-color: var(--color-correct); }
+.game-root .lx-kid[data-u] .lx-opts button.no { background: var(--color-wrong-soft); border-color: var(--color-wrong); }
+.game-root .lx-kid[data-u] .lx-say { border: calc(var(--border-width) * 2) solid var(--k); color: var(--kt); }
+.game-root .lx-kid[data-u] .lx-row .btn { background: var(--k); border-color: var(--k); color: var(--kon); }
+.game-root .lx-kid[data-u] .lx-out { color: var(--kt); }

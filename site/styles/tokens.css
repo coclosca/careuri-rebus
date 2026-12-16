@@ -40,6 +40,15 @@
   color-scheme: light dark;
 
   /* --- Colour: surfaces ------------------------------------------------ */
+  /* Class I (kid) palette: six bright unit colours. strong fill, -text (same hue, dark
+     enough for text on light surfaces), -soft (pale tint for big buttons). */
+  --kid-1: #e5383b; --kid-1-text: #b0191c; --kid-1-soft: #ffe1df;
+  --kid-2: #f77f00; --kid-2-text: #a84f00; --kid-2-soft: #ffe7cc;
+  --kid-3: #2a9d3f; --kid-3-text: #1b6e2a; --kid-3-soft: #dcf5e0;
+  --kid-4: #1e7be0; --kid-4-text: #1257a6; --kid-4-soft: #dceafe;
+  --kid-5: #8e3fc9; --kid-5-text: #6a2a99; --kid-5-soft: #f0e2fb;
+  --kid-6: #e0a800; --kid-6-text: #7a5a00; --kid-6-soft: #fff1bf;
+  --kid-ink-on: #ffffff;
   --color-page: #f4efe3;          /* page background (warm paper)        */
   --color-surface: #fffdf8;       /* cards, sheets, bars                 */
   --color-surface-sunken: #ebe4d3;/* wells, empty cells, input fields    */
@@ -197,7 +206,7 @@
 /* --- Dark theme: follows the system unless the page forces light ------- */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-page: #161d24;
+    --color-page: #161d24; --kid-1-text: #ff8a8c; --kid-1-soft: #4a1f20; --kid-2-text: #ffb366; --kid-2-soft: #4a2c10; --kid-3-text: #7fdc8f; --kid-3-soft: #1b3d22; --kid-4-text: #8ec2ff; --kid-4-soft: #1a3050; --kid-5-text: #d3a6f5; --kid-5-soft: #3a2250; --kid-6-text: #ffd65c; --kid-6-soft: #45380f;
     --color-surface: #1f2932;
     --color-surface-sunken: #18222a;
     --color-line: #36424d;
@@ -221,7 +230,7 @@
   }
 }
 :root[data-theme="dark"] {
-  --color-page: #161d24;
+  --color-page: #161d24; --kid-1-text: #ff8a8c; --kid-1-soft: #4a1f20; --kid-2-text: #ffb366; --kid-2-soft: #4a2c10; --kid-3-text: #7fdc8f; --kid-3-soft: #1b3d22; --kid-4-text: #8ec2ff; --kid-4-soft: #1a3050; --kid-5-text: #d3a6f5; --kid-5-soft: #3a2250; --kid-6-text: #ffd65c; --kid-6-soft: #45380f;
   --color-surface: #1f2932;
   --color-surface-sunken: #18222a;
   --color-line: #36424d;

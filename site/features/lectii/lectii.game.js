@@ -40,7 +40,7 @@
 
   function list() {
     document.title = COURSE.title + " · PlayLudiq";
-    root.innerHTML = "";
+    root.innerHTML = ""; delete root.dataset.u;
     const head = h("div", "lx-head");
     head.append(h("small", null, COURSE.subtitle), h("h1", null, COURSE.title));
     head.append(rich("p", "lx-intro", COURSE.intro));
@@ -48,6 +48,7 @@
     const units = h("div", "lx-units");
     COURSE.units.forEach((u) => {
       const box = h("section", "lx-unit");
+      if (KID) box.dataset.u = String(((u.n - 1) % 6) + 1);
       box.append(h("h2", null, "Unitatea " + u.n + ": " + u.title), h("p", null, u.about));
       const ul = h("div", "lx-list");
       u.lessons.forEach((id) => {
@@ -70,7 +71,7 @@
 
   function lesson(L) {
     document.title = L.title + " · " + COURSE.short + " · PlayLudiq";
-    root.innerHTML = "";
+    root.innerHTML = ""; if (KID) root.dataset.u = String(((L.unit - 1) % 6) + 1);
     const back = h("a", "back-link"); back.href = "#lista"; back.innerHTML = icon("arrow-left") + " Toate lecțiile";
     const head = h("div", "lx-head");
     head.append(h("small", null, COURSE.short + (L.subj ? " · " + L.subj : "") + " · Unitatea " + L.unit + " · Lecția " + L.n + (KID && L.pages ? " · manual pag. " + L.pages : "")), h("h1", null, L.title));
